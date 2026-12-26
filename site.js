@@ -123,8 +123,9 @@
 
   // menu fin : le menu et la recherche restent en haut quand on descend
   var grand = d.querySelector('header form.cherche'), haut = d.querySelector('header'), menu = haut && haut.querySelector('nav'); if (!grand || !menu) return;
-  var fine = d.createElement('div'), copie = menu.cloneNode(true), accueil = d.createElement('a'), petit = grand.cloneNode(true);
-  fine.className = 'lfine'; copie.setAttribute('aria-label', 'Rubriques, menu fin'); accueil.href = 'index.html'; accueil.textContent = 'Accueil'; accueil.className = 'vers-accueil'; copie.insertBefore(accueil, copie.firstChild);
+  var fine = d.createElement('div'), copie = menu.cloneNode(true), accueil = d.createElement('a'), petit = grand.cloneNode(true),
+    racineLiens = grand.querySelector('input').getAttribute('data-index').replace(/index-recherche\.js.*$/, ''); // vide, sauf sur la page introuvable : « / »
+  fine.className = 'lfine'; copie.setAttribute('aria-label', 'Rubriques, menu fin'); accueil.href = racineLiens + 'index.html'; accueil.textContent = 'Accueil'; accueil.className = 'vers-accueil'; copie.insertBefore(accueil, copie.firstChild);
   petit.className = 'cherche petite'; Array.prototype.forEach.call(petit.querySelectorAll('[id]'), function (e) { e.id += '-fine'; });
   petit.querySelector('input').placeholder = 'Chercher…'; petit.querySelector('input').setAttribute('aria-controls', 'reponses-fine');
   fine.appendChild(copie); fine.appendChild(petit); haut.parentNode.insertBefore(fine, haut.nextSibling);
@@ -142,7 +143,7 @@
     if (!pret) { charger(); return; }
     var l = chercher(pret, v), P = racine.DEFILADE_INDEX.p; boite.replaceChildren();
     l.slice(0, MAX).forEach(function (r) {
-      var e = r.e, li = el('li'), a = el('a'), m = e[5][r.ou >= 0 ? r.ou : 0]; a.href = P[e[0]][0] + (e[1] ? '#' + e[1] : '');
+      var e = r.e, li = el('li'), a = el('a'), m = e[5][r.ou >= 0 ? r.ou : 0]; a.href = racineLiens + P[e[0]][0] + (e[1] ? '#' + e[1] : '');
       a.appendChild(el('b', '', e[2])); a.appendChild(el('small', '', P[e[0]][1] + (e[3] && e[1] ? ' › ' + e[3] : '')));
       if (m) { var t = m[1]; if (t.length > 200 && t.indexOf('Non confirmé') < 0) t = t.slice(0, 200).replace(/\s+\S*$/, '') + ' …'; var s = el('span', 'extrait'), puce = function (ok) { s.appendChild(el('span', ok ? 'c ok' : 'c nc', ok ? '✔ confirmé' : 'Non confirmé')); };
         t.replace(/✔( c[a-zé]*)? …$/, '…').split(/(✔ confirmé|\(Non confirmé\))/).forEach(function (x, i) { if (i % 2) puce(x.charAt(0) === '✔'); else if (x) s.appendChild(d.createTextNode(x)); }); if (m[0]) { s.appendChild(d.createTextNode(' ')); puce(m[0] === 1); } a.appendChild(s); }
