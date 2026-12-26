@@ -1,0 +1,192 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dépannage · Defilade, guide de joueur</title><meta name="description" content="Le jeu rame, la partie est perdue, un réglage à changer."><link rel="canonical" href="https://guide.defilade.xperium.be/depannage.html"><meta name="author" content="Hitmano"><meta name="theme-color" content="#141c16"><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Defilade, le guide à couvert"><meta property="og:title" content="Dépannage · Defilade, guide de joueur"><meta property="og:description" content="Le jeu rame, la partie est perdue, un réglage à changer."><meta property="og:url" content="https://guide.defilade.xperium.be/depannage.html"><meta property="og:image" content="https://guide.defilade.xperium.be/partage/apercu.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Un char au coucher du soleil, avec le titre Defilade, le guide à couvert"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/png" sizes="64x64" href="partage/icone-64.png"><link rel="stylesheet" href="style.css?v=137e41f4"><link rel="stylesheet" href="fiches.css?v=ebbfd92e"><link rel="stylesheet" href="compact.css?v=933d8841"><noscript><style>form.cherche{display:none}</style></noscript></head><body><a class="aller-contenu" href="#contenu">Aller au contenu</a>
+<img class="relief" src="relief.svg" alt="">
+<header>
+  <a class="marque" href="index.html"><b>DEFILADE</b><span>le guide à couvert</span></a>
+  <nav aria-label="Rubriques"><a href="commencer.html">Commencer</a><a href="riposter.html">Riposter</a><a href="commander.html">Commander</a><a href="unites.html">Unités</a><a href="appuis.html">Appuis aériens</a><a href="argent.html">Argent et construction</a><a href="modes.html">Modes et cartes</a><a href="mots.html">Mots du jeu</a><a href="ca-a-change.html">Ça a changé</a><a href="depannage.html" class="ici" aria-current="page">Dépannage</a></nav>
+  <form class="cherche" role="search" autocomplete="off"><input id="champ-recherche" type="search" placeholder="Chercher : char, drone, camion…" aria-label="Chercher dans le guide, en français ou en anglais" aria-controls="reponses" aria-expanded="false" autocomplete="off" spellcheck="false" data-index="index-recherche.js?v=07b90d9f"><div class="reponses-cadre" hidden><p role="status"></p><ul id="reponses"></ul></div></form>
+</header>
+<div class="version"><b>Jeu en 0.1.277</b> · page mise à jour d’après les notes officielles le 26/12/2026</div>
+<section class="tableau bandeau court" style="background-image:url('images/bandeau-depannage.webp')"><div class="mots"><h1>Dépannage</h1><p>Le jeu rame, la partie est perdue, un réglage à changer.</p></div></section>
+<main id="contenu" tabindex="-1">
+<div class="titre-bloc"><h2>Choisis une famille</h2></div>
+<div class="menaces familles" style="--n:3"><a class="menace" href="#f-ordinateur"><span class="combien">6</span><span class="vue"><img src="images/fiche-page-depannage.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Ordinateur</b><span class="geste">Quand ça rame ou ne démarre pas</span></a><a class="menace" href="#f-sauvegarder"><span class="combien">4</span><span class="vue"><img src="images/fiche-tutoriel.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Sauvegardes et replays</b><span class="geste">Garder et revoir tes parties</span></a><a class="menace" href="#f-options"><span class="vue"><img src="images/fiche-bac-a-sable.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Réglages des options</b><span class="geste">Ce que change chaque réglage</span></a></div>
+<p class="lire"><b>Sans étiquette :</b> lu à un seul endroit, souvent le wiki des joueurs.</p>
+
+<div class="catalogue"><nav class="rail" aria-label="Dans cette page"><b>Sur cette page</b><details data-f="f-ordinateur" open><summary>Ordinateur<i>6</i></summary><ul><li><a href="#configuration">L’ordinateur qu’il te faut</a></li><li><a href="#ca-rame">Le jeu rame</a></li><li><a href="#defauts">Les défauts connus</a></li><li><a href="#temoignages">Ce que des joueurs signalent</a></li><li><a href="#ne-demarre-pas">Le jeu ne démarre pas</a></li><li><a href="#jeu-en-francais">Le jeu en français</a></li></ul></details><details data-f="f-sauvegarder"><summary>Sauvegardes et replays<i>4</i></summary><ul><li><a href="#sauvegarder">Sauvegarder et reprendre</a></li><li><a href="#sauvegarde-abimee">Récupérer une sauvegarde abîmée</a></li><li><a href="#analyser">Analyser une bataille</a></li><li><a href="#replays">Les replays</a></li></ul></details><details data-f="f-options"><summary>Réglages des options<i></i></summary><ul><li><a href="#reglages">Tous les réglages des options</a></li></ul></details></nav><div><section class="famille" id="f-ordinateur"><div class="titre-bloc"><h2>Ton ordinateur</h2></div><article class="fiche" id="configuration">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-configuration.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>L’ordinateur qu’il te faut</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Voici ce que demande le <span class="colle">studio. <span class="c ok">✔ confirmé</span></span></p><table class="liste-t"><tr class="tetes"><th scope="col"></th><th scope="col">Minimum</th><th scope="col">Recommandé</th></tr><tr><td>Système</td><td data-t="Minimum"><div class="v">Windows 10, 64 bits</div></td><td data-t="Recommandé"><div class="v">Windows 11</div></td></tr><tr><td>Processeur</td><td data-t="Minimum"><div class="v">i5-6500 ou Ryzen 3 1300X</div></td><td data-t="Recommandé"><div class="v">i7-10700 ou Ryzen 7 5800X</div></td></tr><tr><td>Mémoire</td><td data-t="Minimum"><div class="v">8 Go</div></td><td data-t="Recommandé"><div class="v">16 Go</div></td></tr><tr><td>Carte graphique</td><td data-t="Minimum"><div class="v">GTX 1650 ou RX 570 (4 Go)</div></td><td data-t="Recommandé"><div class="v">RTX 3060 ou RX 6700 XT (8 Go)</div></td></tr><tr><td>Disque</td><td data-t="Minimum"><div class="v">10 Go</div></td><td data-t="Recommandé"><div class="v">10 Go</div></td></tr><tr><td>Mac</td><td data-t="Minimum"><div class="v">Puce Apple, macOS 13, 8 Go</div></td><td data-t="Recommandé"><div class="v">16 Go de mémoire</div></td></tr></table>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>Linux et Proton ne sont pas pris en <span class="colle">charge. <span class="c ok">✔ confirmé</span></span></li></ul></section></div>
+    
+    
+  </div>
+</article>
+<article class="fiche" id="ca-rame">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-ca-rame.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Le jeu rame</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Dans les grandes batailles, c’est surtout le processeur qui peine.</p>
+    <div class="paire"><section class="forces"><h3>Bon à savoir</h3><ul><li>Depuis Noël, les grandes batailles sont bien plus <span class="colle">fluides. <span class="c ok">✔ confirmé</span></span></li></ul></section><section class="faiblesses"><h3>Attention</h3><ul><li>Après la mise à jour de Noël, ta première partie est plus longue à charger, une seule <span class="colle">fois. <span class="c ok">✔ confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Ouvre SOLO, PERFORMANCES, puis TESTER MON PC (CHECK MY PC). En 2 à 4 minutes, il dit ce qui <span class="colle">freine. <span class="c nc">Non confirmé</span></span></li><li>Appuie sur F3 pour voir les images par seconde.</li><li>Joue avec moins de soldats : petite carte, 1 contre 1, plafond d’armée plus bas.</li><li>Laisse ENREGISTRER LES REPLAYS désactivé : activé, il fait perdre jusqu’à 20 % d’images par seconde.</li><li>Mets GRAPHISMES sur MOYENNE ou FAIBLE. Désactive ANTICRÉNELAGE et REFLETS DE L’EAU. Mets CORPS ET ÉPAVES à 1 <span class="colle">minute. <span class="c nc">Non confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Appuie sur F3 pour voir les images par seconde. Désactive ANTICRÉNELAGE, relance une partie et <span class="colle">compare. <span class="c nc">Non confirmé</span></span></p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Tout changer d’un coup : tu ne sauras pas ce qui a aidé.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="defauts">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-defauts.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Les défauts connus</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Certains sont corrigés, d’autres sont peut-être encore là.</p>
+    <div class="paire"><section class="forces"><h3>Bon à savoir</h3><ul><li>Corrigé : explosions, fumée et sang qui manquaient après un <span class="colle">chargement. <span class="c ok">✔ confirmé</span></span></li><li>Corrigé : deux <span class="colle">plantages. <span class="c ok">✔ confirmé</span></span></li><li>Corrigé : infirmiers bloqués à la tente et véhicules coincés dans la <span class="colle">base. <span class="c ok">✔ confirmé</span></span></li><li>Corrigé : NEW WAR lance bien une nouvelle <span class="colle">guerre. <span class="c ok">✔ confirmé</span></span></li><li>Corrigé : les marchés du désert ne devraient plus clignoter en blanc quand tu <span class="colle">dézoomes. <span class="c ok">✔ confirmé</span></span></li><li>Corrigé : la sauvegarde qui ne finissait jamais et figeait la <span class="colle">bataille. <span class="c ok">✔ confirmé</span></span></li><li>Corrigé, après un chargement : les soldats remontent dans les véhicules et ne se changent plus en silhouettes. La terre creusée autour des tranchées <span class="colle">revient. <span class="c ok">✔ confirmé</span></span></li></ul></section><section class="faiblesses"><h3>Attention</h3><ul><li>Les soldats contournent les murs hauts au lieu de les <span class="colle">grimper. <span class="c nc">Non confirmé</span></span></li><li>Inviter un ami depuis le salon ne marche pas <span class="colle">encore. <span class="c nc">Non confirmé</span></span></li><li>Cartes AMD RX 5500, 5600 et 5700 : une correction a été essayée contre un plantage, sans preuve qu’elle <span class="colle">marche. <span class="c nc">Non confirmé</span></span></li><li>Cartes NVIDIA : la cause d’un plantage n’a pas été <span class="colle">trouvée. <span class="c nc">Non confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>À savoir</h3><p>Les défauts « non confirmés » ont été signalés dans la version 0.1.261. Nous ne savons pas s’ils existent encore.</p></section></div>
+    
+  </div>
+</article>
+<article class="fiche" id="temoignages">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-temoignages.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Ce que des joueurs signalent</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Ce sont des témoignages : rien n’est prouvé.</p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>Des plantages, surtout avec une carte RX 5700 XT. D’autres joueurs n’ont aucun souci.</li><li>Des chars ne tournent pas leur avant vers l’ennemi.</li><li>Version 0.1.261 : des soldats restent coincés contre un <span class="colle">muret. <span class="c nc">Non confirmé</span></span></li><li>Version 0.1.261 : un blessé ne guérit pas à côté de la <span class="colle">tente. <span class="c nc">Non confirmé</span></span></li><li>Version 0.1.261 : des hommes ne vont pas se <span class="colle">recharger. <span class="c nc">Non confirmé</span></span></li><li>Version 0.1.261 : un Bradley est impossible à <span class="colle">réparer. <span class="c nc">Non confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Windows 11 bloque le lancement ?</h3><p>Ne coupe pas la protection de Windows. Signale le problème sur le forum Steam du jeu.</p></section></div>
+    
+  </div>
+</article>
+<article class="fiche" id="ne-demarre-pas">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-ne-demarre-pas.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Le jeu ne démarre pas</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Écran noir, plantage au lancement ou sol en aplats de couleur : essaie le mode OpenGL.</p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Ouvre le dossier du jeu.</li><li>Lance « Defilade (older PCs - OpenGL).bat ».</li><li>Ça ne suffit pas ? Fais-toi aider, sans rien changer au hasard.</li></ol></section></div>
+    <div class="paire suite"><section class="erreur"><h3>L’erreur à éviter</h3><p>Changer autre chose dans ce dossier : ne touche à rien d’autre.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="jeu-en-francais">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-tutoriel.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Le jeu en français</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Les noms français de ce site viennent d’une traduction faite par des joueurs (version 1.0.5).</p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>Elle date d’avant la mise à jour de Noël : les nouveautés peuvent rester en anglais.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Ton jeu est en anglais ? Cherche le nom anglais : nous l’écrivons à côté.</li><li>Tu ne comprends pas un mot ? Ouvre la page Mots du jeu.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tu lis « Rifle squad » dans ton jeu : cherche « Escouade fusiliers » sur ce site.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="mots.html">Mots du jeu</a></p></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-sauvegarder"><div class="titre-bloc"><h2>Sauvegarder et revoir</h2></div><section class="groupe" id="sauvegarde"><div class="groupe-titre"><h3>Garder ta partie</h3><p>Comment sauvegarder, reprendre et récupérer une sauvegarde abîmée.</p></div><div class="petites" style="--n:2"><article class="fiche" id="sauvegarder">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-sauvegarder.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Sauvegarder et reprendre<small lang="en">SAVE GAME</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Sauvegarde avant de quitter : sinon, ta partie est perdue.</p>
+    <div class="paire"><section class="forces"><h3>Bon à savoir</h3><ul><li>Possible en Escarmouche, Bac à sable, Lignes de front et <span class="colle">Défendre. <span class="c ok">✔ confirmé</span></span></li><li>Le jeu te dit quand c’est sauvegardé, ou pourquoi ça a <span class="colle">raté. <span class="c ok">✔ confirmé</span></span></li><li>En Lignes de front, la guerre reste : le jeu sauvegarde tout seul toutes les 5 minutes.</li></ul></section><section class="faiblesses"><h3>Attention</h3><ul><li>Impossible en ligne et au tutoriel.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Appuie sur Échap, puis clique sur SAUVEGARDER LA PARTIE (SAVE GAME).</li><li>Pour reprendre, clique sur CHARGER UNE PARTIE (LOAD GAME), ou sur SOLO puis SAVED GAMES.</li><li>La partie s’ouvre en pause.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tu dois partir au milieu d’une Escarmouche : Échap, SAUVEGARDER LA PARTIE, puis attends le message du jeu.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Quitter sans attendre ce message : il te dit si la sauvegarde a raté.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="sauvegarde-abimee">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-sauvegarde-abimee.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Récupérer une sauvegarde abîmée<small lang="en">RECOVER PREVIOUS SAVE</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Ta dernière sauvegarde ne s’ouvre plus ? Reprends la <span class="colle">précédente. <span class="c ok">✔ confirmé</span></span></p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Clique sur RECOVER PREVIOUS <span class="colle">SAVE. <span class="c ok">✔ confirmé</span></span></li></ol></section></div>
+    
+  </div>
+</article></div></section>
+<section class="groupe" id="revoir"><div class="groupe-titre"><h3>Revoir sa partie</h3><p>Un rapport et des films pour comprendre tes batailles.</p></div><div class="petites" style="--n:2"><article class="fiche" id="analyser">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-analyser.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Analyser une bataille<small lang="en">ANALYSE</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Un rapport te raconte la bataille et ce que pensait le général <span class="colle">ennemi. <span class="c ok">✔ confirmé</span></span></p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand ?</h3><p>Après la partie.</p></section><section class="comment"><h3>Comment faire</h3><ol><li>Clique sur le bouton ANALYSER <span class="colle">(ANALYSE). <span class="c ok">✔ confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tu as perdu sans comprendre : le rapport te montre ce que l’ennemi voulait faire.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="replays">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-replays.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Les replays</h2>
+    <dl class="chiffres"><div><dt>Gardés</dt><dd>20<small>au plus</small></dd></div><div><dt>Place</dt><dd>2 Go<small>au plus</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tu peux revoir une partie comme un film.</p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>Ils sont désactivés au départ.</li><li>Activés, ils font perdre jusqu’à 20 % d’images par seconde.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Dans les options, active ENREGISTRER LES REPLAYS.</li><li>Pendant le replay, Espace met en pause.</li><li>Le point accélère, la virgule ralentit.</li><li>V montre la caméra du joueur.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Revois l’attaque qui a échoué : ralentis avec la virgule, puis mets en pause.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Les laisser activés si le jeu rame.</p></section></div>
+  </div>
+</article></div></section>
+  </section>
+<section class="famille" id="f-options"><div class="titre-bloc"><h2>Les réglages des options</h2></div><article class="fiche" id="reglages">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-reglages.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Tous les réglages des options</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Voici chaque réglage et ses choix.</p><table class="liste-t"><tr class="tetes"><th scope="col">Réglage</th><th scope="col">Choix</th></tr><tr><td>GRAPHISMES</td><td data-t="Choix"><div class="v">PATATE, ULTRA BAS, FAIBLE, MOYENNE, ÉLEVÉ, ULTRA, Ultra max, Extreme</div></td></tr><tr><td>Plein écran ou fenêtre</td><td data-t="Choix"><div class="v">Au choix</div></td></tr><tr><td>Résolution</td><td data-t="Choix"><div class="v">Auto ou Full</div></td></tr><tr><td>ANTICRÉNELAGE</td><td data-t="Choix"><div class="v">Auto (au départ), Off, FXAA, SMAA, MSAA 2x ou 4x, TAA. Il change à la partie suivante.</div></td></tr><tr><td>Images par seconde max</td><td data-t="Choix"><div class="v">30 à 240, ou libre</div></td></tr><tr><td>Vsync, Show FPS</td><td data-t="Choix"><div class="v">Oui ou non</div></td></tr><tr><td>REFLETS DE L’EAU</td><td data-t="Choix"><div class="v">Oui ou non</div></td></tr><tr><td>Fill screen</td><td data-t="Choix"><div class="v">Oui (au départ) ou non, pour les écrans plus larges que 16:9</div></td></tr><tr><td>Son</td><td data-t="Choix"><div class="v">Général, effets, musique, radio</div></td></tr><tr><td>VITESSE DE LA CAMÉRA</td><td data-t="Choix"><div class="v">50 à 300 % (100 % au départ)</div></td></tr><tr><td>TAILLE DE L’INTERFACE</td><td data-t="Choix"><div class="v">70 à 100 % (100 % au départ)</div></td></tr><tr><td>Disposition des ordres</td><td data-t="Choix"><div class="v">Nouvelle (au départ) ou classique</div></td></tr><tr><td>MARQUEURS D’UNITÉS</td><td data-t="Choix"><div class="v">Off, Ours, All</div></td></tr><tr><td>Opacité des marqueurs, interface d’unité</td><td data-t="Choix"><div class="v">Au choix</div></td></tr><tr><td>BULLES DE DIALOGUE</td><td data-t="Choix"><div class="v">Oui ou non</div></td></tr><tr><td>RACCOURCIS</td><td data-t="Choix"><div class="v">Changer les touches : 2 par ordre. La souris ne change pas.</div></td></tr><tr><td>CORPS ET ÉPAVES</td><td data-t="Choix"><div class="v">Garder, 1, 3 (au départ) ou 5 minutes</div></td></tr><tr><td>Sang</td><td data-t="Choix"><div class="v">Oui ou non</div></td></tr><tr><td>ENREGISTRER LES REPLAYS</td><td data-t="Choix"><div class="v">Désactivé au départ</div></td></tr><tr><td>Save every match</td><td data-t="Choix"><div class="v">Un rapport de chaque partie, sur le bureau</div></td></tr></table>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>Avec moins de 5500 Mo de mémoire graphique, les graphismes restent bloqués à MOYENNE.</li></ul></section></div>
+    
+    
+  </div>
+</article>
+  </section>
+
+</div></div>
+</main>
+<footer>
+  <span><span class="c ok">✔ confirmé</span> le studio l’a écrit, ou deux sources le disent</span>
+  <span><b>Sans étiquette</b> : lu à un seul endroit, souvent le wiki des joueurs</span>
+  <span><span class="c nc">Non confirmé</span> à prendre avec prudence</span>
+  <span class="sign">Nous n’avons rien essayé dans le jeu · Non officiel, sans lien avec RBGames · <a href="sources.html">Nos sources</a> · Hitmano</span>
+</footer>
+<script src="site.js?v=74787ba5"></script></body></html>

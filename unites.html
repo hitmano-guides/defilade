@@ -1,0 +1,905 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Les unités · Defilade, guide de joueur</title><meta name="description" content="Une fiche pour chacune : à quoi elle sert, son prix, sa faiblesse."><link rel="canonical" href="https://guide.defilade.xperium.be/unites.html"><meta name="author" content="Hitmano"><meta name="theme-color" content="#141c16"><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Defilade, le guide à couvert"><meta property="og:title" content="Les unités · Defilade, guide de joueur"><meta property="og:description" content="Une fiche pour chacune : à quoi elle sert, son prix, sa faiblesse."><meta property="og:url" content="https://guide.defilade.xperium.be/unites.html"><meta property="og:image" content="https://guide.defilade.xperium.be/partage/apercu.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Un char au coucher du soleil, avec le titre Defilade, le guide à couvert"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/png" sizes="64x64" href="partage/icone-64.png"><link rel="stylesheet" href="style.css?v=137e41f4"><link rel="stylesheet" href="fiches.css?v=ebbfd92e"><link rel="stylesheet" href="compact.css?v=933d8841"><noscript><style>form.cherche{display:none}</style></noscript></head><body><a class="aller-contenu" href="#contenu">Aller au contenu</a>
+<img class="relief" src="relief.svg" alt="">
+<header>
+  <a class="marque" href="index.html"><b>DEFILADE</b><span>le guide à couvert</span></a>
+  <nav aria-label="Rubriques"><a href="commencer.html">Commencer</a><a href="riposter.html">Riposter</a><a href="commander.html">Commander</a><a href="unites.html" class="ici" aria-current="page">Unités</a><a href="appuis.html">Appuis aériens</a><a href="argent.html">Argent et construction</a><a href="modes.html">Modes et cartes</a><a href="mots.html">Mots du jeu</a><a href="ca-a-change.html">Ça a changé</a><a href="depannage.html">Dépannage</a></nav>
+  <form class="cherche" role="search" autocomplete="off"><input id="champ-recherche" type="search" placeholder="Chercher : char, drone, camion…" aria-label="Chercher dans le guide, en français ou en anglais" aria-controls="reponses" aria-expanded="false" autocomplete="off" spellcheck="false" data-index="index-recherche.js?v=07b90d9f"><div class="reponses-cadre" hidden><p role="status"></p><ul id="reponses"></ul></div></form>
+</header>
+<div class="version"><b>Jeu en 0.1.277</b> · page mise à jour d’après les notes officielles le 26/12/2026</div>
+<section class="tableau bandeau court" style="background-image:url('images/bandeau-unites.webp')"><div class="mots"><h1>Les unités</h1><p>Une fiche pour chacune : à quoi elle sert, son prix, sa faiblesse.</p></div></section>
+<main id="contenu" tabindex="-1">
+<a class="bouton comparer" href="comparatif.html">Comparer toutes les unités</a>
+<div class="titre-bloc"><h2>Choisis une famille</h2></div>
+<div class="menaces familles" style="--n:4"><a class="menace" href="#f-escouades"><span class="combien">11</span><span class="vue"><img src="images/fiche-fusiliers.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Escouades</b><span class="geste">Elles prennent et tiennent les drapeaux</span></a><a class="menace" href="#f-soldats"><span class="combien">18</span><span class="vue"><img src="images/fiche-fusilier.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Soldats</b><span class="geste">Le travail de chaque homme</span></a><a class="menace" href="#f-chars"><span class="combien">5</span><span class="vue"><img src="images/menace-char.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Chars et blindés</b><span class="geste">Un gros canon, un gros prix</span></a><a class="menace" href="#f-transports"><span class="combien">7</span><span class="vue"><img src="images/fiche-m1130.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Transports et légers</b><span class="geste">Ils amènent tes hommes</span></a><a class="menace" href="#f-soutien"><span class="combien">5</span><span class="vue"><img src="images/menace-camion.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Camions et soutien</b><span class="geste">L’argent, les munitions, les blessés</span></a><a class="menace" href="#f-artillerie"><span class="combien">7</span><span class="vue"><img src="images/menace-artillerie.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Artillerie, antiaérien</b><span class="geste">Frapper de loin, protéger le ciel</span></a><a class="menace" href="#f-helicos"><span class="combien">4</span><span class="vue"><img src="images/menace-helico.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Hélicoptères</b><span class="geste">Un héliport pour chacun</span></a><a class="menace" href="#f-que-choisir"><span class="vue"><img src="images/couchant.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Que choisir ?</b><span class="geste">Quoi acheter, et à quel moment</span></a></div>
+<p class="lire">Les prix sont ceux de l’Escarmouche. <b>Sans étiquette :</b> lu à un seul endroit, souvent le wiki des joueurs.</p>
+
+<div class="camps" role="group" aria-label="Montrer les unités d’un camp" hidden><b>Ton camp</b><button type="button" data-camp="" aria-pressed="true">Tous</button><button type="button" data-camp="OUEST" aria-pressed="false">OUEST</button><button type="button" data-camp="EST" aria-pressed="false">EST</button><button type="button" data-camp="REBELLES" aria-pressed="false">REBELLES</button><span aria-live="polite"></span></div><div class="catalogue"><nav class="rail" aria-label="Dans cette page"><b>Sur cette page</b><a href="#f-que-choisir">Que choisir ?</a><details data-f="f-escouades" open><summary>Escouades<i>11</i></summary><ul><li><a href="#fusiliers">Escouade fusiliers<i>275</i></a></li><li><a href="#mitrailleuse-equipe">Équipe mitrailleuse<i>190</i></a></li><li><a href="#antichar">Équipe antichar<i>145</i></a></li><li><a href="#atgm">Équipe ATGM<i>700</i></a></li><li><a href="#manpads">Équipe MANPADS<i>400</i></a></li><li><a href="#genie">Génie<i>440</i></a></li><li><a href="#reco">Équipe de reco<i>420</i></a></li><li><a href="#mortiers">Section de mortiers<i>440</i></a></li><li><a href="#snipers">Binôme sniper<i>600</i></a></li><li><a href="#appui">Escouade d’appui<i>60</i></a></li><li><a href="#speciales">Forces spéciales<i>750</i></a></li></ul></details><details data-f="f-soldats"><summary>Soldats<i>18</i></summary><ul><li><a href="#fusilier">Fusilier</a></li><li><a href="#tireur">Tireur mitrailleur</a></li><li><a href="#porteur">Porteur de munitions</a></li><li><a href="#mortier-1">Mortier, 1er servant</a></li><li><a href="#mortier-2">Mortier, 2e servant</a></li><li><a href="#sapeur">Sapeur</a></li><li><a href="#soldat-manpads">Soldat MANPADS</a></li><li><a href="#tireur-atgm">Tireur de missile antichar</a></li><li><a href="#aide-atgm">Aide du missile</a></li><li><a href="#observateur">Observateur</a></li><li><a href="#tireur-precision">Tireur de précision</a></li><li><a href="#infirmier">Infirmier</a></li><li><a href="#soldat-roquette">Soldat à la roquette</a></li><li><a href="#operateur-drone">Opérateur de drone</a></li><li><a href="#brancardier">Brancardier<i>42</i></a></li><li><a href="#sniper">Sniper</a></li><li><a href="#coursier">Coursier</a></li><li><a href="#grades">Les grades et le chef d’escouade</a></li></ul></details><details data-f="f-chars"><summary>Chars et blindés<i>5</i></summary><ul><li><a href="#2a7v">2A7V<i>1220</i></a></li><li><a href="#m2a3">M2A3<i>842</i></a></li><li><a href="#t90">T-90<i>1344</i></a></li><li><a href="#t72">T-72<i>1344</i></a></li><li><a href="#bmp">BMP<i>842</i></a></li></ul></details><details data-f="f-transports"><summary>Transports et légers<i>7</i></summary><ul><li><a href="#m1130">M1130<i>430</i></a></li><li><a href="#btr80">BTR-80<i>430</i></a></li><li><a href="#mrap-ouest">MRAP (OUEST)<i>440</i></a></li><li><a href="#mrap-est">MRAP (EST)<i>410</i></a></li><li><a href="#utilitaire">Véhicule utilitaire<i>227</i></a></li><li><a href="#technical">Technical<i>390</i></a></li><li><a href="#4x4">4x4<i>300</i></a></li></ul></details><details data-f="f-soutien"><summary>Camions et soutien<i>5</i></summary><ul><li><a href="#camion">Camion de ravitaillement<i>135</i></a></li><li><a href="#camion-munitions">Camion de munitions<i>308</i></a></li><li><a href="#pelleteuse">Pelleteuse<i>320</i></a></li><li><a href="#char-pont">Char-pont<i>240</i></a></li><li><a href="#ambulance">Ambulance<i>210</i></a></li></ul></details><details data-f="f-artillerie"><summary>Artillerie, antiaérien<i>7</i></summary><ul><li><a href="#m119">M119 Howitzer<i>650</i></a></li><li><a href="#flakpanzer">Flakpanzer<i>400</i></a></li><li><a href="#grad">Grad<i>671</i></a></li><li><a href="#tos-1a">TOS-1A<i>2000</i></a></li><li><a href="#katyusha">Katyusha<i>186</i></a></li><li><a href="#scud">Scud<i>2200</i></a></li><li><a href="#kub">Kub<i>285</i></a></li></ul></details><details data-f="f-helicos"><summary>Hélicoptères<i>4</i></summary><ul><li><a href="#apache">Apache<i>1552</i></a></li><li><a href="#uh-60">UH-60<i>1287</i></a></li><li><a href="#hind">Hind<i>1552</i></a></li><li><a href="#ka-52">KA-52<i>1552</i></a></li></ul></details></nav><div><section class="famille" id="f-escouades"><div class="titre-bloc"><h2>Les escouades</h2></div><article data-camps="OUEST EST REBELLES" class="fiche" id="fusiliers">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-fusiliers.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Escouade fusiliers<small lang="en">Rifle squad</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>275<small>moitié prix chez les REBELLES ; 270 avec une caserne déjà construite</small></dd></div><div><dt>Hommes</dt><dd>9</dd></div><div><dt>Vient de</dt><dd>Caserne<small>prix : 170</small></dd></div></dl>
+    <div class="membres"><h3>Dans l’escouade</h3><ul><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>5 fusiliers</li><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>1 roquette</li><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>1 infirmier</li><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>1 tireur de précision</li><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>1 porteur de munitions</li></ul></div>
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle prend les drapeaux, puis elle les tient.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Elle réunit cinq métiers : elle tire, soigne et porte ses munitions.</li><li>Sa roquette a 4 tirs.</li><li>Son infirmier relève un blessé en 6 secondes.</li></ul></section><section class="faiblesses"><h3><span class="colle">Faiblesses <span class="c nc">Non confirmé</span></span></h3><ul><li>Les chars, quand elle les attaque de face.</li><li>Le terrain découvert.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand <span class="colle">l’acheter <span class="c nc">Non confirmé</span></span></h3><p>Dès le début : prends-en deux.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Double-clique sur un de ses hommes pour choisir toute <span class="colle">l’escouade. <span class="c ok">✔ confirmé</span></span></li><li>Fais un clic droit sur le drapeau : elle y va.</li><li>Contre un véhicule, donne l’ordre ROQUETTE : le tir part où tu cliques.</li><li>Construis Recherche : sans elle, le tireur de précision arrive comme un simple fusilier (sauf chez les REBELLES).</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un char arrive de face : il faut 4 roquettes, et l’escouade n’a que 4 tirs. Attaque-le par derrière : 2 suffisent.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Traverser un champ à découvert. Va d’un mur à <span class="colle">l’autre. <span class="c nc">Non confirmé</span></span></p></section></div><div class="liens"><p><b>Avec elle</b><a href="#mitrailleuse-equipe">Équipe mitrailleuse</a><a href="#camion-munitions">Camion de munitions</a></p><p><b>Elle craint</b><a href="#2a7v">2A7V</a><a href="#t90">T-90</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="mitrailleuse-equipe">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-mitrailleuse-equipe.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Équipe mitrailleuse<small lang="en">MG team</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>190<small>moitié prix chez les REBELLES</small></dd></div><div><dt>Hommes</dt><dd>5</dd></div><div><dt>Vient de</dt><dd>Caserne<small>prix : 170</small></dd></div></dl>
+    <div class="membres"><h3>Dans l’escouade</h3><ul><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>2 tireurs</li><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>2 porteurs de munitions</li><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>1 fusilier</li></ul></div>
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle cloue l’ennemi au sol.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Sous ses tirs, un homme vise mal, puis il reste cloué au sol.</li><li>Appuyée sur un muret, ses tirs sont plus groupés.</li></ul></section><section class="faiblesses"><h3><span class="colle">Faiblesses <span class="c nc">Non confirmé</span></span></h3><ul><li>Elle est lente.</li><li>Elle n’a pas de roquette.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand <span class="colle">l’acheter <span class="c nc">Non confirmé</span></span></h3><p>En même temps que tes fusiliers.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Place-la contre un muret.</li><li>Cloue l’ennemi au sol avant d’attaquer une maison ou une tranchée.</li><li>Donne-lui le plan APPUI-FEU (Support by fire) : elle ne bouge pas et couvre une autre escouade.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>L’ennemi tient une maison. Ta mitrailleuse le cloue au sol, puis tes fusiliers entrent.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>L’envoyer seule contre un véhicule : elle n’a pas de <span class="colle">roquette. <span class="c nc">Non confirmé</span></span></p></section></div><div class="liens"><p><b>Avec elle</b><a href="#fusiliers">Escouade fusiliers</a><a href="#antichar">Équipe antichar</a><a href="#camion-munitions">Camion de munitions</a></p><p><b>Elle craint</b><a href="#m2a3">M2A3</a><a href="#2a7v">2A7V</a></p><p><b>En face de toi ?</b><a href="riposter.html#mitrailleuse">Riposter à une mitrailleuse</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="antichar">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-antichar.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Équipe antichar<small lang="en">AT team</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>145<small>moitié prix chez les REBELLES</small></dd></div><div><dt>Hommes</dt><dd>3</dd></div><div><dt>Vient de</dt><dd>Caserne<small>prix : 170</small></dd></div></dl>
+    <div class="membres"><h3>Dans l’escouade</h3><ul><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>2 lance-roquettes</li><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>1 fusilier</li></ul></div>
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle détruit les blindés de près.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Elle a 8 tirs de roquette.</li><li>Contre un char, il suffit de 3 roquettes sur le côté, et de 2 par derrière.</li><li>Contre un char arrêté, elle tire jusqu’à 90 m.</li><li>Elle reste groupée dans le véhicule où tu <span class="colle">l’envoies. <span class="c ok">✔ confirmé</span></span></li></ul></section><section class="faiblesses"><h3><span class="colle">Faiblesses <span class="c nc">Non confirmé</span></span></h3><ul><li>Elle ne tire qu’à 58 m environ.</li><li>Elle est fragile.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand <span class="colle">l’acheter <span class="c nc">Non confirmé</span></span></h3><p>Dès les premiers véhicules ennemis.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Cache-la sur le côté, dans une maison ou une <span class="colle">tranchée. <span class="c nc">Non confirmé</span></span></li><li>Ne tire pas sur un char de face : il faut 4 <span class="colle">roquettes. <span class="c ok">✔ confirmé</span></span></li><li>Vise son côté ou son arrière.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un char passe devant ta maison et te montre son côté. Il suffit de 3 roquettes, et l’équipe en a 8.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Tirer de trop loin. Attends que le char soit à moins de 58 <span class="colle">m. <span class="c nc">Non confirmé</span></span></p></section></div><div class="liens"><p><b>Elle détruit</b><a href="#2a7v">2A7V</a><a href="#m2a3">M2A3</a><a href="#bmp">BMP</a></p><p><b>Plus loin</b><a href="#atgm">Équipe ATGM</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="atgm">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-atgm.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Équipe ATGM<small lang="en">ATGM team</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd><span class="colle">700 <span class="c ok">✔ confirmé</span></span><small>même prix chez les REBELLES</small></dd></div><div><dt>Hommes</dt><dd>3</dd></div><div><dt>Vient de</dt><dd>Caserne<small>prix : 170</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle détruit un char de loin, avec un missile.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Un seul missile détruit un char, même de face.</li><li>Elle tire de 32 à 200 m.</li><li>Derrière un mur, elle vise plus haut. Si elle ne peut pas tirer, elle retient son <span class="colle">tir. <span class="c ok">✔ confirmé</span></span></li><li>Elle tire d’elle-même sur les cibles qu’elle <span class="colle">voit. <span class="c ok">✔ confirmé</span></span></li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Elle met 20 secondes à s’installer.</li><li>Elle ne tire pas à moins de 32 m.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand <span class="colle">l’acheter <span class="c nc">Non confirmé</span></span></h3><p>Avant le premier char ennemi.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Installe-la d’avance, en terrain dégagé, à une distance de 100 à 200 <span class="colle">m. <span class="c nc">Non confirmé</span></span></li><li>Donne l’ordre DEPLOY ATGM pour installer le missile.</li><li>Sur un toit, elle peut tirer jusqu’à 400 m. Des joueurs disent qu’elle n’y tire pas toujours.</li><li>Elle ne tire pas ? Regarde sa carte : PACKED (« rangé ») ou NO LINE (pas de ligne de tir).</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un char va passer à 150 m. Installe l’équipe au moins 20 secondes avant : un seul missile suffit.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>L’installer quand le char est déjà là : il est trop <span class="colle">tard. <span class="c nc">Non confirmé</span></span></p></section></div><div class="liens"><p><b>Elle détruit</b><a href="#2a7v">2A7V</a><a href="#m2a3">M2A3</a><a href="#t90">T-90</a></p><p><b>Moins cher</b><a href="#antichar">Équipe antichar</a></p><p><b>Son ordre</b><a href="commander.html#installer-missile">DEPLOY ATGM</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="manpads">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-manpads.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Équipe MANPADS<small lang="en">MANPADS team</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>400<small>moitié prix chez les REBELLES</small></dd></div><div><dt>Hommes</dt><dd>2</dd></div><div><dt>Vient de</dt><dd>Caserne<small>prix : 170</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle abat les hélicoptères.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il lui faut 2 missiles pour un hélicoptère.</li><li>Elle tire à 160 m, et jusqu’à 208 m depuis un toit.</li><li>Un de ses missiles, tiré de près, arrête aussi un drone kamikaze.</li></ul></section><section class="faiblesses"><h3><span class="colle">Faiblesses <span class="c nc">Non confirmé</span></span></h3><ul><li>Elle ne peut rien contre les cibles au sol.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand <span class="colle">l’acheter <span class="c nc">Non confirmé</span></span></h3><p>Dès qu’un hélicoptère apparaît.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Place-la sur un toit : elle tire plus loin.</li><li>Compte 2 missiles par hélicoptère.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Deux hélicoptères arrivent : prévois 4 missiles.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>La laisser seule face à des soldats : ses missiles ne peuvent rien contre <span class="colle">eux. <span class="c nc">Non confirmé</span></span></p></section></div><div class="liens"><p><b>Elle abat</b><a href="#apache">Apache</a><a href="#uh-60">UH-60</a><a href="#hind">Hind</a></p><p><b>En véhicule</b><a href="#flakpanzer">Flakpanzer</a><a href="#kub">Kub</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="genie">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-genie.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Génie<small lang="en">Engineers</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>440<small>moitié prix chez les REBELLES</small></dd></div><div><dt>Hommes</dt><dd>6</dd></div><div><dt>Vient de</dt><dd>Caserne<small>prix : 170</small></dd></div></dl>
+    <div class="membres"><h3>Dans l’escouade</h3><ul><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>4 sapeurs</li><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>2 fusiliers</li></ul></div>
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il répare et il creuse.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il répare 3 fois plus vite que les autres soldats.</li><li>Un char réparé retrouve sa chenille et sa pleine <span class="colle">vitesse. <span class="c ok">✔ confirmé</span></span></li><li>Il récupère 25 à 40 % du prix d’une épave, la tienne ou celle de l’ennemi.</li></ul></section><section class="faiblesses"><h3><span class="colle">Faiblesses <span class="c nc">Non confirmé</span></span></h3><ul><li>Il coûte trop cher pour que tu l’envoies se battre.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand <span class="colle">l’acheter <span class="c nc">Non confirmé</span></span></h3><p>Quand tu as des véhicules.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Choisis ton génie, puis maintiens le clic droit sur un véhicule abîmé pour le <span class="colle">réparer. <span class="c ok">✔ confirmé</span></span></li><li>Envoie-le sur les épaves : c’est de l’argent.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un char qui coûte 1344 est détruit. Sur son épave, le génie récupère entre 336 et 538 environ.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>L’envoyer se battre comme des fusiliers : il coûte 440, contre 275 pour <span class="colle">eux. <span class="c nc">Non confirmé</span></span></p></section></div><div class="liens"><p><b>Il répare</b><a href="#2a7v">2A7V</a><a href="#m2a3">M2A3</a></p><p><b>Moins cher</b><a href="#appui">Escouade d’appui</a></p><p><b>Voir aussi</b><a href="commander.html#recuperer-epaves">Récupérer les épaves</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="reco">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-reco.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Équipe de reco<small lang="en">Recon team</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>420<small>moitié prix chez les REBELLES</small></dd></div><div><dt>Hommes</dt><dd>4</dd></div><div><dt>Vient de</dt><dd>Caserne<small>prix : 170</small></dd></div></dl>
+    <div class="membres"><h3>Dans l’escouade</h3><ul><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>1 tireur de précision</li><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>1 pilote de drone</li><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>2 fusiliers</li></ul></div>
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle repère l’ennemi et l’attaque avec ses drones.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Elle a 4 drones.</li><li>Chaque drone vole 82 secondes avec sa batterie.</li></ul></section><section class="faiblesses"><h3><span class="colle">Faiblesses <span class="c nc">Non confirmé</span></span></h3><ul><li>Elle est chère.</li><li>Elle est fragile.</li><li>Si le pilote est tué ou blessé, le drone tombe.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand <span class="colle">l’acheter <span class="c nc">Non confirmé</span></span></h3><p>Après tes bases.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Envoie le drone avant d’attaquer. C’est une astuce de <span class="colle">joueurs. <span class="c nc">Non confirmé</span></span></li><li>Un seul drone vole à la fois : attends son retour ou sa perte.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Avant d’attaquer un village, envoie ton drone au-dessus. Il a 82 secondes pour te montrer où sont les <span class="colle">ennemis. <span class="c nc">Non confirmé</span></span></p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Laisser le pilote sans protection : s’il est touché, le drone tombe.</p></section></div><div class="liens"><p><b>Son drone</b><a href="appuis.html#drone-reco">Drone de reconnaissance</a></p><p><b>Avec elle</b><a href="#mortiers">Section de mortiers</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="mortiers">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-mortiers.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Section de mortiers<small lang="en">Mortar section</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>440<small>moitié prix chez les REBELLES</small></dd></div><div><dt>Hommes</dt><dd>4</dd></div><div><dt>Vient de</dt><dd>Caserne<small>prix : 170</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle tire par-dessus les murs.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Ses obus passent au-dessus des obstacles.</li><li>À l’arrêt, elle tire d’elle-même sur 2 hommes groupés, si elle les voit.</li><li>Elle reste groupée dans le véhicule où tu <span class="colle">l’envoies. <span class="c ok">✔ confirmé</span></span></li></ul></section><section class="faiblesses"><h3><span class="colle">Faiblesses <span class="c nc">Non confirmé</span></span></h3><ul><li>Elle ne tire pas à moins de 42 m.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand <span class="colle">l’acheter <span class="c nc">Non confirmé</span></span></h3><p>Contre un ennemi retranché.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Garde plus de 42 m entre elle et sa cible.</li><li>Pour arrêter le tir, clique sur CEASE FIRE au bout de la bande FIRE MISSION, sur sa carte.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>L’ennemi est à 30 m de tes mortiers : c’est trop près, ils ne tirent pas. Recule-les un peu.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Compter sur HALTE AU FEU pour les arrêter : cet ordre n’arrête pas les mortiers.</p></section></div><div class="liens"><p><b>Elle vise</b><a href="argent.html#tranchee">Tranchée</a><a href="argent.html#mitrailleuse-trepied">Mitrailleuse sur trépied</a></p><p><b>Elle craint</b><a href="argent.html#bunker">Bunker</a></p><p><b>Voir aussi</b><a href="appuis.html#obus-mortier">Obus de mortier</a></p><p><b>En face de toi ?</b><a href="riposter.html#artillerie">Riposter à l’artillerie</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="snipers">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-snipers.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Binôme sniper<small lang="en">Sniper pair</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>600<small>moitié prix chez les REBELLES</small></dd></div><div><dt>Hommes</dt><dd>2</dd></div><div><dt>Vient de</dt><dd>Caserne<small>prix : 170 ; OUEST et EST : il faut aussi Recherche, 260</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il abat des hommes en restant caché.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Caché à couvert, on ne le voit qu’à 7 m. À découvert, c’est 32 m.</li><li>Il arrive déjà <span class="colle">gradé. <span class="c nc">Non confirmé</span></span></li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Une grenade le dévoile.</li><li>De près, il est vite <span class="colle">débordé. <span class="c nc">Non confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand <span class="colle">l’acheter <span class="c nc">Non confirmé</span></span></h3><p>Quand tu as de l’argent en trop.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Donne-lui FURTIVITÉ (Stealth) dès son arrivée, car il arrive en tir libre.</li><li>Avec LUNETTE (Scope), tu vises <span class="colle">toi-même. <span class="c nc">Non confirmé</span></span></li><li>Avec DRONE, il envoie un drone. Avec RECALL, il le rappelle.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une escouade ennemie passe à 10 m de ton binôme, caché à couvert. Elle ne le voit pas : il faudrait être à 7 m.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Le laisser à portée de grenade : une seule le dévoile.</p></section></div><div class="liens"><p><b>Dedans</b><a href="#sniper">Sniper</a><a href="#observateur">Observateur</a></p><p><b>Ses ordres</b><a href="commander.html#furtivite">FURTIVITÉ</a><a href="commander.html#lunette">LUNETTE</a></p><p><b>Il craint</b><a href="appuis.html#grenade">GRENADE</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="appui">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-appui.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Escouade d’appui<small lang="en">Support squad</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>60<small>moitié prix chez les REBELLES</small></dd></div><div><dt>Hommes</dt><dd>3</dd></div><div><dt>Vient de</dt><dd>Caserne<small>prix : 170</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle creuse et elle répare.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>C’est l’escouade la moins chère.</li></ul></section><section class="faiblesses"><h3><span class="colle">Faiblesses <span class="c nc">Non confirmé</span></span></h3><ul><li>Ses hommes se découragent vite.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand <span class="colle">l’acheter <span class="c nc">Non confirmé</span></span></h3><p>Dès le début.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Choisis-la, puis fais un clic droit sur un chantier pour le construire.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Avec le prix d’un génie (440), tu formes 7 escouades d’appui.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>L’envoyer en première ligne : ses hommes se découragent <span class="colle">vite. <span class="c nc">Non confirmé</span></span></p></section></div><div class="liens"><p><b>Plus fort</b><a href="#genie">Génie</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST" class="fiche" id="speciales">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-speciales.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST et EST</span></div>
+    <h2>Forces spéciales<small lang="en">Special forces</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>750</dd></div><div><dt>Hommes</dt><dd>5</dd></div><div><dt>Arrivée</dt><dd class="long">Parachute<small>pas par la caserne</small></dd></div></dl>
+    <div class="membres"><h3>Dans l’escouade</h3><ul><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>1 fusilier</li><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>1 mitrailleur</li><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>1 sniper</li><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>1 roquette</li><li><span class="rang"><svg viewBox="0 0 20 26" aria-hidden="true"><path d="M3 9a7 7 0 0 1 14 0v1.5H3zM5 12h10a5 5 0 0 1-10 0zM1 26v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4z"/></svg></span>1 pilote de drone</li></ul></div>
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elles arrivent en parachute pour attaquer.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Elles arrivent au grade maximum.</li><li>Rien ne tire sur leur avion.</li><li>Tu peux les larguer sur une base ennemie.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Elles sont <span class="colle">chères. <span class="c nc">Non confirmé</span></span></li><li>Tu ne peux avoir qu’une seule équipe à la fois.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand <span class="colle">l’acheter <span class="c nc">Non confirmé</span></span></h3><p>Quand la partie est avancée.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Vise un point à moins de 400 m d’une de tes bases finies, et à 40 m du bord de la carte.</li><li>Pour lancer le drone, sors le pilote du bâtiment ou mets-le sur un toit : lancé de l’intérieur, le drone peut tuer tes propres hommes.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tu as une base finie à 300 m d’une base ennemie : tu peux les larguer dessus.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Viser trop loin de tes bases. À plus de 400 m d’une base finie, tu ne peux pas les larguer.</p></section></div><div class="liens"><p><b>Dedans</b><a href="#tireur">Tireur mitrailleur</a><a href="#sniper">Sniper</a><a href="#operateur-drone">Opérateur de drone</a></p></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-soldats"><div class="titre-bloc"><h2>Les soldats, un par un</h2></div><article data-camps="OUEST EST REBELLES" class="fiche" id="fusilier">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-fusilier.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Fusilier<small lang="en">Rifleman</small></h2>
+    <dl class="chiffres"><div><dt>Escouade</dt><dd class="long">6 escouades<small>fusiliers, mitrailleuse, antichar, reco, génie, forces spéciales</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est le soldat de base.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Une escouade complète a environ une chance sur deux d’abattre un drone à 20 m.</li><li>5 balles de fusil arrêtent un drone terrestre.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Son fusil ne fait rien à un hélicoptère.</li><li>Il n’arrête pas non plus un drone kamikaze.</li></ul></section></div>
+    
+    <div class="paire suite"><section class="erreur"><h3>L’erreur à éviter</h3><p>Le faire tirer sur un hélicoptère : ses balles ne lui font rien.</p></section></div><div class="liens"><p><b>Son escouade</b><a href="#fusiliers">Escouade fusiliers</a></p></div>
+  </div>
+</article>
+<section class="groupe" id="metiers"><div class="groupe-titre"><h3>Les autres métiers</h3><p>Neuf soldats, un travail chacun.</p></div><div class="petites" style="--n:3"><article data-camps="OUEST EST REBELLES" class="fiche" id="tireur">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-tireur.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Tireur mitrailleur<small lang="en">Gunner</small></h2>
+    <dl class="chiffres"><div><dt>Escouade</dt><dd class="long">Mitrailleuse<small>2 tireurs ; aussi 1 mitrailleur dans les forces spéciales</small></dd></div><div><dt>À l’avant-poste</dt><dd>68<small>il s’achète aussi seul</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il tient la mitrailleuse et cloue l’ennemi au sol.</p>
+    
+    
+    <div class="liens"><p><b>Son escouade</b><a href="#mitrailleuse-equipe">Équipe mitrailleuse</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="porteur">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-porteur.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Porteur de munitions<small lang="en">Support</small></h2>
+    <dl class="chiffres"><div><dt>Escouade</dt><dd class="long">Fusiliers, mitrailleuse<small>1 chez les fusiliers, 2 à la mitrailleuse</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il porte les munitions de l’escouade.</p>
+    
+    
+    <div class="liens"><p><b>Son escouade</b><a href="#fusiliers">Escouade fusiliers</a><a href="#mitrailleuse-equipe">Équipe mitrailleuse</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="mortier-1">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-mortier-1.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Mortier, 1er servant<small lang="en">Mortar NO.1</small></h2>
+    <dl class="chiffres"><div><dt>Escouade</dt><dd>Mortiers</dd></div><div><dt>À l’avant-poste</dt><dd>250<small>ÉQUIPE DE MORTIER</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il tire au mortier.</p>
+    
+    
+    <div class="liens"><p><b>Son escouade</b><a href="#mortiers">Section de mortiers</a></p><p><b>Avec lui</b><a href="#mortier-2">Mortier, 2e servant</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="mortier-2">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-mortier-2.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Mortier, 2e servant<small lang="en">Mortar NO.2</small></h2>
+    <dl class="chiffres"><div><dt>Escouade</dt><dd>Mortiers</dd></div><div><dt>À l’avant-poste</dt><dd>250<small>ÉQUIPE DE MORTIER</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il porte les obus du mortier.</p>
+    
+    
+    <div class="liens"><p><b>Son escouade</b><a href="#mortiers">Section de mortiers</a></p><p><b>Avec lui</b><a href="#mortier-1">Mortier, 1er servant</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="sapeur">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-sapeur.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Sapeur<small lang="en">Engineer</small></h2>
+    <dl class="chiffres"><div><dt>Escouade</dt><dd>Génie<small>4 sapeurs</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il répare.</p>
+    
+    
+    <div class="liens"><p><b>Son escouade</b><a href="#genie">Génie</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="soldat-manpads">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-soldat-manpads.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Soldat MANPADS<small lang="en">MANPADS</small></h2>
+    <dl class="chiffres"><div><dt>Escouade</dt><dd>MANPADS</dd></div><div><dt>Portée</dt><dd>160 m<small>208 m depuis un toit</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il tire des missiles contre les hélicoptères.</p>
+    
+    
+    <div class="liens"><p><b>Son escouade</b><a href="#manpads">Équipe MANPADS</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="tireur-atgm">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-tireur-atgm.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Tireur de missile antichar<small lang="en">ATGM gunner</small></h2>
+    <dl class="chiffres"><div><dt>Escouade</dt><dd>ATGM</dd></div><div><dt>Portée</dt><dd class="long">32 à 200 m<small>jusqu’à 400 m depuis un toit</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il tire le missile antichar.</p>
+    
+    
+    <div class="liens"><p><b>Son escouade</b><a href="#atgm">Équipe ATGM</a></p><p><b>Avec lui</b><a href="#aide-atgm">Aide du missile</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="aide-atgm">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-aide-atgm.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Aide du missile<small lang="en">ATGM NO.2</small></h2>
+    <dl class="chiffres"><div><dt>Escouade</dt><dd>ATGM</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il aide le tireur du missile antichar.</p>
+    
+    
+    <div class="liens"><p><b>Son escouade</b><a href="#atgm">Équipe ATGM</a></p><p><b>Avec lui</b><a href="#tireur-atgm">Tireur de missile antichar</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="observateur">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-observateur.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Observateur<small lang="en">Spotter</small></h2>
+    <dl class="chiffres"><div><dt>Escouade</dt><dd class="long">Binôme sniper</dd></div><div><dt>À l’avant-poste</dt><dd>68<small>il voit à 150 m</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il aide le sniper.</p>
+    
+    
+    <div class="liens"><p><b>Son escouade</b><a href="#snipers">Binôme sniper</a></p><p><b>Avec lui</b><a href="#sniper">Sniper</a></p></div>
+  </div>
+</article></div></section>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="tireur-precision">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-tireur-precision.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Tireur de précision<small lang="en">Marksman</small></h2>
+    <dl class="chiffres"><div><dt>Escouade</dt><dd class="long">Fusiliers, reco<small>1 dans chacune</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il abat l’ennemi de loin.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il arrête un drone terrestre en 2 balles.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>OUEST et EST : le bâtiment Recherche (260). Sans lui, il arrive comme un simple fusilier.</p><p>REBELLES : rien de plus.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un drone terrestre approche. Il l’arrête en 2 balles ; un fusilier en a besoin de 5.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Former tes fusiliers avant d’avoir Recherche et compter sur lui. À l’OUEST et à l’EST, un simple fusilier prend sa place.</p></section></div><div class="liens"><p><b>Son escouade</b><a href="#fusiliers">Escouade fusiliers</a><a href="#reco">Équipe de reco</a></p><p><b>Il lui faut</b><a href="argent.html#recherche">Recherche</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="infirmier">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-infirmier.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Infirmier<small lang="en">Medic</small></h2>
+    <dl class="chiffres"><div><dt>Escouade</dt><dd class="long">Fusiliers<small>1 par escouade</small></dd></div><div><dt>Soin</dt><dd class="long">6 secondes<small>11,5 secondes sans infirmier</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il relève les blessés.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Avec lui, un blessé se relève presque deux fois plus vite.</li></ul></section></div>
+    
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un blessé se relève en 6 secondes avec lui, et en 11,5 secondes sans lui.</p></section></div><div class="liens"><p><b>Son escouade</b><a href="#fusiliers">Escouade fusiliers</a></p><p><b>Voir aussi</b><a href="argent.html#soigner">Soigner un blessé à terre</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="soldat-roquette">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-soldat-roquette.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Soldat à la roquette<small lang="en">Rocket</small></h2>
+    <dl class="chiffres"><div><dt>Escouade</dt><dd class="long">3 escouades<small>fusiliers, antichar, forces spéciales</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il tire à la roquette sur les véhicules, les canons et les maisons.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il a 4 tirs chez les fusiliers. L’équipe antichar en a 8 pour deux hommes.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment s’en servir</h3><ol><li>Donne l’ordre ROQUETTE (touche G), puis clique : la roquette part où tu cliques.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un camion de ravitaillement ennemi passe : une seule roquette le détruit.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Vider tes 4 tirs sur un char de face. Garde-les pour son côté ou son arrière.</p></section></div><div class="liens"><p><b>Son escouade</b><a href="#antichar">Équipe antichar</a><a href="#fusiliers">Escouade fusiliers</a></p><p><b>Son arme</b><a href="appuis.html#roquette">ROQUETTE</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="operateur-drone">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-operateur-drone.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Opérateur de drone<small lang="en">Drone OP</small></h2>
+    <dl class="chiffres"><div><dt>Escouade</dt><dd class="long">Reco, forces spéciales<small>1 dans chacune</small></dd></div><div><dt>À l’avant-poste</dt><dd>204<small>PILOTE DE DRONE</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il pilote les drones.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>S’il est tué ou blessé, son drone tombe.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment s’en servir</h3><ol><li>Lance le drone dehors ou depuis un toit : lancé dans un bâtiment, il peut tuer tes propres hommes.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Son drone a 82 secondes de batterie. Après une minute de vol, il ne t’en reste que 22.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Le laisser au milieu du combat pendant qu’il pilote : s’il est blessé, le drone tombe.</p></section></div><div class="liens"><p><b>Son escouade</b><a href="#reco">Équipe de reco</a></p><p><b>Son drone</b><a href="appuis.html#drone-reco">Drone de reconnaissance</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="brancardier">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-brancardier.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Brancardier<small lang="en">Medevac</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>42<small>et 1 homme, depuis la tente</small></dd></div><div><dt>Maximum</dt><dd>3<small>par tente</small></dd></div><div><dt>À l’avant-poste</dt><dd>84<small>BRANCARDIERS</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il ramène les blessés et les morts à la tente médicale.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il traîne un blessé jusqu’à 12 m pour l’emporter.</li><li>Le blessé ramené passe 30 secondes dans la tente et ressort en pleine santé.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Une tente médicale (160).</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Clique sur la tente, puis sur FORMER BRANCARDIER (TRAIN MEDEVAC).</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une tente peut former 3 brancardiers au plus. Ils te coûtent 126 et 3 hommes.</p></section></div><div class="liens"><p><b>Vient de</b><a href="argent.html#tente-medicale">Tente médicale</a></p><p><b>Voir aussi</b><a href="#ambulance">Ambulance</a><a href="argent.html#evacuer">Brancardiers et ambulance</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="sniper">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-sniper.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Sniper<small lang="en">Sniper</small></h2>
+    <dl class="chiffres"><div><dt>Escouade</dt><dd class="long">Binôme sniper<small>aussi 1 dans les forces spéciales</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il tire en restant caché.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il arrête un drone terrestre en 2 balles.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Une grenade le dévoile.</li></ul></section></div>
+    
+    <div class="liens"><p><b>Son escouade</b><a href="#snipers">Binôme sniper</a></p><p><b>Avec lui</b><a href="#observateur">Observateur</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="coursier">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-coursier.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Coursier<small lang="en">Runner</small></h2>
+    <dl class="chiffres"><div><dt>À l’avant-poste</dt><dd>Gratuit</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il porte les munitions à l’avant-poste.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Si la base de l’avant-poste est perdue, un coursier part creuser vers la base la plus <span class="colle">proche. <span class="c ok">✔ confirmé</span></span></li><li>Quand il n’y a plus de coursier vivant, jusqu’à 3 nouveaux arrivent, à 20 secondes d’écart.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Un avant-poste (100).</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>L’avant-poste est vide ? Achètes-y un coursier.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tous tes coursiers sont morts. S’il en arrive 3 nouveaux, il se passe 40 secondes entre le premier et le dernier.</p></section></div><div class="liens"><p><b>Vient de</b><a href="argent.html#avant-poste">Avant-poste</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="grades">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-grades.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Les grades et le chef d’escouade</h2>
+    <dl class="chiffres"><div><dt>Grades</dt><dd>5<small>à 0, 15, 45, 100 et 180 <span class="colle">points <span class="c nc">Non confirmé</span></span></small></dd></div><div><dt>Fusilier abattu</dt><dd class="long">10 points<small><span class="colle"><span class="c nc">Non confirmé</span></span></small></dd></div><div><dt>Blessé soigné</dt><dd class="long">12 points<small><span class="colle"><span class="c nc">Non confirmé</span></span></small></dd></div><div><dt>Véhicule détruit</dt><dd class="long">40 points<small><span class="colle"><span class="c nc">Non confirmé</span></span></small></dd></div><div><dt>Hélicoptère détruit</dt><dd class="long">60 points<small><span class="colle"><span class="c nc">Non confirmé</span></span></small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Un soldat qui se bat gagne des grades et devient meilleur.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Un homme gradé vise mieux et réagit plus vite.</li><li>Il voit plus loin et résiste mieux aux tirs.</li><li>À moins de 14 m de leur chef, les hommes se remettent plus vite des <span class="colle">tirs. <span class="c nc">Non confirmé</span></span></li><li>Des hommes groupés se souviennent plus longtemps de l’endroit où ils ont vu <span class="colle">l’ennemi. <span class="c nc">Non confirmé</span></span></li><li>Les REBELLES gagnent 25 % de points en <span class="colle">plus. <span class="c nc">Non confirmé</span></span></li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Un soldat mort perd son grade.</li><li>En Escarmouche, tout repart à zéro à chaque partie.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Combien de temps ?</h3><p>En Lignes de front, les grades se gardent toute la guerre.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Pour choisir le chef, fais un clic droit sur l’icône d’un homme, en bas à <span class="colle">gauche. <span class="c nc">Non confirmé</span></span></li><li>Garde l’escouade groupée autour de <span class="colle">lui. <span class="c nc">Non confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un soldat soigne 2 blessés (24 points) et abat 3 fusiliers (30 points). Avec 54 points, il est au troisième grade sur <span class="colle">cinq. <span class="c nc">Non confirmé</span></span></p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Sacrifier tes meilleurs hommes : un soldat mort perd son grade.</p></section></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-chars"><div class="titre-bloc"><h2>Chars et blindés</h2></div><article data-camps="OUEST" class="fiche" id="2a7v">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-2a7v.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST</span></div>
+    <h2>2A7V<small>Char</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>1220</dd></div><div><dt>Hommes</dt><dd>4</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340 ; il faut aussi Recherche : 260</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">4 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>4 ✔</td><td>3</td><td>2</td></tr><tr><td>Canon de char</td><td>3 ✔</td><td>2</td><td>1</td></tr><tr><td>Missile BMP ou TOW</td><td>2</td><td>2</td><td>1</td></tr><tr><td>Missile ATGM</td><td>1</td><td>1</td><td>1</td></tr><tr><td>Drone FPV</td><td>6</td><td>4</td><td>2</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">C’est le char de l’OUEST, et le moins cher des trois.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Son canon porte à 264 <span class="colle">m. <span class="c ok">✔ confirmé</span></span></li><li>De face, il faut 4 roquettes pour le <span class="colle">détruire. <span class="c ok">✔ confirmé</span></span></li><li>De face, le premier obus ennemi rebondit souvent.</li><li>Il a 3 fumigènes.</li><li>La fumée le cache des missiles et des <span class="colle">roquettes. <span class="c ok">✔ confirmé</span></span></li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Un seul missile ATGM le détruit, même de face.</li><li>Par derrière, 2 roquettes suffisent.</li><li>Il ne tire pas sur les hélicoptères.</li><li>Il coûte 4 hommes, et l’OUEST est le camp qui en a le moins.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Une usine et Recherche. Si ta Recherche est détruite, tu perds l’accès au char.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Arrête-toi avant de tirer. À 264 m, il touche 3 fois sur 4 à l’arrêt, et 1 fois sur 9 en roulant.</li><li>Vise le côté ou l’arrière d’un char ennemi.</li><li>Appuie sur F pour viser <span class="colle">toi-même. <span class="c ok">✔ confirmé</span></span></li><li>Touché ? Lance FUMIGÈNE, recule avec R, puis va le recharger. Il ne fait rien de tout cela tout seul.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tu tires 4 obus à 264 m. À l’arrêt, environ 3 touchent ; en roulant, il t’en faut 9 pour toucher une fois.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Foncer sans avoir repéré les équipes ATGM : un seul missile te détruit.</p></section></div><div class="liens"><p><b>Il détruit</b><a href="#bmp">BMP</a><a href="#m2a3">M2A3</a></p><p><b>Il craint</b><a href="#atgm">Équipe ATGM</a><a href="#antichar">Équipe antichar</a></p><p><b>On le répare</b><a href="#genie">Génie</a></p><p><b>En face de toi ?</b><a href="riposter.html#char">Riposter à un char</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST" class="fiche" id="m2a3">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-m2a3.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST</span></div>
+    <h2>M2A3<small>Blindé</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>842</dd></div><div><dt>Hommes</dt><dd>3</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">3 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>3</td><td>2</td><td>1</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">Il transporte 14 hommes, avec un canon et un missile TOW.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Son missile porte à 194 <span class="colle">m. <span class="c ok">✔ confirmé</span></span></li><li>Contre un char : 2 missiles de face ou de côté, 1 seul par derrière.</li><li>Il garde lui-même ses distances face à un <span class="colle">char. <span class="c ok">✔ confirmé</span></span></li><li>Il recharge tes hommes immobiles à moins de 35 m (4 caisses).</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Il craint le missile ATGM, le canon de char, les pièges antichars, les mines et les drones.</li><li>La première mine casse sa chenille, la deuxième le détruit.</li><li>Il ne tire pas sur les hélicoptères.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’acheter</h3><p>Quand tu veux transporter une escouade et menacer les chars en même temps.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Face à un char, reste à la distance de ton missile.</li><li>Touché ? Lance FUMIGÈNE, puis recule avec R.</li><li>Pour faire sortir tes hommes, donne l’ordre DÉBARQUER (Dismount).</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un char est à 150 m, de face. Ton M2A3 a besoin de 2 missiles pour le détruire.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Rouler dans un champ de mines. La première mine casse la chenille, la deuxième détruit le véhicule.</p></section></div><div class="liens"><p><b>Il transporte</b><a href="#fusiliers">Escouade fusiliers</a><a href="#antichar">Équipe antichar</a></p><p><b>Il craint</b><a href="#atgm">Équipe ATGM</a><a href="#2a7v">2A7V</a></p><p><b>À l’EST</b><a href="#bmp">BMP</a></p><p><b>En face de toi ?</b><a href="riposter.html#blinde">Riposter à un blindé</a></p></div>
+  </div>
+</article>
+<article data-camps="EST" class="fiche" id="t90">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-t90.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">EST</span></div>
+    <h2>T-90<small>Char</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>1344</dd></div><div><dt>Hommes</dt><dd>3</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340 ; il faut aussi Recherche : 260</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">4 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>4 ✔</td><td>3</td><td>2</td></tr><tr><td>Canon de char</td><td>3 ✔</td><td>2</td><td>1</td></tr><tr><td>Missile BMP ou TOW</td><td>2</td><td>2</td><td>1</td></tr><tr><td>Missile ATGM</td><td>1</td><td>1</td><td>1</td></tr><tr><td>Drone FPV</td><td>6</td><td>4</td><td>2</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">C’est le char de l’EST.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Son canon porte à 264 <span class="colle">m. <span class="c ok">✔ confirmé</span></span></li><li>De face, il faut 4 roquettes pour le <span class="colle">détruire. <span class="c ok">✔ confirmé</span></span></li><li>De face, le premier obus ennemi rebondit souvent.</li><li>Il a 3 fumigènes.</li><li>La fumée le cache des missiles et des <span class="colle">roquettes. <span class="c ok">✔ confirmé</span></span></li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Un seul missile ATGM le détruit, même de face.</li><li>Par derrière, 2 roquettes suffisent.</li><li>Il ne tire pas sur les hélicoptères.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Une usine et Recherche. Si ta Recherche est détruite, tu perds l’accès au char.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Arrête-toi avant de tirer. À 264 m, il touche 3 fois sur 4 à l’arrêt, et 1 fois sur 9 en roulant.</li><li>Vise le côté ou l’arrière d’un char ennemi.</li><li>Appuie sur F pour viser <span class="colle">toi-même. <span class="c ok">✔ confirmé</span></span></li><li>Touché ? Lance FUMIGÈNE, recule avec R, puis va le recharger. Il ne fait rien de tout cela tout seul.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un T-90 coûte 1344. Pour ce prix, tu aurais 3 BTR-80.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Tirer en roulant. À 264 m, un seul obus sur 9 touche.</p></section></div><div class="liens"><p><b>Il détruit</b><a href="#m2a3">M2A3</a><a href="#2a7v">2A7V</a></p><p><b>Il craint</b><a href="#atgm">Équipe ATGM</a><a href="#antichar">Équipe antichar</a></p><p><b>Du même genre</b><a href="#2a7v">2A7V</a><a href="#t72">T-72</a></p><p><b>En face de toi ?</b><a href="riposter.html#char">Riposter à un char</a></p></div>
+  </div>
+</article>
+<article data-camps="REBELLES" class="fiche" id="t72">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-t72.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">REBELLES</span></div>
+    <h2>T-72<small>Char</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>1344</dd></div><div><dt>Hommes</dt><dd>3</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">4 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>4 ✔</td><td>3</td><td>2</td></tr><tr><td>Canon de char</td><td>3 ✔</td><td>2</td><td>1</td></tr><tr><td>Missile BMP ou TOW</td><td>2</td><td>2</td><td>1</td></tr><tr><td>Missile ATGM</td><td>1</td><td>1</td><td>1</td></tr><tr><td>Drone FPV</td><td>6</td><td>4</td><td>2</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">C’est le char des REBELLES. Il ressemble au T-90, mais il n’a pas besoin de Recherche.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Son canon porte à 264 <span class="colle">m. <span class="c ok">✔ confirmé</span></span></li><li>De face, il faut 4 roquettes pour le <span class="colle">détruire. <span class="c ok">✔ confirmé</span></span></li><li>De face, le premier obus ennemi rebondit souvent.</li><li>Il a 3 fumigènes.</li><li>La fumée le cache des missiles et des <span class="colle">roquettes. <span class="c ok">✔ confirmé</span></span></li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Un seul missile ATGM le détruit, même de face.</li><li>Par derrière, 2 roquettes suffisent.</li><li>Il ne tire pas sur les hélicoptères.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Une usine, et rien d’autre.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Arrête-toi avant de tirer. À 264 m, il touche 3 fois sur 4 à l’arrêt, et 1 fois sur 9 en roulant.</li><li>Vise le côté ou l’arrière d’un char ennemi.</li><li>Appuie sur F pour viser <span class="colle">toi-même. <span class="c ok">✔ confirmé</span></span></li><li>Touché ? Lance FUMIGÈNE, recule avec R, puis va le recharger. Il ne fait rien de tout cela tout seul.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>À l’EST, un char demande une usine (340) et Recherche (260). Chez les REBELLES, l’usine suffit.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Tourner le dos à l’ennemi : par derrière, 2 roquettes suffisent.</p></section></div><div class="liens"><p><b>Il détruit</b><a href="#m2a3">M2A3</a><a href="#bmp">BMP</a></p><p><b>Il craint</b><a href="#atgm">Équipe ATGM</a><a href="#antichar">Équipe antichar</a></p><p><b>Du même genre</b><a href="#2a7v">2A7V</a><a href="#t90">T-90</a></p><p><b>En face de toi ?</b><a href="riposter.html#char">Riposter à un char</a></p></div>
+  </div>
+</article>
+<article data-camps="EST" class="fiche" id="bmp">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-bmp.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">EST</span></div>
+    <h2>BMP<small>Blindé</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>842</dd></div><div><dt>Hommes</dt><dd>3</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">3 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>3</td><td>2</td><td>1</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">Il transporte 16 hommes, et son missile menace les chars.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Son missile porte à 194 <span class="colle">m. <span class="c ok">✔ confirmé</span></span></li><li>Contre un char : 2 missiles de face ou de côté, 1 seul par derrière.</li><li>Il garde lui-même ses distances face à un <span class="colle">char. <span class="c ok">✔ confirmé</span></span></li><li>Il recharge tes hommes immobiles à moins de 35 m (4 caisses).</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Un seul obus de char le <span class="colle">détruit. <span class="c ok">✔ confirmé</span></span></li><li>Il craint aussi le missile ATGM, les pièges antichars, les mines et les drones.</li><li>Il ne tire pas sur les hélicoptères.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’acheter</h3><p>Quand tu veux transporter une escouade et menacer les chars en même temps.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Face à un char, reste à la distance de ton missile.</li><li>Touché ? Lance FUMIGÈNE, puis recule avec R.</li><li>Pour faire sortir tes hommes, donne l’ordre DÉBARQUER (Dismount).</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un char te montre son arrière à 150 m : un seul missile suffit.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Rester devant le canon d’un char : un seul obus détruit le <span class="colle">BMP. <span class="c ok">✔ confirmé</span></span></p></section></div><div class="liens"><p><b>Il transporte</b><a href="#fusiliers">Escouade fusiliers</a><a href="#antichar">Équipe antichar</a></p><p><b>Il craint</b><a href="#2a7v">2A7V</a><a href="#atgm">Équipe ATGM</a></p><p><b>À l’OUEST</b><a href="#m2a3">M2A3</a></p><p><b>En face de toi ?</b><a href="riposter.html#blinde">Riposter à un blindé</a></p></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-transports"><div class="titre-bloc"><h2>Transports et véhicules légers</h2></div><article data-camps="OUEST" class="fiche" id="m1130">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-m1130.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST</span></div>
+    <h2>M1130<small>Transport</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>430</dd></div><div><dt>Hommes</dt><dd>3</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">3 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>3</td><td>2</td><td>1</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">Il transporte 16 hommes, avec une mitrailleuse.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Sa mitrailleuse touche les hélicoptères jusqu’à 112 m.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Par derrière, une seule roquette le détruit.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’acheter</h3><p>Quand tu veux amener une escouade au front.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Fais un clic droit rapide sur lui pour faire monter tes <span class="colle">hommes. <span class="c ok">✔ confirmé</span></span></li><li>Pour les faire sortir, donne l’ordre DÉBARQUER (Dismount).</li><li>Touché ? Lance FUMIGÈNE, puis recule avec R.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Il a 16 places : une escouade de fusiliers (9), une équipe mitrailleuse (5), et il reste 2 places.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Donner un ordre à tes hommes quand ils sont encore assis dedans. Donne d’abord <span class="colle">DÉBARQUER. <span class="c nc">Non confirmé</span></span></p></section></div><div class="liens"><p><b>Il gêne</b><a href="#apache">Apache</a><a href="#hind">Hind</a></p><p><b>Il craint</b><a href="#antichar">Équipe antichar</a></p><p><b>À l’EST</b><a href="#btr80">BTR-80</a></p></div>
+  </div>
+</article>
+<article data-camps="EST" class="fiche" id="btr80">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-btr80.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">EST</span></div>
+    <h2>BTR-80<small>Transport</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>430</dd></div><div><dt>Hommes</dt><dd>3</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">3 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>3</td><td>2</td><td>1</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">Il transporte 16 hommes, avec deux mitrailleuses.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Ses mitrailleuses touchent les hélicoptères jusqu’à 112 m.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Par derrière, une seule roquette le détruit.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’acheter</h3><p>Quand tu veux amener une escouade au front.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Fais un clic droit rapide sur lui pour faire monter tes <span class="colle">hommes. <span class="c ok">✔ confirmé</span></span></li><li>Pour les faire sortir, donne l’ordre DÉBARQUER (Dismount).</li><li>Touché ? Lance FUMIGÈNE, puis recule avec R.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Il a 16 places : deux équipes mitrailleuses (10) et deux équipes antichars (6).</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Tourner son arrière vers l’ennemi : une seule roquette suffit.</p></section></div><div class="liens"><p><b>Il gêne</b><a href="#apache">Apache</a><a href="#uh-60">UH-60</a></p><p><b>Il craint</b><a href="#antichar">Équipe antichar</a></p><p><b>À l’OUEST</b><a href="#m1130">M1130</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST" class="fiche" id="mrap-ouest">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-mrap-ouest.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST</span></div>
+    <h2>MRAP (OUEST)<small lang="en">MRAP</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>440</dd></div><div><dt>Hommes</dt><dd>2</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">2 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>3</td><td>3</td><td>2</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">Il transporte 7 hommes, avec une mitrailleuse.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Sa mitrailleuse touche les hélicoptères jusqu’à 112 m.</li><li>Il recharge tes hommes immobiles à moins de 35 m (4 caisses).</li><li>Par le côté, il faut 3 roquettes pour le détruire, contre 2 pour le MRAP de l’EST.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’acheter</h3><p>Quand tu veux transporter une petite équipe et la recharger sur place.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Fais un clic droit rapide sur lui pour faire monter tes <span class="colle">hommes. <span class="c ok">✔ confirmé</span></span></li><li>Pour les faire sortir, donne l’ordre DÉBARQUER (Dismount).</li><li>Touché ? Recule avec R.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Il a 7 places : une équipe mitrailleuse (5) et une équipe MANPADS (2).</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Vouloir y mettre toute une escouade de fusiliers : elle compte 9 hommes.</p></section></div><div class="liens"><p><b>Il gêne</b><a href="#apache">Apache</a><a href="#hind">Hind</a></p><p><b>À l’EST</b><a href="#mrap-est">MRAP (EST)</a></p></div>
+  </div>
+</article>
+<article data-camps="EST" class="fiche" id="mrap-est">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-mrap-est.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">EST</span></div>
+    <h2>MRAP (EST)<small lang="en">MRAP</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>410</dd></div><div><dt>Hommes</dt><dd>2</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">2 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>3</td><td>2</td><td>2</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">Il transporte 8 hommes, avec une mitrailleuse.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Sa mitrailleuse touche les hélicoptères jusqu’à 112 m.</li><li>Il recharge tes hommes immobiles à moins de 35 m (4 caisses).</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’acheter</h3><p>Quand tu veux transporter une petite équipe et la recharger sur place.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Fais un clic droit rapide sur lui pour faire monter tes <span class="colle">hommes. <span class="c ok">✔ confirmé</span></span></li><li>Pour les faire sortir, donne l’ordre DÉBARQUER (Dismount).</li><li>Touché ? Lance FUMIGÈNE, puis recule avec R.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Il a 8 places : une équipe mitrailleuse (5) et une équipe antichar (3).</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Croire qu’il résiste autant que celui de l’OUEST : sur le côté, 2 roquettes suffisent.</p></section></div><div class="liens"><p><b>Il gêne</b><a href="#apache">Apache</a><a href="#uh-60">UH-60</a></p><p><b>À l’OUEST</b><a href="#mrap-ouest">MRAP (OUEST)</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST" class="fiche" id="utilitaire">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-utilitaire.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST et EST</span></div>
+    <h2>Véhicule utilitaire<small lang="en">Utility vehicle</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>227</dd></div><div><dt>Hommes</dt><dd>2</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340</small></dd></div><div><dt>Si tu le perds</dt><dd>1 ticket<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>3</td><td>2</td><td>1</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">Il transporte des blessés, des munitions ou une escouade.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il recharge tes hommes immobiles à moins de 35 m.</li><li>Il porte 8 caisses.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Il n’a pas d’arme.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’acheter</h3><p>Quand tes hommes se battent loin de leur base : il les transporte et il les recharge.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Fais un clic droit rapide sur lui pour faire monter tes <span class="colle">hommes. <span class="c ok">✔ confirmé</span></span></li><li>Pour les faire sortir, donne l’ordre DÉBARQUER (Dismount).</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Il coûte 227 et porte 8 caisses. Le camion de munitions coûte 308 et en porte 6.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>L’envoyer au combat : il n’a pas d’arme.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="#camion-munitions">Camion de munitions</a><a href="#ambulance">Ambulance</a></p></div>
+  </div>
+</article>
+<article data-camps="REBELLES" class="fiche" id="technical">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-technical.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">REBELLES</span></div>
+    <h2>Technical<small>Pick-up à mitrailleuse</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>390</dd></div><div><dt>Hommes</dt><dd>2</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">2 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>1</td><td>1</td><td>1</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">C’est un pick-up armé d’une mitrailleuse.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Sa mitrailleuse touche les hélicoptères jusqu’à 112 m.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Une seule roquette le détruit, même de face.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’acheter</h3><p>Quand tu veux une mitrailleuse qui touche les hélicoptères.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un hélicoptère passe à 100 m : sa mitrailleuse peut le toucher.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Rester devant des soldats armés de roquettes : une seule le détruit.</p></section></div><div class="liens"><p><b>Il gêne</b><a href="#apache">Apache</a><a href="#uh-60">UH-60</a></p><p><b>Il craint</b><a href="#antichar">Équipe antichar</a></p></div>
+  </div>
+</article>
+<article data-camps="REBELLES" class="fiche" id="4x4">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-4x4.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">REBELLES</span></div>
+    <h2>4x4<small>Véhicule léger</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>300</dd></div><div><dt>Hommes</dt><dd>4</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">2 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>1</td><td>1</td><td>1</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">C’est le véhicule le plus rapide.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Ses passagers tirent en roulant.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Une seule roquette le détruit, même de face.</li><li>Il coûte 4 hommes.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’acheter</h3><p>Quand tu veux arriver le premier sur un drapeau.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Fais un clic droit rapide sur lui pour faire monter tes <span class="colle">hommes. <span class="c ok">✔ confirmé</span></span></li><li>Pour les faire sortir, donne l’ordre DÉBARQUER (Dismount).</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tu passes devant une escouade ennemie sans t’arrêter : tes hommes tirent pendant que tu roules.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Le risquer pour rien : une seule roquette le détruit, et il coûte 4 hommes.</p></section></div><div class="liens"><p><b>Du même genre</b><a href="#technical">Technical</a></p></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-soutien"><div class="titre-bloc"><h2>Camions et soutien</h2></div><article data-camps="OUEST EST REBELLES" class="fiche" id="camion">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-camion.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Camion de ravitaillement<small lang="en">Supply lorry</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>135</dd></div><div><dt>Hommes</dt><dd>0</dd></div><div><dt>Vient de</dt><dd>Base<small>2 camions en plus par base, au maximum</small></dd></div><div><dt>Si tu le perds</dt><dd>1 ticket<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>1</td><td>1</td><td>1</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">Il apporte ton argent quand il décharge à une base. Pas de camion, pas d’argent.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il brouille les drones ennemis à 150 m, sauf le drone kamikaze.</li><li>S’il est détruit, tu récupères la moitié de son prix (sauf le camion gratuit du début).</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Une seule roquette le détruit.</li><li>S’il est détruit, la base ne rapporte plus tant qu’aucun camion n’y va.</li><li>Il ne recharge jamais les munitions de tes hommes.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’acheter</h3><p>Achète le deuxième tout de <span class="colle">suite. <span class="c nc">Non confirmé</span></span></p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Pose tes bases près d’un drapeau : la livraison peut être multipliée par 1,85.</li><li>Garde sa route libre jusqu’au bord de la carte. Si elle est coupée, elle devient grise et affiche BASE CUT OFF.</li><li>Gare un camion près de tes troupes quand des drones arrivent.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>L’ennemi détruit un camion que tu as payé 135 : tu récupères environ 67.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Attendre pour remplacer un camion détruit. Sans camion, ta base ne rapporte plus rien.</p></section></div><div class="liens"><p><b>À ne pas confondre</b><a href="#camion-munitions">Camion de munitions</a></p><p><b>Il craint</b><a href="#antichar">Équipe antichar</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="camion-munitions">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-camion-munitions.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Camion de munitions<small lang="en">Ammo truck</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd><span class="colle">308 <span class="c ok">✔ confirmé</span></span></dd></div><div><dt>Hommes</dt><dd>0</dd></div><div><dt>Vient de</dt><dd>Base<small>principale ou avancée</small></dd></div><div><dt>Si tu le perds</dt><dd>1 ticket<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>2 ✔</td><td>2 ✔</td><td>2 ✔</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">Il recharge les munitions de tes hommes.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il porte 6 caisses.</li><li>Chaque homme reçoit 3 chargeurs et 1 grenade, ou 1 roquette, ou 1 drone.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Il explose : ne colle pas tes hommes contre <span class="colle">lui. <span class="c nc">Non confirmé</span></span></li><li>Il n’apporte pas d’argent.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’acheter</h3><p>Quand les chargeurs de tes hommes sont vides.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Gare-le à moins de 35 m de tes hommes.</li><li>Laisse tes hommes immobiles : c’est là qu’ils se rechargent.</li><li>Choisis le camion, puis fais un clic droit sur une escouade : il la suit.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Ton escouade s’arrête à 20 m du camion : elle se recharge. À 50 m, elle est trop loin.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Le confondre avec le camion de ravitaillement, qui apporte l’argent mais ne recharge personne.</p></section></div><div class="liens"><p><b>Il recharge</b><a href="#fusiliers">Escouade fusiliers</a><a href="#mitrailleuse-equipe">Équipe mitrailleuse</a><a href="#antichar">Équipe antichar</a></p><p><b>À ne pas confondre</b><a href="#camion">Camion de ravitaillement</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="pelleteuse">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-pelleteuse.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Pelleteuse<small lang="en">Digger</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>320</dd></div><div><dt>Hommes</dt><dd>1</dd></div><div><dt>Vient de</dt><dd class="long">Usine ou base</dd></div><div><dt>Si tu le perds</dt><dd>1 ticket<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>2</td><td>2</td><td>1</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">Elle construit et elle creuse vite.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Tu en as déjà une au départ.</li><li>Elle récupère les épaves, et c’est de l’argent. C’est une astuce de joueurs.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Par derrière, une seule roquette la détruit.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’acheter</h3><p>Quand tu veux construire à deux endroits en même temps.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Choisis-la, puis fais un clic droit sur le chantier.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Ta pelleteuse creuse au front et ta base a besoin d’un bâtiment. Envoie des soldats sur le chantier : ils construisent aussi.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>En acheter une dès le début : tu en as déjà une.</p></section></div><div class="liens"><p><b>Elle construit</b><a href="argent.html#base-avancee">Base avancée</a><a href="argent.html#tranchee">Tranchée</a></p><p><b>Voir aussi</b><a href="commander.html#recuperer-epaves">Récupérer les épaves</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="char-pont">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-char-pont.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Char-pont<small lang="en">Bridge tank</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>240</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il pose un pont sur une rivière.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Tes véhicules roulent sur son <span class="colle">pont. <span class="c ok">✔ confirmé</span></span></li><li>Les camions passent seuls sur un pont <span class="colle">entier. <span class="c nc">Non confirmé</span></span></li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Un pont cassé ne se répare pas : il faut un autre <span class="colle">char-pont. <span class="c nc">Non confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Une carte avec une rivière, en Lignes de front.</p><p>En Escarmouche, l’OUEST et l’EST ont aussi besoin de Recherche (260).</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Ta base avancée est coupée par une rivière ? Pose un char-pont.</li><li>En mode Défendre, les vagues ennemies en amènent. Détruis-les avant qu’ils posent leur <span class="colle">pont. <span class="c ok">✔ confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Le seul pont vers ta base avancée est cassé. Avec 240, un char-pont t’ouvre un nouveau <span class="colle">passage. <span class="c nc">Non confirmé</span></span></p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>En acheter un sur une carte sans rivière : il ne te sert à rien.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="commander.html#passer-riviere">Passer une rivière</a><a href="modes.html#lignes-de-front">LIGNES DE FRONT</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST EST REBELLES" class="fiche" id="ambulance">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-ambulance.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Ambulance<small lang="en">Ambulance</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>210</dd></div><div><dt>Hommes</dt><dd>2</dd></div><div><dt>Vient de</dt><dd class="long">Tente médicale<small>prix : 160 ; une ambulance par tente</small></dd></div><div><dt>Si tu le perds</dt><dd>1 ticket<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle va chercher jusqu’à 4 blessés.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Elle a ses propres <span class="colle">médecins. <span class="c ok">✔ confirmé</span></span></li><li>Elle lance des fumigènes en <span class="colle">arrivant. <span class="c ok">✔ confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Une tente médicale.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Clique sur la tente, puis sur FORMER AMBULANCE (TRAIN AMBULANCE).</li><li>Si elle ne peut pas atteindre tes blessés, le jeu te le <span class="colle">dit. <span class="c ok">✔ confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tu as 6 blessés : elle fait deux voyages, car elle en prend 4 à la fois.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Vouloir deux ambulances avec une seule tente médicale : c’est une par tente.</p></section></div><div class="liens"><p><b>Vient de</b><a href="argent.html#tente-medicale">Tente médicale</a></p><p><b>Voir aussi</b><a href="argent.html#evacuer">Brancardiers et ambulance</a></p></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-artillerie"><div class="titre-bloc"><h2>Artillerie et antiaérien</h2></div><article data-camps="OUEST" class="fiche" id="m119">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-m119.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST</span></div>
+    <h2>M119 Howitzer<small>Canon</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>650</dd></div><div><dt>Hommes</dt><dd>3</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340 ; il faut aussi Recherche : 260</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">2 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>5</td><td>3</td><td>2</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">Ce canon frappe de loin, de 72 à 520 m.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il porte 14 obus et en tire un toutes les 11 secondes.</li><li>Il s’installe en 7,4 secondes.</li><li>Il peut viser devant un véhicule qui roule.</li><li>Quand il tire, il n’apparaît pas sur la carte.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Il ne tire pas à moins de 72 m.</li><li>Il met 13 secondes à se replier.</li><li>Un ennemi à l’abri le craint moins : bunker, tranchée ou tunnel.</li><li>Près d’une base principale (HQ), la défense ennemie abat ses <span class="colle">tirs. <span class="c ok">✔ confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Une usine et Recherche.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Fais un clic droit pour le poser.</li><li>Fais un autre clic droit pour dessiner la zone visée.</li><li>Pour arrêter le tir, clique sur CEASE FIRE sur sa carte.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Il tire ses 14 obus, un toutes les 11 secondes : il lui faut un peu moins de 2 minutes et demie.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Le poser trop près : à moins de 72 m, il ne tire pas.</p></section></div><div class="liens"><p><b>Du même genre</b><a href="#grad">Grad</a><a href="#katyusha">Katyusha</a><a href="#mortiers">Section de mortiers</a></p><p><b>Voir aussi</b><a href="commander.html#poser-artillerie">Poser un canon ou une artillerie</a><a href="commander.html#proteger-artillerie">Se protéger de l’artillerie</a></p><p><b>En face de toi ?</b><a href="riposter.html#artillerie">Riposter à l’artillerie</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST" class="fiche" id="flakpanzer">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-flakpanzer.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST</span></div>
+    <h2>Flakpanzer<small>Antiaérien</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>400</dd></div><div><dt>Hommes</dt><dd>3</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340</small></dd></div><div><dt>Si tu le perds</dt><dd>1 ticket<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>3</td><td>2</td><td>1</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">Il abat les hélicoptères et les drones.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il arrête aussi le drone kamikaze.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Par derrière, une seule roquette le détruit.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’acheter</h3><p>Dès que l’ennemi utilise des hélicoptères ou des drones.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Contre une frappe aérienne, place-le en avant de tes chars, du côté d’où vient l’avion.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un drone kamikaze arrive. Les fusils ne l’arrêtent pas ; le Flakpanzer, si.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Le garder derrière tes chars : contre une frappe aérienne, sa place est devant.</p></section></div><div class="liens"><p><b>Il abat</b><a href="#apache">Apache</a><a href="#uh-60">UH-60</a><a href="#hind">Hind</a></p><p><b>Il craint</b><a href="#antichar">Équipe antichar</a></p><p><b>À pied</b><a href="#manpads">Équipe MANPADS</a></p><p><b>À l’EST</b><a href="#kub">Kub</a></p></div>
+  </div>
+</article>
+<article data-camps="EST" class="fiche" id="grad">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-grad.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">EST</span></div>
+    <h2>Grad<small>Lance-roquettes</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>671</dd></div><div><dt>Hommes</dt><dd>3</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">2 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>1</td><td>1</td><td>1</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">Il lance une salve de roquettes sur une zone, de 45 à 272 m.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il tire 30 roquettes par salve.</li><li>Il se recharge, revient et tire de nouveau sur le même cercle tant que tu ne changes pas l’ordre.</li><li>Quand il tire, il n’apparaît pas sur la carte.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Une seule roquette le détruit.</li><li>Il lui faut 60 secondes pour se recharger.</li><li>Un ennemi à l’abri le craint moins : bunker, tranchée ou tunnel.</li><li>Près d’une base principale (HQ), la défense ennemie abat ses <span class="colle">tirs. <span class="c ok">✔ confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’acheter</h3><p>Quand des ennemis sont regroupés à découvert.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Donne-lui un cercle à viser.</li><li>Pour arrêter le tir, clique sur CEASE FIRE sur sa carte.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>En trois salves, il lance 90 roquettes. Entre deux salves, il se recharge pendant 60 secondes.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Avancer tes hommes dans le cercle visé : il continue de tirer tant que tu ne changes pas l’ordre.</p></section></div><div class="liens"><p><b>Du même genre</b><a href="#m119">M119 Howitzer</a><a href="#tos-1a">TOS-1A</a><a href="#katyusha">Katyusha</a></p><p><b>En face de toi ?</b><a href="riposter.html#artillerie">Riposter à l’artillerie</a></p></div>
+  </div>
+</article>
+<article data-camps="EST" class="fiche" id="tos-1a">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-tos-1a.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">EST</span></div>
+    <h2>TOS-1A<small>Lance-roquettes lourd</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>2000</dd></div><div><dt>Hommes</dt><dd>3</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340 ; il faut aussi Recherche : 260</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">2 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>1</td><td>1</td><td>1</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">Il lance 24 roquettes, de 50 à 188 m.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Tu choisis toi-même chaque cible avant la salve.</li><li>Quand il tire, il n’apparaît pas sur la carte.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Une seule roquette le détruit.</li><li>S’il est détruit alors qu’il est encore chargé, il explose et rase tout autour de lui.</li><li>Un ennemi à l’abri le craint moins : bunker, tranchée ou tunnel.</li><li>Près d’une base principale (HQ), la défense ennemie abat ses <span class="colle">tirs. <span class="c ok">✔ confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Une usine et Recherche.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Fais un clic droit, puis clique sur les cibles.</li><li>Clique sur FIRE pour lancer la salve.</li><li>Tiens tes hommes loin de lui.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>L’ennemi est à 200 m : c’est trop loin, car il tire jusqu’à 188 m. Approche-le avant de choisir tes cibles.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Le garder chargé au milieu de tes hommes : s’il est détruit, il explose et rase tout autour.</p></section></div><div class="liens"><p><b>Du même genre</b><a href="#grad">Grad</a><a href="#katyusha">Katyusha</a></p><p><b>Son ordre</b><a href="commander.html#tirer-salve">FIRE</a></p><p><b>En face de toi ?</b><a href="riposter.html#artillerie">Riposter à l’artillerie</a></p></div>
+  </div>
+</article>
+<article data-camps="REBELLES" class="fiche" id="katyusha">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-katyusha.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">REBELLES</span></div>
+    <h2>Katyusha<small>Lance-roquettes</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>186</dd></div><div><dt>Hommes</dt><dd>3</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">2 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>1</td><td>1</td><td>1</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">Elle lance une salve de roquettes, de 38 à 272 m.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>C’est l’artillerie la moins chère.</li><li>Quand elle tire, elle n’apparaît pas sur la carte.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Elle est peu précise.</li><li>Une seule roquette la détruit.</li><li>Un ennemi à l’abri la craint moins : bunker, tranchée ou tunnel.</li><li>Près d’une base principale (HQ), la défense ennemie abat ses <span class="colle">tirs. <span class="c ok">✔ confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’acheter</h3><p>Quand tu veux de l’artillerie pour peu d’argent.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une Katyusha coûte 186 : pour 744, tu en as 4.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Viser une seule petite cible : elle est peu précise.</p></section></div><div class="liens"><p><b>Du même genre</b><a href="#grad">Grad</a><a href="#scud">Scud</a></p><p><b>En face de toi ?</b><a href="riposter.html#artillerie">Riposter à l’artillerie</a></p></div>
+  </div>
+</article>
+<article data-camps="REBELLES" class="fiche" id="scud">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-scud.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">REBELLES</span></div>
+    <h2>Scud<small>Missile</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd><span class="colle">2200 <span class="c ok">✔ confirmé</span></span></dd></div><div><dt>Hommes</dt><dd>3</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">2 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>1</td><td>1</td><td>1</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">Il lance un missile, de 110 à 364 m.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il ne bloque plus les autres véhicules pendant sa <span class="colle">recharge. <span class="c ok">✔ confirmé</span></span></li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Sa mise en place est longue.</li><li>Une seule roquette le détruit.</li><li>Après le tir, il doit rentrer à la <span class="colle">base. <span class="c ok">✔ confirmé</span></span></li><li>Sa recharge prend 120 secondes : 20 caisses, en 4 fois 30 secondes.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’acheter</h3><p>Quand une cible importante vaut un missile : il coûte 2200.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Choisis bien ta cible : il n’a qu’un missile.</li><li>Garde la route libre jusqu’à ta base pour sa recharge.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tu tires à la 10e minute. Il rentre et se recharge pendant 2 minutes : pas d’autre tir avant la 12e minute.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Couper sa route de retour : il doit rentrer à la base pour se <span class="colle">recharger. <span class="c ok">✔ confirmé</span></span></p></section></div><div class="liens"><p><b>Du même genre</b><a href="#katyusha">Katyusha</a></p><p><b>En face de toi ?</b><a href="riposter.html#artillerie">Riposter à l’artillerie</a></p></div>
+  </div>
+</article>
+<article data-camps="EST" class="fiche" id="kub">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-kub.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">EST</span></div>
+    <h2>Kub<small>Antiaérien</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>285</dd></div><div><dt>Hommes</dt><dd>3</dd></div><div><dt>Vient de</dt><dd>Usine<small>prix : 340</small></dd></div><div><dt>Si tu le perds</dt><dd>1 ticket<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    <div class="membres coups-fiche"><h3>Coups pour le détruire</h3><table><tr><th scope="col"></th><th scope="col">face</th><th scope="col">côté</th><th scope="col">arrière</th></tr><tr><td>Roquette</td><td>3</td><td>2</td><td>1</td></tr></table></div>
+  </div>
+  <div class="droite">
+    <p class="sert">Il abat un hélicoptère avec un seul missile.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Un de ses missiles, tiré de près, arrête aussi un drone kamikaze.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Par derrière, une seule roquette le détruit.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’acheter</h3><p>Dès que l’ennemi utilise des hélicoptères.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Contre une frappe aérienne, place-le en avant de tes chars, du côté d’où vient l’avion.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Deux hélicoptères arrivent. Il te faut 2 missiles Kub, contre 4 missiles MANPADS.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Le laisser sans soldats autour : par derrière, une seule roquette le détruit.</p></section></div><div class="liens"><p><b>Il abat</b><a href="#apache">Apache</a><a href="#uh-60">UH-60</a></p><p><b>Il craint</b><a href="#antichar">Équipe antichar</a></p><p><b>À pied</b><a href="#manpads">Équipe MANPADS</a></p><p><b>À l’OUEST</b><a href="#flakpanzer">Flakpanzer</a></p></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-helicos"><div class="titre-bloc"><h2>Les hélicoptères</h2></div><article data-camps="OUEST" class="fiche" id="apache">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-apache.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST</span></div>
+    <h2>Apache<small>Hélicoptère de combat</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>1552</dd></div><div><dt>Hommes</dt><dd>3</dd></div><div><dt>Vient de</dt><dd>Héliport<small>prix : 300 ; un héliport par appareil</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">4 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il attaque avec des roquettes et un canon.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Les fusils ne lui font rien.</li><li>Une fois rappelé, il part tout de suite, même sous le <span class="colle">feu. <span class="c ok">✔ confirmé</span></span></li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Un missile Kub ou 2 missiles MANPADS l’abattent.</li><li>Le Flakpanzer et les mitrailleuses le touchent aussi.</li><li>Depuis les mises à jour du 25 décembre, il esquive les missiles MANPADS beaucoup moins longtemps.</li><li>Quand tu le rappelles, il avance encore d’environ 34 m.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Un héliport. En Escarmouche, il faut aussi Recherche (260).</p><p>En Escarmouche, aucun hélicoptère sur VILLE SOVIÉTIQUE (Soviet City) ni Industrial Town.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>En Escarmouche, compte l’héliport (300), Recherche (260) et l’appareil (1552) : 2112 en tout.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Survoler une équipe MANPADS : 2 missiles l’abattent.</p></section></div><div class="liens"><p><b>Il craint</b><a href="#manpads">Équipe MANPADS</a><a href="#flakpanzer">Flakpanzer</a><a href="#kub">Kub</a></p><p><b>À l’EST</b><a href="#hind">Hind</a><a href="#ka-52">KA-52</a></p><p><b>En face de toi ?</b><a href="riposter.html#helico">Riposter à un hélico</a></p></div>
+  </div>
+</article>
+<article data-camps="OUEST" class="fiche" id="uh-60">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-uh-60.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST</span></div>
+    <h2>UH-60<small>Hélicoptère de transport</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>1287</dd></div><div><dt>Hommes</dt><dd>4</dd></div><div><dt>Vient de</dt><dd>Héliport<small>prix : 300 ; un héliport par appareil</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">4 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il transporte 12 hommes, qui descendent à la <span class="colle">corde. <span class="c ok">✔ confirmé</span></span></p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il emporte plus qu’une escouade de fusiliers complète.</li><li>Les fusils ne lui font rien.</li><li>Une fois rappelé, il part tout de suite, même sous le <span class="colle">feu. <span class="c ok">✔ confirmé</span></span></li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Un missile Kub ou 2 missiles MANPADS l’abattent.</li><li>Le Flakpanzer et les mitrailleuses le touchent aussi.</li><li>Depuis les mises à jour du 25 décembre, il esquive les missiles MANPADS beaucoup moins longtemps.</li><li>Quand tu le rappelles, il avance encore d’environ 34 m.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Un héliport. En Escarmouche, il faut aussi Recherche (260).</p><p>En Escarmouche, aucun hélicoptère sur VILLE SOVIÉTIQUE (Soviet City) ni Industrial Town.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Il a 12 places : une escouade de fusiliers (9) et une équipe antichar (3).</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>L’acheter pour attaquer : il sert à transporter des hommes.</p></section></div><div class="liens"><p><b>Il transporte</b><a href="#fusiliers">Escouade fusiliers</a><a href="#antichar">Équipe antichar</a></p><p><b>Il craint</b><a href="#manpads">Équipe MANPADS</a><a href="#kub">Kub</a></p><p><b>À l’EST</b><a href="#hind">Hind</a></p><p><b>En face de toi ?</b><a href="riposter.html#helico">Riposter à un hélico</a></p></div>
+  </div>
+</article>
+<article data-camps="EST" class="fiche" id="hind">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-hind.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">EST</span></div>
+    <h2>Hind<small>Hélicoptère de combat</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>1552</dd></div><div><dt>Hommes</dt><dd>3</dd></div><div><dt>Vient de</dt><dd>Héliport<small>prix : 300 ; un héliport par appareil</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">4 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il attaque avec des roquettes et un canon, et il transporte 12 hommes.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Les fusils ne lui font rien.</li><li>Une fois rappelé, il part tout de suite, même sous le <span class="colle">feu. <span class="c ok">✔ confirmé</span></span></li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Un missile Kub ou 2 missiles MANPADS l’abattent.</li><li>Le Flakpanzer et les mitrailleuses le touchent aussi.</li><li>Depuis les mises à jour du 25 décembre, il esquive les missiles MANPADS beaucoup moins longtemps.</li><li>Quand tu le rappelles, il avance encore d’environ 37 m.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Un héliport. En Escarmouche, il faut aussi Recherche (260).</p><p>En Escarmouche, aucun hélicoptère sur VILLE SOVIÉTIQUE (Soviet City) ni Industrial Town.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Il attaque, puis il dépose une escouade de fusiliers : 9 hommes, pour 12 places.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Le rappeler trop tard : il avance encore d’environ 37 m avant de partir.</p></section></div><div class="liens"><p><b>Il craint</b><a href="#manpads">Équipe MANPADS</a><a href="#flakpanzer">Flakpanzer</a><a href="#kub">Kub</a></p><p><b>À l’OUEST</b><a href="#apache">Apache</a><a href="#uh-60">UH-60</a></p><p><b>En face de toi ?</b><a href="riposter.html#helico">Riposter à un hélico</a></p></div>
+  </div>
+</article>
+<article data-camps="EST" class="fiche" id="ka-52">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-ka-52.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">EST</span></div>
+    <h2>KA-52<small>Hélicoptère de combat</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>1552</dd></div><div><dt>Hommes</dt><dd>2</dd></div><div><dt>Vient de</dt><dd>Héliport<small>prix : 300 ; un héliport par appareil</small></dd></div><div><dt>Si tu le perds</dt><dd class="long">4 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il attaque avec ses 40 roquettes.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il ne coûte que 2 hommes.</li><li>Les fusils ne lui font rien.</li><li>Une fois rappelé, il part tout de suite, même sous le <span class="colle">feu. <span class="c ok">✔ confirmé</span></span></li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Il n’a pas de canon.</li><li>Un missile Kub ou 2 missiles MANPADS l’abattent.</li><li>Le Flakpanzer et les mitrailleuses le touchent aussi.</li><li>Depuis les mises à jour du 25 décembre, il esquive les missiles MANPADS beaucoup moins longtemps.</li><li>Quand tu le rappelles, il avance encore d’environ 35 m.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Un héliport. En Escarmouche, il faut aussi Recherche (260).</p><p>En Escarmouche, aucun hélicoptère sur VILLE SOVIÉTIQUE (Soviet City) ni Industrial Town.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Il coûte le même prix que le Hind (1552), mais il ne demande que 2 hommes au lieu de 3.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Lancer toutes ses roquettes d’un coup : il n’a pas de canon pour continuer.</p></section></div><div class="liens"><p><b>Il craint</b><a href="#manpads">Équipe MANPADS</a><a href="#flakpanzer">Flakpanzer</a><a href="#kub">Kub</a></p><p><b>À l’OUEST</b><a href="#apache">Apache</a></p><p><b>En face de toi ?</b><a href="riposter.html#helico">Riposter à un hélico</a></p></div>
+  </div>
+</article>
+  </section>
+
+<section class="feuille choisir" id="f-que-choisir"><h2>Que choisir ? <span class="c nc">Non confirmé</span></h2><table class="liste-t"><tr class="tetes"><th scope="col">Quand</th><th scope="col">Quoi</th><th scope="col">Fiche</th></tr><tr id="des-le-debut"><td>Dès le début</td><td data-t="Quoi"><div class="v">Deux escouades de fusiliers, puis une mitrailleuse.</div></td><td data-t="Fiche"><div class="v"><a class="aller" href="#fusiliers">Escouade fusiliers</a> <a class="aller" href="#mitrailleuse-equipe">Équipe mitrailleuse</a></div></td></tr><tr id="des-les-premiers-vehicules"><td>Dès les premiers véhicules</td><td data-t="Quoi"><div class="v">Une équipe antichar.</div></td><td data-t="Fiche"><div class="v"><a class="aller" href="#antichar">Équipe antichar</a></div></td></tr><tr id="avant-le-premier-char-ennemi"><td>Avant le premier char ennemi</td><td data-t="Quoi"><div class="v">Une équipe ATGM.</div></td><td data-t="Fiche"><div class="v"><a class="aller" href="#atgm">Équipe ATGM</a></div></td></tr><tr id="des-qu-un-helico-apparait"><td>Dès qu’un hélico apparaît</td><td data-t="Quoi"><div class="v">Une équipe MANPADS.</div></td><td data-t="Fiche"><div class="v"><a class="aller" href="#manpads">Équipe MANPADS</a></div></td></tr><tr id="quand-tu-as-des-vehicules"><td>Quand tu as des véhicules</td><td data-t="Quoi"><div class="v">Le génie, pour les réparer.</div></td><td data-t="Fiche"><div class="v"><a class="aller" href="#genie">Génie</a></div></td></tr><tr id="ennemi-bien-retranche"><td>Ennemi bien retranché</td><td data-t="Quoi"><div class="v">Une section de mortiers.</div></td><td data-t="Fiche"><div class="v"><a class="aller" href="#mortiers">Section de mortiers</a></div></td></tr></table></section></div></div>
+</main>
+<footer>
+  <span><span class="c ok">✔ confirmé</span> le studio l’a écrit, ou deux sources le disent</span>
+  <span><b>Sans étiquette</b> : lu à un seul endroit, souvent le wiki des joueurs</span>
+  <span><span class="c nc">Non confirmé</span> à prendre avec prudence</span>
+  <span class="sign">Nous n’avons rien essayé dans le jeu · Non officiel, sans lien avec RBGames · <a href="sources.html">Nos sources</a> · Hitmano</span>
+</footer>
+<script>
+// Filtre par camp. Sans ce script, les boutons restent cachés et toutes les fiches se lisent.
+{const $=(q,e=document)=>[...e.querySelectorAll(q)],barre=document.querySelector('.camps'),toutes=$('.famille .fiche');
+const filtrer=camp=>{
+  toutes.forEach(f=>f.hidden=!!camp&&!f.dataset.camps.split(' ').includes(camp));
+  $('.groupe').forEach(g=>g.hidden=!$('.fiche',g).some(f=>!f.hidden));
+  $('.rail li').forEach(l=>{const c=document.getElementById(l.firstElementChild.hash?.slice(1));l.hidden=!!c&&c.hidden});
+  $('.famille').forEach(s=>{const n=$('.fiche',s).filter(f=>!f.hidden).length,t=document.querySelector('.menace[href="#'+s.id+'"]'),d=document.querySelector('.rail [data-f="'+s.id+'"]');
+    s.hidden=t.hidden=d.hidden=!n;t.querySelector('.combien').textContent=d.querySelector('i').textContent=n});
+  $('button',barre).forEach(b=>b.setAttribute('aria-pressed',b.dataset.camp===camp));
+  barre.lastElementChild.textContent=toutes.filter(f=>!f.hidden&&f.id!=='grades').length+' unités';
+  dispatchEvent(new Event('scroll'))};
+barre.addEventListener('click',e=>{const b=e.target.closest('button');if(b)filtrer(b.dataset.camp)});
+// Un lien vers une fiche cachée remet « Tous », puis y va
+const montrer=h=>{const c=h.length>1&&document.getElementById(h.slice(1));if(c&&c.closest('[hidden]'))filtrer('');return c};
+addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a)montrer(a.hash)},true);
+addEventListener('hashchange',()=>{const c=montrer(location.hash);if(c)c.scrollIntoView()});
+barre.hidden=false;filtrer('')}
+</script><script src="site.js?v=74787ba5"></script></body></html>

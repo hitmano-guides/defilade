@@ -1,0 +1,372 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Appuis aériens · Defilade, guide de joueur</title><meta name="description" content="Les frappes, les drones, et ce que chaque arme détruit."><link rel="canonical" href="https://guide.defilade.xperium.be/appuis.html"><meta name="author" content="Hitmano"><meta name="theme-color" content="#141c16"><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Defilade, le guide à couvert"><meta property="og:title" content="Appuis aériens · Defilade, guide de joueur"><meta property="og:description" content="Les frappes, les drones, et ce que chaque arme détruit."><meta property="og:url" content="https://guide.defilade.xperium.be/appuis.html"><meta property="og:image" content="https://guide.defilade.xperium.be/partage/apercu.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Un char au coucher du soleil, avec le titre Defilade, le guide à couvert"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/png" sizes="64x64" href="partage/icone-64.png"><link rel="stylesheet" href="style.css?v=137e41f4"><link rel="stylesheet" href="fiches.css?v=ebbfd92e"><link rel="stylesheet" href="compact.css?v=933d8841"><noscript><style>form.cherche{display:none}</style></noscript></head><body><a class="aller-contenu" href="#contenu">Aller au contenu</a>
+<img class="relief" src="relief.svg" alt="">
+<header>
+  <a class="marque" href="index.html"><b>DEFILADE</b><span>le guide à couvert</span></a>
+  <nav aria-label="Rubriques"><a href="commencer.html">Commencer</a><a href="riposter.html">Riposter</a><a href="commander.html">Commander</a><a href="unites.html">Unités</a><a href="appuis.html" class="ici" aria-current="page">Appuis aériens</a><a href="argent.html">Argent et construction</a><a href="modes.html">Modes et cartes</a><a href="mots.html">Mots du jeu</a><a href="ca-a-change.html">Ça a changé</a><a href="depannage.html">Dépannage</a></nav>
+  <form class="cherche" role="search" autocomplete="off"><input id="champ-recherche" type="search" placeholder="Chercher : char, drone, camion…" aria-label="Chercher dans le guide, en français ou en anglais" aria-controls="reponses" aria-expanded="false" autocomplete="off" spellcheck="false" data-index="index-recherche.js?v=07b90d9f"><div class="reponses-cadre" hidden><p role="status"></p><ul id="reponses"></ul></div></form>
+</header>
+<div class="version"><b>Jeu en 0.1.277</b> · page mise à jour d’après les notes officielles le 26/12/2026</div>
+<section class="tableau bandeau court" style="background-image:url('images/bandeau-appuis.webp')"><div class="mots"><h1>Appuis aériens</h1><p>Les frappes, les drones, et ce que chaque arme détruit.</p></div></section>
+<main id="contenu" tabindex="-1">
+<div class="titre-bloc"><h2>Choisis une famille</h2></div>
+<div class="menaces familles" style="--n:3"><a class="menace" href="#f-frappes"><span class="combien">6</span><span class="vue"><img src="images/menace-frappe.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Appuis aériens</b><span class="geste">Chers, mais ils nettoient tout</span></a><a class="menace" href="#f-drones"><span class="combien">6</span><span class="vue"><img src="images/menace-drone.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Avions et drones</b><span class="geste">Voir de haut, frapper de haut</span></a><a class="menace" href="#f-armes"><span class="combien">11</span><span class="vue"><img src="images/fiche-roquette.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Armes et munitions</b><span class="geste">Qui détruit quoi</span></a></div>
+<p class="lire"><b>Sans étiquette :</b> lu à un seul endroit, souvent le wiki des joueurs.</p>
+
+<div class="catalogue"><nav class="rail" aria-label="Dans cette page"><b>Sur cette page</b><details data-f="f-frappes" open><summary>Appuis aériens<i>6</i></summary><ul><li><a href="#frappe-aerienne">FRAPPE AÉRIENNE<i>2000</i></a></li><li><a href="#frappe-avion">FRAPPE A-10 ou SU-35<i>900</i></a></li><li><a href="#bombe-guidee">BOMBE GUIDÉE<i>1500</i></a></li><li><a href="#largage-mines">LARGAGE DE MINES<i>2000</i></a></li><li><a href="#napalm">NAPALM<i>2000</i></a></li><li><a href="#bombe-nucleaire">BOMBE NUCLÉAIRE</a></li></ul></details><details data-f="f-drones"><summary>Avions et drones<i>6</i></summary><ul><li><a href="#a10">A-10</a></li><li><a href="#su35">SU-35</a></li><li><a href="#drone-reco">Drone de reconnaissance</a></li><li><a href="#drone-fpv">Drone FPV</a></li><li><a href="#drone-kamikaze">DRONE KAMIKAZE</a></li><li><a href="#drone-terrestre">DRONE TERRESTRE<i>270</i></a></li></ul></details><details data-f="f-armes"><summary>Armes et munitions<i>11</i></summary><ul><li><a href="#fusil">Fusil</a></li><li><a href="#fusil-precision">Fusil de précision</a></li><li><a href="#arme-mitrailleuse">Mitrailleuse</a></li><li><a href="#roquette">ROQUETTE</a></li><li><a href="#missile-antichar">Missile antichar</a></li><li><a href="#canon-char">Canon de char</a></li><li><a href="#missile-blinde">Missile BMP ou TOW du M2A3</a></li><li><a href="#missile-antiaerien">Missile antiaérien</a></li><li><a href="#obus-mortier">Obus de mortier</a></li><li><a href="#grenade">GRENADE</a></li><li><a href="#fumigene">FUMIGÈNE</a></li></ul></details></nav><div><section class="famille" id="f-frappes"><div class="titre-bloc"><h2>Les appuis aériens</h2></div><article class="fiche" id="frappe-aerienne">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-frappe-aerienne.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST et EST</span></div>
+    <h2>FRAPPE AÉRIENNE<small lang="en">Air strike</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>2000</dd></div><div><dt>Bombes</dt><dd>10</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">10 bombes tombent le long d’une ligne que tu traces.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>L’ennemi peut l’éviter en écartant ses véhicules de plus de 55 m.</li><li>En Escarmouche, sur les cartes de ville comme VILLE SOVIÉTIQUE (Soviet City), tu n’as aucune frappe.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Un héliport (300). En Escarmouche, il faut aussi Recherche (260).</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Clique sur sa carte, dans la barre de commande.</li><li>Trace la ligne sur la carte.</li><li>Si l’ennemi t’en envoie une, le jeu écrit FRAPPE AÉRIENNE EN APPROCHE. Clique sur le message pour voir la cible.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Des véhicules ennemis avancent en file. Trace la ligne sur leur route : 10 bombes tombent dessus.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>La payer (2000) pour un seul véhicule. Une frappe A-10 ou SU-35 coûte 900.</p></section></div><div class="liens"><p><b>S’en protéger</b><a href="commander.html#proteger-frappe">Se protéger d’une frappe aérienne</a></p><p><b>En face de toi ?</b><a href="riposter.html#frappe">Riposter à une frappe</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="frappe-avion">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-a10.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST et EST</span></div>
+    <h2>FRAPPE A-10 ou SU-35</h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>900</dd></div><div><dt>OUEST</dt><dd>A-10</dd></div><div><dt>EST</dt><dd>SU-35</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Un avion frappe dans un cercle, là où tu vois.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>C’est la frappe la moins chère.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Tu dois voir l’endroit visé.</li><li>Un seul avion à la fois : A-10 ou SU-35, bombe guidée et napalm partagent la même place.</li><li>En Escarmouche, sur les cartes de ville comme VILLE SOVIÉTIQUE (Soviet City), tu n’as aucune frappe.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Un héliport (300). En Escarmouche, il faut aussi Recherche (260).</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Clique sur sa carte, dans la barre de commande.</li><li>Place le cercle sur un endroit que tu vois.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Pour 1800, tu paies deux frappes A-10 ou SU-35. La FRAPPE AÉRIENNE, celle qui suit une ligne, coûte 2000.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Viser un endroit que tu ne vois pas. Envoie d’abord un drone ou une escouade.</p></section></div><div class="liens"><p><b>Ses avions</b><a href="#a10">A-10</a><a href="#su35">SU-35</a></p><p><b>S’en protéger</b><a href="commander.html#proteger-frappe">Se protéger d’une frappe aérienne</a></p><p><b>En face de toi ?</b><a href="riposter.html#frappe">Riposter à une frappe</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="bombe-guidee">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-bombe-guidee.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST et EST</span></div>
+    <h2>BOMBE GUIDÉE<small lang="en">Guided bomb</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>1500</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle tombe sur un repère et détruit un char.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Elle ne suit pas sa cible : un char qui bouge lui échappe.</li><li>Un seul avion à la fois : A-10 ou SU-35, bombe guidée et napalm partagent la même place.</li><li>En Escarmouche, sur les cartes de ville comme VILLE SOVIÉTIQUE (Soviet City), tu n’as aucune frappe.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Un héliport (300). En Escarmouche, il faut aussi Recherche (260).</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Clique sur sa carte, dans la barre de commande.</li><li>Pose le repère sur un char à l’arrêt.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une mine a cassé la chenille d’un char ennemi : il ne bouge plus. Pose le repère dessus.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Viser un char qui roule : la bombe ne le suit pas.</p></section></div><div class="liens"><p><b>Elle détruit</b><a href="unites.html#2a7v">2A7V</a></p><p><b>S’en protéger</b><a href="commander.html#proteger-frappe">Se protéger d’une frappe aérienne</a></p><p><b>En face de toi ?</b><a href="riposter.html#frappe">Riposter à une frappe</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="largage-mines">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-largage-mines.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST et EST</span></div>
+    <h2>LARGAGE DE MINES<small lang="en">Mine drop</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>2000</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Un avion pose des mines le long d’une ligne.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>En Escarmouche, sur les cartes de ville comme VILLE SOVIÉTIQUE (Soviet City), tu n’as aucune frappe.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Un héliport (300). En Escarmouche, il faut aussi Recherche (260).</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Clique sur sa carte, dans la barre de commande.</li><li>Trace la ligne des mines.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Des chars arrivent par une route : trace une ligne de mines devant eux.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Compter dessus pour toute la partie : ces mines disparaissent après quelques <span class="colle">minutes. <span class="c nc">Non confirmé</span></span></p></section></div><div class="liens"><p><b>Voir aussi</b><a href="argent.html#mines">Mines</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="napalm">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-napalm.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST et EST</span></div>
+    <h2>NAPALM<small lang="en">Napalm</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>2000</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il brûle toute une bande de terrain.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Personne ne survit dans la bande.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Un seul avion à la fois : A-10 ou SU-35, bombe guidée et napalm partagent la même place.</li><li>En Escarmouche, sur les cartes de ville comme VILLE SOVIÉTIQUE (Soviet City), tu n’as aucune frappe.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Un héliport (300). En Escarmouche, il faut aussi Recherche (260).</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Clique sur sa carte, dans la barre de commande.</li><li>Tiens tes propres hommes loin de la bande.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Plusieurs escouades ennemies sont au même endroit : couvre-les avec la bande.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Le lancer près de tes hommes : personne ne survit dans la bande, eux non plus.</p></section></div><div class="liens"><p><b>S’en protéger</b><a href="commander.html#proteger-frappe">Se protéger d’une frappe aérienne</a></p><p><b>En face de toi ?</b><a href="riposter.html#frappe">Riposter à une frappe</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="bombe-nucleaire">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-bombe-nucleaire.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>BOMBE NUCLÉAIRE<small lang="en">NUKE</small></h2>
+    <dl class="chiffres"><div><dt>Explosion</dt><dd class="long">16 secondes<small>après le clic</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle n’existe que dans le bac à sable, pour faire des essais.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Le mode BAC À SABLE.</p></section></div>
+    <div class="paire suite"><section class="erreur"><h3>L’erreur à éviter</h3><p>La chercher en Escarmouche : elle n’existe qu’au bac à sable.</p></section></div><div class="liens"><p><b>Seulement en</b><a href="modes.html#bac-a-sable">BAC À SABLE</a></p></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-drones"><div class="titre-bloc"><h2>Avions et drones</h2></div><article class="fiche" id="a10">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-a10.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST</span></div>
+    <h2>A-10<small>Avion de frappe</small></h2>
+    <dl class="chiffres"><div><dt>Une frappe</dt><dd>900</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est l’avion de frappe de l’OUEST. Tu paies une frappe, pas l’avion.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Il lui faut un héliport ; en Escarmouche, il faut aussi Recherche.</li><li>Un seul avion à la fois : A-10 ou SU-35, bombe guidée et napalm partagent la même place.</li><li>L’ennemi peut s’en protéger : véhicules écartés, défense aérienne, tranchées et bunkers.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Quand tu vois une cible qui vaut plus que la frappe.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Clique sur sa carte, dans la barre de commande.</li><li>Place le cercle là où tu vois.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un T-90 coûte 1344 à l’ennemi. Une frappe à 900 qui le détruit vaut la peine.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Compter sur deux avions à la fois : un seul peut venir.</p></section></div><div class="liens"><p><b>Sa frappe</b><a href="#frappe-avion">FRAPPE A-10 ou SU-35</a></p><p><b>Il lui faut</b><a href="argent.html#heliport">Héliport</a></p><p><b>En face de toi ?</b><a href="riposter.html#frappe">Riposter à une frappe</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="su35">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-su35.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">EST</span></div>
+    <h2>SU-35<small>Avion de frappe</small></h2>
+    <dl class="chiffres"><div><dt>Une frappe</dt><dd>900</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est l’avion de frappe de l’EST. Tu paies une frappe, pas l’avion.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Il lui faut un héliport ; en Escarmouche, il faut aussi Recherche.</li><li>Un seul avion à la fois : A-10 ou SU-35, bombe guidée et napalm partagent la même place.</li><li>L’ennemi peut s’en protéger : véhicules écartés, défense aérienne, tranchées et bunkers.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Quand tu vois une cible qui vaut plus que la frappe.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Clique sur sa carte, dans la barre de commande.</li><li>Place le cercle là où tu vois.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un 2A7V coûte 1220 à l’ennemi. Une frappe à 900 qui le détruit vaut la peine.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>L’appeler sans voir la cible : tu dois voir l’endroit visé.</p></section></div><div class="liens"><p><b>Sa frappe</b><a href="#frappe-avion">FRAPPE A-10 ou SU-35</a></p><p><b>Il lui faut</b><a href="argent.html#heliport">Héliport</a></p><p><b>En face de toi ?</b><a href="riposter.html#frappe">Riposter à une frappe</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="drone-reco">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-drone-reco.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Drone de reconnaissance</h2>
+    <dl class="chiffres"><div><dt>Batterie</dt><dd class="long">82 secondes</dd></div><div><dt>Équipe de reco</dt><dd>4 drones<small>un seul en l’air</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il te montre l’ennemi avant ton attaque.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Un camion d’argent le brouille à 150 m.</li><li>La défense d’une base principale l’abat à 170 m.</li><li>Une escouade complète a environ une chance sur deux de l’abattre à 20 m.</li><li>Si le pilote est touché, le drone tombe.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Une équipe de reco (420) ou un binôme sniper (600).</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>W S A D : le diriger. Maj : aller à fond.</li><li>Espace : monter. C ou Ctrl : descendre.</li><li>Q et E, ou flèches gauche et droite : tourner.</li><li>Flèches haut et bas : regarder en haut ou en bas.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Envoie-le au-dessus du drapeau avant tes fusiliers : tu vois si une mitrailleuse les attend.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Passer près d’un camion d’argent ennemi : il brouille ton drone à 150 m.</p></section></div><div class="liens"><p><b>Vient avec</b><a href="unites.html#reco">Équipe de reco</a><a href="unites.html#snipers">Binôme sniper</a></p><p><b>Il craint</b><a href="unites.html#camion">Camion de ravitaillement</a><a href="unites.html#flakpanzer">Flakpanzer</a><a href="argent.html#filet-camouflage">Filet de camouflage</a></p><p><b>En face de toi ?</b><a href="riposter.html#drone">Riposter à un drone</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="drone-fpv">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-drone-fpv.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Drone FPV<small lang="en">FPV</small></h2>
+    <dl class="chiffres"><div><dt>Contre un char, face</dt><dd>6 drones</dd></div><div><dt>Côté</dt><dd>4 drones</dd></div><div><dt>Arrière</dt><dd>2 drones</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est un drone d’attaque, contre les chars et les blindés.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Un camion d’argent le brouille à 150 m.</li><li>Un filet de camouflage l’arrête.</li><li>Les fusils et le Flakpanzer peuvent l’abattre.</li><li>Si le pilote est touché, le drone tombe.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Contre un char que tes soldats ne peuvent pas approcher.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Vise l’arrière du char : 2 drones suffisent.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Avec 4 drones, tu détruis un char de côté, ou deux chars par derrière. De face, il en faut 6 pour un seul.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Viser l’avant d’un char : tu gaspilles tes drones.</p></section></div><div class="liens"><p><b>Il vise</b><a href="unites.html#2a7v">2A7V</a><a href="unites.html#m2a3">M2A3</a></p><p><b>Il craint</b><a href="unites.html#camion">Camion de ravitaillement</a><a href="unites.html#flakpanzer">Flakpanzer</a><a href="argent.html#filet-camouflage">Filet de camouflage</a></p><p><b>En face de toi ?</b><a href="riposter.html#drone">Riposter à un drone</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="drone-kamikaze">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-drone-kamikaze.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">EST et REBELLES</span></div>
+    <h2>DRONE KAMIKAZE<small lang="en">One-way drone</small></h2>
+    <dl class="chiffres"><div><dt>Prix, EST</dt><dd><span class="colle">1700 <span class="c ok">✔ confirmé</span></span></dd></div><div><dt>Prix, REBELLES</dt><dd><span class="colle">1900 <span class="c ok">✔ confirmé</span></span></dd></div><div><dt>En l’air</dt><dd>3<small>au plus</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est un drone très difficile à arrêter.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Tu n’as besoin d’aucun bâtiment.</li><li>Ni les fusils, ni les filets, ni le brouillage ne l’arrêtent.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Un missile Kub ou MANPADS tiré de près l’arrête.</li><li>Les mitrailleuses lourdes et le Flakpanzer l’arrêtent aussi.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Contre une cible importante et bien défendue.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Clique sur sa carte, dans la barre de commande.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Trois drones en l’air, c’est le maximum. Ils coûtent 5100 à l’EST.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Le lancer vers un Flakpanzer, un Kub ou une équipe MANPADS : ils peuvent l’arrêter.</p></section></div><div class="liens"><p><b>Il craint</b><a href="unites.html#flakpanzer">Flakpanzer</a><a href="unites.html#kub">Kub</a><a href="unites.html#manpads">Équipe MANPADS</a></p><p><b>En face de toi ?</b><a href="riposter.html#drone">Riposter à un drone</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="drone-terrestre">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-drone-terrestre.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">REBELLES</span></div>
+    <h2>DRONE TERRESTRE<small lang="en">LAND DRONE</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>270</dd></div><div><dt>Hommes</dt><dd>0</dd></div><div><dt>Si tu le perds</dt><dd>1 ticket<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est un petit robot avec 2 obus : tu l’approches, puis tu le fais exploser.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il ne coûte aucun homme.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Une seule roquette l’arrête.</li><li>5 balles de fusil ou de mitrailleuse aussi.</li><li>2 balles d’un tireur de précision ou d’un sniper suffisent.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Quand l’approche est trop dangereuse pour tes hommes.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Approche-le de sa cible.</li><li>Clique sur DÉTONER (DETONATE).</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tu l’approches d’une position ennemie, puis tu cliques sur DÉTONER. Tu ne perds aucun homme.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Le faire avancer à découvert devant des soldats : 5 balles l’arrêtent.</p></section></div><div class="liens"><p><b>Son ordre</b><a href="commander.html#detoner">DÉTONER</a></p><p><b>En face de toi ?</b><a href="riposter.html#drone">Riposter à un drone</a></p></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-armes"><div class="titre-bloc"><h2>Armes et munitions</h2></div><article class="fiche" id="fusil">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-fusilier.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Fusil</h2>
+    <dl class="chiffres"><div><dt>Contre un drone</dt><dd class="long">1 chance sur 2<small>une escouade complète, à 20 m</small></dd></div><div><dt>Drone terrestre</dt><dd>5 balles</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est l’arme des fusiliers.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Il ne fait rien à un hélicoptère.</li><li>Il n’arrête pas un drone kamikaze.</li></ul></section></div>
+    
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un drone vole à 20 m : fais tirer toute l’escouade, pas un seul homme.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Tirer sur un hélicoptère. Prends plutôt une équipe MANPADS.</p></section></div><div class="liens"><p><b>Qui l’a</b><a href="unites.html#fusilier">Fusilier</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="fusil-precision">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-sniper.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Fusil de précision</h2>
+    <dl class="chiffres"><div><dt>Drone terrestre</dt><dd>2 balles</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il abat un homme de loin.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Qui l’utilise ?</h3><p>Le tireur de précision et le sniper.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Dans la lunette, W et S règlent la distance, par pas de 25 m.</li><li>R mesure la distance.</li><li>Maj retient le souffle du tireur.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Ta cible est 100 m plus loin que ton réglage : il te faut 4 pas de 25 m.</p></section></div><div class="liens"><p><b>Qui l’a</b><a href="unites.html#tireur-precision">Tireur de précision</a><a href="unites.html#sniper">Sniper</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="arme-mitrailleuse">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-mitrailleuse-equipe.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Mitrailleuse</h2>
+    <dl class="chiffres"><div><dt>Hélicoptère</dt><dd>112 m<small>mitrailleuse d’un véhicule léger</small></dd></div><div><dt>Drone terrestre</dt><dd>5 balles</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle cloue les hommes au sol sous ses tirs.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Une mitrailleuse lourde arrête un drone kamikaze.</li><li>Appuyée sur un muret, ses tirs sont plus groupés.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Les murs arrêtent ses balles.</li><li>La fumée libère les hommes cloués au sol.</li></ul></section></div>
+    
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Elle tire sur un groupe, qui reste au sol. Pendant ce temps, tes fusiliers avancent.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Tirer sur des hommes derrière un mur : il arrête les balles.</p></section></div><div class="liens"><p><b>Qui l’a</b><a href="unites.html#mitrailleuse-equipe">Équipe mitrailleuse</a><a href="unites.html#tireur">Tireur mitrailleur</a></p><p><b>S’en sortir</b><a href="commander.html#sortir-suppression">Sortir d’une suppression</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="roquette">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-roquette.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>ROQUETTE<small lang="en">Rocket</small></h2>
+    <dl class="chiffres"><div><dt>Contre un char, face</dt><dd><span class="colle">4 <span class="c ok">✔ confirmé</span></span></dd></div><div><dt>Côté</dt><dd>3</dd></div><div><dt>Arrière</dt><dd>2</dd></div><div><dt>Portée</dt><dd>58 m<small>90 m si le char est arrêté</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle détruit les véhicules, les canons et les maisons.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Une seule roquette arrête un drone terrestre.</li><li>Deux roquettes abattent un hélicoptère.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Sur un hélicoptère, elle rebondit souvent.</li><li>Il faut s’approcher : elle ne va pas loin.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Qui l’utilise ?</h3><p>Les fusiliers, l’équipe antichar et les forces spéciales.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Donne l’ordre ROQUETTE (touche G).</li><li>Clique sur la cible : la roquette part où tu cliques.</li><li>Vise le côté ou l’arrière d’un char.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un char roule : attends qu’il soit à moins de 58 m. S’il est arrêté, tu peux tirer à 90 m.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Tirer sur l’avant d’un char : il faut 4 roquettes, contre 2 par derrière.</p></section></div><div class="liens"><p><b>Qui l’a</b><a href="unites.html#antichar">Équipe antichar</a><a href="unites.html#fusiliers">Escouade fusiliers</a><a href="unites.html#speciales">Forces spéciales</a></p><p><b>Elle détruit</b><a href="unites.html#2a7v">2A7V</a><a href="unites.html#m2a3">M2A3</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="missile-antichar">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-missile-antichar.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Missile antichar<small lang="en">ATGM</small></h2>
+    <dl class="chiffres"><div><dt>Contre un char</dt><dd>1</dd></div><div><dt>Portée</dt><dd class="long">32 à 200 m<small>jusqu’à 400 m depuis un toit</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Un seul missile détruit un char, de n’importe quel côté.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Il faut 20 secondes pour l’installer.</li><li>Sur un toit, il ne part pas toujours, disent des joueurs.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Qui l’utilise ?</h3><p>L’équipe ATGM (700).</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Donne l’ordre DEPLOY ATGM.</li><li>L’équipe ATGM tire d’elle-même sur les cibles qu’elle <span class="colle">voit. <span class="c ok">✔ confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un char est à 250 m. Au sol, c’est trop loin ; depuis un toit, le missile peut aller jusqu’à 400 m.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Attendre que le char soit tout près : à moins de 32 m, le missile ne part pas.</p></section></div><div class="liens"><p><b>Qui l’a</b><a href="unites.html#atgm">Équipe ATGM</a></p><p><b>Il détruit</b><a href="unites.html#2a7v">2A7V</a><a href="unites.html#m2a3">M2A3</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="canon-char">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-2a7v.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Canon de char</h2>
+    <dl class="chiffres"><div><dt>Contre un char, face</dt><dd><span class="colle">3 <span class="c ok">✔ confirmé</span></span><small>4 ou 5 si l’obus rebondit</small></dd></div><div><dt>Côté</dt><dd>2</dd></div><div><dt>Arrière</dt><dd>1</dd></div><div><dt>Portée</dt><dd>264 <span class="colle">m <span class="c ok">✔ confirmé</span></span></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est l’arme principale des chars.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Un seul obus détruit un <span class="colle">BMP. <span class="c ok">✔ confirmé</span></span></li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Il ne tire pas sur les hélicoptères.</li><li>En roulant, il touche rarement : 1 coup sur 9 à 264 m.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment s’en servir</h3><ol><li>Arrête le char avant de tirer.</li><li>Appuie sur F pour viser <span class="colle">toi-même. <span class="c ok">✔ confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>De face, il te faut 3 obus, et parfois 4 ou 5. Par derrière, un seul suffit.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Compter sur lui contre un hélicoptère : il ne tire pas dessus.</p></section></div><div class="liens"><p><b>Qui l’a</b><a href="unites.html#2a7v">2A7V</a><a href="unites.html#t90">T-90</a><a href="unites.html#t72">T-72</a></p><p><b>Il détruit</b><a href="unites.html#bmp">BMP</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="missile-blinde">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-m2a3.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST et EST</span></div>
+    <h2>Missile BMP ou TOW du M2A3<small lang="en">TOW</small></h2>
+    <dl class="chiffres"><div><dt>Contre un char, face</dt><dd>2</dd></div><div><dt>Côté</dt><dd>2</dd></div><div><dt>Arrière</dt><dd>1</dd></div><div><dt>Portée</dt><dd>194 <span class="colle">m <span class="c ok">✔ confirmé</span></span></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est le missile des blindés, contre les chars.</p>
+    
+    
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un char est à 180 m : ton missile l’atteint. À 220 m, c’est trop loin.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Oublier que le char tire plus loin : son canon porte à 264 m, ton missile à 194 m.</p></section></div><div class="liens"><p><b>Qui l’a</b><a href="unites.html#m2a3">M2A3</a><a href="unites.html#bmp">BMP</a></p><p><b>Il détruit</b><a href="unites.html#2a7v">2A7V</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="missile-antiaerien">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-manpads.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Missile antiaérien</h2>
+    <dl class="chiffres"><div><dt>Kub</dt><dd class="long">1 missile<small>par hélicoptère</small></dd></div><div><dt>MANPADS</dt><dd class="long">2 missiles<small>par hélicoptère</small></dd></div><div><dt>Portée MANPADS</dt><dd>160 m<small>208 m depuis un toit</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il abat les hélicoptères.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Tiré de près, il arrête aussi un drone kamikaze.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Qui l’utilise ?</h3><p>L’équipe MANPADS (400), et le Kub de l’EST (285).</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une équipe MANPADS monte sur un toit : elle tire jusqu’à 208 m, au lieu de 160 m.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Tirer un seul missile MANPADS : il en faut 2 par hélicoptère.</p></section></div><div class="liens"><p><b>Qui l’a</b><a href="unites.html#manpads">Équipe MANPADS</a><a href="unites.html#kub">Kub</a></p><p><b>Il abat</b><a href="unites.html#apache">Apache</a><a href="#drone-kamikaze">DRONE KAMIKAZE</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="obus-mortier">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-mortiers.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Obus de mortier</h2>
+    <dl class="chiffres"><div><dt>Distance</dt><dd>42 m<small>au minimum</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il passe par-dessus les murs et retombe sur l’ennemi.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Il éclate sur les toits des maisons.</li><li>Il ne traverse pas un bunker.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment s’en servir</h3><ol><li>Vise un ennemi <span class="colle">retranché. <span class="c nc">Non confirmé</span></span></li><li>Contre toi ? Bunker, tranchée, et fais bouger tes hommes.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>L’ennemi est derrière un mur, à 60 m : l’obus passe par-dessus.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Tirer sur des hommes dans un bunker : les mortiers ne les touchent pas.</p></section></div><div class="liens"><p><b>Qui l’a</b><a href="unites.html#mortiers">Section de mortiers</a></p><p><b>Il craint</b><a href="argent.html#bunker">Bunker</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="grenade">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-grenade.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>GRENADE<small lang="en">Grenade</small></h2>
+    <dl class="chiffres"><div><dt>Touche</dt><dd>C</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes lancent une grenade.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Elle dévoile un sniper caché.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment s’en servir</h3><ol><li>Donne l’ordre GRENADE (touche C).</li><li>Il n’y en a plus ? Le camion de munitions en redonne 1 par homme.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un sniper ennemi se cache tout près : une grenade le dévoile.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Les lancer toutes d’un coup : le camion de munitions n’en redonne qu’une par homme.</p></section></div><div class="liens"><p><b>Qui en redonne</b><a href="unites.html#camion-munitions">Camion de munitions</a></p><p><b>Elle dévoile</b><a href="unites.html#snipers">Binôme sniper</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="fumigene">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-fumigene.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>FUMIGÈNE<small lang="en">Smoke</small></h2>
+    <dl class="chiffres"><div><dt>Touche</dt><dd>X</dd></div><div><dt>Certains véhicules</dt><dd>3 fois</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il fait un rideau de fumée.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il libère des hommes cloués au sol.</li><li>Sur un véhicule, il cache des missiles et des <span class="colle">roquettes. <span class="c ok">✔ confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Quand tes hommes sont cloués au sol par une mitrailleuse.</p><p>Quand ton véhicule est touché.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Donne l’ordre FUMIGÈNE (touche X).</li><li>Fais sortir tes hommes pendant que la fumée les cache.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une mitrailleuse garde la rue. Lance la fumée, puis fais traverser tes hommes.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Lancer la fumée et rester sur place : elle sert à bouger.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="commander.html#fumigene-vehicule">Fumigène de véhicule</a><a href="commander.html#plan-fumigene">Plan FUMIGÈNE</a><a href="commander.html#sortir-suppression">Sortir d’une suppression</a></p></div>
+  </div>
+</article>
+  </section>
+
+</div></div>
+</main>
+<footer>
+  <span><span class="c ok">✔ confirmé</span> le studio l’a écrit, ou deux sources le disent</span>
+  <span><b>Sans étiquette</b> : lu à un seul endroit, souvent le wiki des joueurs</span>
+  <span><span class="c nc">Non confirmé</span> à prendre avec prudence</span>
+  <span class="sign">Nous n’avons rien essayé dans le jeu · Non officiel, sans lien avec RBGames · <a href="sources.html">Nos sources</a> · Hitmano</span>
+</footer>
+<script src="site.js?v=74787ba5"></script></body></html>

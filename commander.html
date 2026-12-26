@@ -1,0 +1,1248 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Commander · Defilade, guide de joueur</title><meta name="description" content="Les ordres, les plans d’assaut et les gestes qui gagnent."><link rel="canonical" href="https://guide.defilade.xperium.be/commander.html"><meta name="author" content="Hitmano"><meta name="theme-color" content="#141c16"><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Defilade, le guide à couvert"><meta property="og:title" content="Commander · Defilade, guide de joueur"><meta property="og:description" content="Les ordres, les plans d’assaut et les gestes qui gagnent."><meta property="og:url" content="https://guide.defilade.xperium.be/commander.html"><meta property="og:image" content="https://guide.defilade.xperium.be/partage/apercu.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Un char au coucher du soleil, avec le titre Defilade, le guide à couvert"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/png" sizes="64x64" href="partage/icone-64.png"><link rel="stylesheet" href="style.css?v=137e41f4"><link rel="stylesheet" href="fiches.css?v=ebbfd92e"><link rel="stylesheet" href="compact.css?v=933d8841"><noscript><style>form.cherche{display:none}</style></noscript></head><body><a class="aller-contenu" href="#contenu">Aller au contenu</a>
+<img class="relief" src="relief.svg" alt="">
+<header>
+  <a class="marque" href="index.html"><b>DEFILADE</b><span>le guide à couvert</span></a>
+  <nav aria-label="Rubriques"><a href="commencer.html">Commencer</a><a href="riposter.html">Riposter</a><a href="commander.html" class="ici" aria-current="page">Commander</a><a href="unites.html">Unités</a><a href="appuis.html">Appuis aériens</a><a href="argent.html">Argent et construction</a><a href="modes.html">Modes et cartes</a><a href="mots.html">Mots du jeu</a><a href="ca-a-change.html">Ça a changé</a><a href="depannage.html">Dépannage</a></nav>
+  <form class="cherche" role="search" autocomplete="off"><input id="champ-recherche" type="search" placeholder="Chercher : char, drone, camion…" aria-label="Chercher dans le guide, en français ou en anglais" aria-controls="reponses" aria-expanded="false" autocomplete="off" spellcheck="false" data-index="index-recherche.js?v=07b90d9f"><div class="reponses-cadre" hidden><p role="status"></p><ul id="reponses"></ul></div></form>
+</header>
+<div class="version"><b>Jeu en 0.1.277</b> · page mise à jour d’après les notes officielles le 26/12/2026</div>
+<section class="tableau bandeau court" style="background-image:url('images/bandeau-commander.webp')"><div class="mots"><h1>Commander</h1><p>Les ordres, les plans d’assaut et les gestes qui gagnent.</p></div></section>
+<main id="contenu" tabindex="-1">
+<div class="titre-bloc"><h2>Choisis une famille</h2></div>
+<div class="menaces familles" style="--n:4"><a class="menace" href="#f-choisir"><span class="combien">9</span><span class="vue"><img src="images/fiche-choisir.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Voir et choisir</b><span class="geste">La caméra, les groupes, la pause</span></a><a class="menace" href="#f-ordres"><span class="combien">17</span><span class="vue"><img src="images/fiche-accroupi.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Ordres : escouades</b><span class="geste">Tirer, se coucher, reculer</span></a><a class="menace" href="#f-speciaux"><span class="combien">17</span><span class="vue"><img src="images/fiche-furtivite.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Ordres : certaines unités</b><span class="geste">Snipers, chars, artillerie</span></a><a class="menace" href="#f-plans"><span class="combien">12</span><span class="vue"><img src="images/fiche-assaut-tranchee.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Plans d’assaut</b><span class="geste">Attaquer à plusieurs, sans désordre</span></a><a class="menace" href="#f-attaquer"><span class="combien">9</span><span class="vue"><img src="images/fiche-drapeau.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Attaquer</b><span class="geste">Drapeau, maison, tranchée, char</span></a><a class="menace" href="#f-defendre"><span class="combien">10</span><span class="vue"><img src="images/fiche-organiser-defense.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Se défendre</b><span class="geste">Tenir, et arrêter ce qui arrive</span></a><a class="menace" href="#f-terrain"><span class="combien">6</span><span class="vue"><img src="images/fiche-recuperer-epaves.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Construire et passer</b><span class="geste">Bases, ponts, canons, épaves</span></a><a class="menace" href="#aide-touches"><span class="vue"><img src="images/couchant.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Toutes les touches</b><span class="geste">Le clavier et la souris</span></a></div>
+<p class="lire"><b>Sans étiquette :</b> lu à un seul endroit, souvent le wiki des joueurs.</p>
+
+<div class="catalogue"><nav class="rail" aria-label="Dans cette page"><b>Sur cette page</b><a href="#aide-touches">Toutes les touches</a><details data-f="f-choisir" open><summary>Voir et choisir<i>9</i></summary><ul><li><a href="#escouade-n-obeit-pas">Mon escouade n’obéit pas</a></li><li><a href="#choisir">Choisir ses soldats</a></li><li><a href="#groupes">Faire des groupes</a></li><li><a href="#creer-escouade">Créer ou défaire une escouade</a></li><li><a href="#camera">Bouger la caméra</a></li><li><a href="#voir-maison">Voir dans une maison</a></li><li><a href="#voir-ce-quil-voit">Voir ce que l’ennemi voit</a></li><li><a href="#points-de-passage">Se déplacer et tracer un trajet</a></li><li><a href="#pause">Mettre en pause et donner ses ordres</a></li></ul></details><details data-f="f-ordres"><summary>Ordres : escouades<i>17</i></summary><ul><li><a href="#auto">AUTO</a></li><li><a href="#accroupi">ACCROUPI</a></li><li><a href="#couche">COUCHÉ</a></li><li><a href="#feu-libre">FEU LIBRE</a></li><li><a href="#halte-au-feu">HALTE AU FEU</a></li><li><a href="#fumigene">FUMIGÈNE</a></li><li><a href="#grenade">GRENADE</a></li><li><a href="#nettoyer-batiment">NETTOYER LE BÂTIMENT</a></li><li><a href="#percer-mur">PERCER LE MUR</a></li><li><a href="#occuper">OCCUPER</a></li><li><a href="#securiser">SÉCURISER</a></li><li><a href="#deplacer">DÉPLACER</a></li><li><a href="#deplacement-attaque">DÉPL. ATTAQUE</a></li><li><a href="#par-bonds">PAR BONDS</a></li><li><a href="#repli-tactique">REPLI TACTIQUE</a></li><li><a href="#debarquer">DÉBARQUER</a></li><li><a href="#stop">STOP</a></li></ul></details><details data-f="f-speciaux"><summary>Ordres : certaines unités<i>17</i></summary><ul><li><a href="#roquette">ROQUETTE</a></li><li><a href="#installer-missile">DEPLOY ATGM</a></li><li><a href="#furtivite">FURTIVITÉ</a></li><li><a href="#ouvrez-le-feu">OUVREZ LE FEU</a></li><li><a href="#lunette">LUNETTE</a></li><li><a href="#drone-recall">DRONE et RECALL</a></li><li><a href="#embuscade">EMBUSCADE</a></li><li><a href="#cesser-tir">CEASE FIRE</a></li><li><a href="#attaquer-vehicule">Attaquer avec un véhicule</a></li><li><a href="#marche-arriere">MARCHE ARR.</a></li><li><a href="#tir-direct">Tir direct du char</a></li><li><a href="#fumigene-vehicule">Fumigène de véhicule</a></li><li><a href="#rearmement-auto">RÉARMEMENT AUTO</a></li><li><a href="#economiser-munitions">ÉCONOMISER MUNITIONS</a></li><li><a href="#tirer-salve">FIRE</a></li><li><a href="#detoner">DÉTONER</a></li><li><a href="#rappeler-helico">Rappeler un hélicoptère</a></li></ul></details><details data-f="f-plans"><summary>Plans d’assaut<i>12</i></summary><ul><li><a href="#assaut-tranchee">ASSAUT DE TRANCHÉE</a></li><li><a href="#maison">MAISON</a></li><li><a href="#par-defaut">PAR DÉFAUT</a></li><li><a href="#plan-auto">AUTO</a></li><li><a href="#contourner">ESCOUADE</a></li><li><a href="#tenaille">TENAILLE</a></li><li><a href="#frontal">FRONTAL</a></li><li><a href="#plan-fumigene">Plan FUMIGÈNE</a></li><li><a href="#plan-bunker">BUNKER</a></li><li><a href="#infiltration">INFILTRATION</a></li><li><a href="#assaut-traversant">ASSAUT TRAVERSANT</a></li><li><a href="#appui-feu">APPUI-FEU</a></li></ul></details><details data-f="f-attaquer"><summary>Attaquer<i>9</i></summary><ul><li><a href="#drapeau">Prendre et tenir un drapeau</a></li><li><a href="#tenir-village">Tenir un village</a></li><li><a href="#attaquer-maison">Attaquer une maison</a></li><li><a href="#attaquer-tranchee">Attaquer une tranchée</a></li><li><a href="#arreter-char">Arrêter un char</a></li><li><a href="#char-contre-char">Char contre char</a></li><li><a href="#proteger-infanterie">Abriter l’infanterie derrière un véhicule</a></li><li><a href="#position-fortifiee">Prendre une position fortifiée</a></li><li><a href="#couper-argent">Couper l’argent ennemi</a></li></ul></details><details data-f="f-defendre"><summary>Se défendre<i>10</i></summary><ul><li><a href="#tenir-tranchee">Faire tenir les hommes dans une tranchée</a></li><li><a href="#organiser-defense">Organiser sa défense</a></li><li><a href="#tendre-embuscade">Tendre une embuscade</a></li><li><a href="#sortir-suppression">Sortir d’une suppression</a></li><li><a href="#arreter-blinde">Arrêter un blindé</a></li><li><a href="#arreter-drones">Arrêter les drones</a></li><li><a href="#arreter-helicopteres">Arrêter les hélicoptères</a></li><li><a href="#proteger-frappe">Se protéger d’une frappe aérienne</a></li><li><a href="#proteger-artillerie">Se protéger de l’artillerie</a></li><li><a href="#couverts">Se mettre à couvert</a></li></ul></details><details data-f="f-terrain"><summary>Construire et passer<i>6</i></summary><ul><li><a href="#poser-artillerie">Poser un canon ou une artillerie</a></li><li><a href="#poser-base-avancee">Poser une base avancée</a></li><li><a href="#retirer-batiment">Retirer un bâtiment</a></li><li><a href="#reconstruire-base">Reconstruire une base principale</a></li><li><a href="#passer-riviere">Passer une rivière</a></li><li><a href="#recuperer-epaves">Récupérer les épaves</a></li></ul></details></nav><div><section class="famille" id="f-choisir"><div class="titre-bloc"><h2>Voir et choisir</h2></div><article class="fiche" id="escouade-n-obeit-pas">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-page-commander.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Mon escouade n’obéit pas</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Regarde sa carte : un mot te dit ce qui la bloque.</p><table class="liste-t"><tr class="tetes"><th scope="col">Sur sa carte</th><th scope="col">Ce que ça veut dire</th></tr><tr><td>CLOUÉ AU SOL (PINNED)</td><td data-t="Ce que ça veut dire"><div class="v">Elle est sous les tirs et n’ose plus bouger.</div></td></tr><tr><td>AUCUN CHEMIN (NO ROUTE)</td><td data-t="Ce que ça veut dire"><div class="v">Elle ne trouve pas de chemin : l’ordre est abandonné.</div></td></tr><tr><td>TIENT (HOLDING)</td><td data-t="Ce que ça veut dire"><div class="v">Son chef n’avance plus depuis 8 secondes.</div></td></tr></table>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>CLOUÉ AU SOL : lance un fumigène, ou tire sur le tireur ennemi.</li><li>AUCUN CHEMIN : clique sur un terrain dégagé, à côté du point.</li><li>TIENT : redonne l’ordre, par un autre côté ou en trajets plus courts.</li><li>Pendant un assaut, tu lis OUTGUNNED: HOLDING ? Amène une mitrailleuse, un mortier, un char ou une deuxième escouade.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tu envoies tes hommes et ils ne bougent pas. La carte dit CLOUÉ AU SOL : lance un fumigène.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Répéter le même ordre dix fois : lis d’abord le mot sur la carte.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="choisir">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-choisir.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Choisir ses soldats</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Un clic choisit un seul homme ; un double-clic choisit toute <span class="colle">l’escouade. <span class="c ok">✔ confirmé</span></span></p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Un clic : ce soldat ou ce véhicule, <span class="colle">seulement. <span class="c ok">✔ confirmé</span></span></li><li>Double-clic, ou clic dans la liste en haut à gauche : toute <span class="colle">l’escouade. <span class="c ok">✔ confirmé</span></span></li><li>Glisse la souris : tous ceux du <span class="colle">cadre. <span class="c ok">✔ confirmé</span></span></li><li>Maj + clic : ajoute ou retire un homme ou un véhicule.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un seul soldat part et les 8 autres restent : tu n’avais fait qu’un seul clic. Double-clique.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Donner un ordre sans regarder qui est choisi.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="groupes">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-page-commander.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Faire des groupes</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Un chiffre du clavier suffit pour reprendre tout un groupe.</p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Choisis des unités, puis appuie sur Ctrl + un chiffre : le groupe est créé.</li><li>Appuie sur ce chiffre : tu reprends le groupe.</li><li>Appuie deux fois : la caméra y va.</li><li>Maj + un chiffre : tu ajoutes au groupe.</li><li>Tes groupes sont gardés avec la <span class="colle">sauvegarde. <span class="c ok">✔ confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Mets tes chars sur Ctrl + 1 et tes fusiliers sur Ctrl + 2. Ensuite, 1 ou 2 suffit.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Appuyer sur Ctrl + un chiffre pour rappeler un groupe : tu en crées un nouveau.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="creer-escouade">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-creer-escouade.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Créer ou défaire une escouade<small lang="en">Create squad, Disband</small></h2>
+    <dl class="chiffres"><div><dt>2 équipes</dt><dd class="long">dès 5 hommes</dd></div><div><dt>3 équipes</dt><dd class="long">dès 10 hommes</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tu peux réunir les hommes que tu veux dans une même escouade.</p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Choisis les hommes, puis appuie sur Maj + S (CRÉER UNE ESCOUADE).</li><li>Appuie sur Suppr pour la défaire.</li><li>Clique sur le nom d’une équipe pour la choisir seule.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Il te reste 4 hommes d’une escouade et 5 d’une autre : réunis-les en une escouade de 9.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="camera">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-observateur.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Bouger la caméra</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tu regardes le champ de bataille de loin ou de tout près.</p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>W A S D ou les flèches : se déplacer. Sur un clavier belge, les lettres peuvent être <span class="colle">différentes. <span class="c nc">Non confirmé</span></span></li><li>Molette, ou touches + et - : <span class="colle">zoom. <span class="c ok">✔ confirmé</span></span></li><li>Molette maintenue, ou Maj + glisser : déplacer la carte.</li><li>Q et E : tourner la vue.</li><li>F8 : la vue « maquette ».</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tu perds ton escouade de vue : si elle est dans un groupe, appuie deux fois sur son chiffre.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="voir-maison">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-voir-maison.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Voir dans une maison</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tu peux regarder chaque étage d’une maison.</p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Clique sur la maison : ses étages apparaissent. Le toit s’enlève si tes hommes sont dedans.</li><li>Page précédente et Page suivante : changer d’étage.</li><li>Alt + R, ou le bouton ROOF : enlever le toit.</li><li>Home : voir tout l’immeuble, dans les villes seulement.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Clique sur la maison, puis monte avec Page précédente et Page suivante : tu vois à quel étage sont tes hommes.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="voir-ce-quil-voit">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-voir-ce-quil-voit.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Voir ce que l’ennemi voit</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tu vérifies si tes hommes sont à <span class="colle">découvert. <span class="c nc">Non confirmé</span></span></p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>L’annonce du studio dit autre chose sur Ctrl : regarde ce que fait ton <span class="colle">jeu. <span class="c nc">Non confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Garde Ctrl enfoncé : tu vois le terrain que les ennemis repérés peuvent <span class="colle">voir. <span class="c nc">Non confirmé</span></span></li><li>Clique sur VISION, sur la carte d’une unité : tu vois ce qu’elle <span class="colle">voit. <span class="c nc">Non confirmé</span></span></li></ol></section></div>
+    
+  </div>
+</article>
+<article class="fiche" id="points-de-passage">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-points-de-passage.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Se déplacer et tracer un trajet</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Le clic droit fait presque tout : marcher, se placer, attaquer.</p>
+    <div class="paire"><section class="forces"><h3>Bon à savoir</h3><ul><li>Tes hommes tirent en route et s’abritent à l’arrivée.</li><li>Ils restent près du point que tu as <span class="colle">choisi. <span class="c ok">✔ confirmé</span></span></li><li>Plusieurs escouades envoyées sur un ennemi lointain avancent <span class="colle">ensemble. <span class="c ok">✔ confirmé</span></span></li><li>Une escouade suit tous ses points de passage, même en <span class="colle">combat. <span class="c ok">✔ confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Clic droit au sol : tes hommes y vont.</li><li>Clic droit maintenu, puis un trait : ils se placent sur cette ligne.</li><li>Clic droit sur un ennemi : ils l’attaquent.</li><li>Maj (ou Alt) + clic droit : tu ajoutes une étape au trajet.</li><li>Clic droit rapide sur un véhicule : ils montent <span class="colle">dedans. <span class="c ok">✔ confirmé</span></span></li><li>Clic droit maintenu avec le génie : il répare au lieu de <span class="colle">monter. <span class="c ok">✔ confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une mitrailleuse garde la rue. Avec Maj + clic droit, fais passer tes hommes derrière les maisons.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Faire un seul clic droit très loin : ajoute des étapes pour choisir le chemin.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="pause">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-pause.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Mettre en pause et donner ses ordres</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">La partie s’arrête, et tu prends le temps de <span class="colle">réfléchir. <span class="c ok">✔ confirmé</span></span></p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>En ligne, chaque joueur a 3 pauses par <span class="colle">partie. <span class="c nc">Non confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Dès que tout va trop <span class="colle">vite. <span class="c nc">Non confirmé</span></span></p></section><section class="comment"><h3>Comment faire</h3><ol><li>Appuie sur <span class="colle">Espace. <span class="c ok">✔ confirmé</span></span></li><li>Donne tous tes <span class="colle">ordres. <span class="c ok">✔ confirmé</span></span></li><li>Appuie encore sur Espace : tout <span class="colle">repart. <span class="c ok">✔ confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Deux drapeaux sont attaqués en même temps. Espace, un ordre à chaque escouade, puis Espace.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Ne jamais s’en servir : en solo, rien ne t’oblige à aller vite.</p></section></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-ordres"><div class="titre-bloc"><h2>Les ordres de toutes les escouades</h2></div><section class="groupe" id="postures"><div class="groupe-titre"><h3>Les postures</h3><p>Accroupis ou couchés : tu choisis, ou tu les laisses faire.</p></div><div class="petites" style="--n:3"><article class="fiche" id="auto">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-couverts.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>AUTO<small lang="en">Auto</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes choisissent eux-mêmes leur posture.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Le reste du temps : tes hommes choisissent eux-mêmes leur posture.</p></section></div>
+    
+  </div>
+</article>
+<article class="fiche" id="accroupi">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-accroupi.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>ACCROUPI<small lang="en">Crouch</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes s’accroupissent.</p>
+    
+    
+    
+  </div>
+</article>
+<article class="fiche" id="couche">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-couche.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>COUCHÉ<small lang="en">Prone</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes se couchent au sol.</p>
+    
+    
+    <div class="paire suite"><section class="erreur"><h3>L’erreur à éviter</h3><p>Coucher tes hommes derrière un muret : ils peuvent perdre leur cible de <span class="colle">vue. <span class="c nc">Non confirmé</span></span></p></section></div>
+  </div>
+</article></div></section>
+<section class="groupe" id="tirer-ou-attendre"><div class="groupe-titre"><h3>Tirer ou attendre</h3><p>Deux ordres contraires, et une seule touche : V.</p></div><div class="petites" style="--n:2"><article class="fiche" id="feu-libre">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-mitrailleuse-equipe.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>FEU LIBRE<small lang="en">Fire free</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes ont le droit de tirer.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Après une embuscade à l’OUEST ou à l’EST : c’est l’ordre qui lance le tir.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>La touche V fait passer de « tirer » à « ne pas tirer ».</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tes hommes sont cachés près d’une route. Un camion ennemi arrive tout près : donne FEU LIBRE.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>L’oublier après un HALTE AU FEU : tes hommes ne tirent toujours pas.</p></section></div><div class="liens"><p><b>Le contraire</b><a href="#halte-au-feu">HALTE AU FEU</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="halte-au-feu">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-filet-camouflage.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>HALTE AU FEU<small lang="en">Hold fire</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes ne tirent plus, mais ils peuvent bouger.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Il n’arrête pas un tir d’artillerie ou de mortier : pour cela, il y a CEASE FIRE.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Pour attendre l’ennemi sans te montrer, avant une embuscade.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Appuie sur V. Un nouvel appui les laisse tirer.</li><li>Tes hommes ne tirent plus du tout ? La touche V est peut-être restée sur « ne pas tirer <span class="colle">». <span class="c nc">Non confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Des ennemis approchent de ta tranchée. Garde le silence, puis laisse tirer tes hommes quand les ennemis sont tout près.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>S’en servir pour arrêter des mortiers : c’est CEASE FIRE qu’il faut.</p></section></div><div class="liens"><p><b>Le contraire</b><a href="#feu-libre">FEU LIBRE</a></p><p><b>Voir aussi</b><a href="#tendre-embuscade">Tendre une embuscade</a></p></div>
+  </div>
+</article></div></section>
+<article class="fiche" id="fumigene">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-fumigene.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>FUMIGÈNE<small lang="en">Smoke</small></h2>
+    <dl class="chiffres"><div><dt>Touche</dt><dd>X</dd></div><div><dt>Certains véhicules</dt><dd>3 fois</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il fait un rideau de fumée.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il libère des hommes cloués au sol.</li><li>Sur un véhicule, il cache des missiles et des <span class="colle">roquettes. <span class="c ok">✔ confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Quand tes hommes sont cloués au sol par une mitrailleuse.</p><p>Quand ton véhicule est touché.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Donne l’ordre FUMIGÈNE (touche X).</li><li>Fais sortir tes hommes pendant que la fumée les cache.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une mitrailleuse garde la rue. Lance la fumée, puis fais traverser tes hommes.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Lancer la fumée et rester sur place : elle sert à bouger.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="#fumigene-vehicule">Fumigène de véhicule</a><a href="#plan-fumigene">Plan FUMIGÈNE</a><a href="#sortir-suppression">Sortir d’une suppression</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="grenade">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-grenade.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>GRENADE<small lang="en">Grenade</small></h2>
+    <dl class="chiffres"><div><dt>Touche</dt><dd>C</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes lancent une grenade.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Elle dévoile un sniper caché.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment s’en servir</h3><ol><li>Donne l’ordre GRENADE (touche C).</li><li>Il n’y en a plus ? Le camion de munitions en redonne 1 par homme.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un sniper ennemi se cache tout près : une grenade le dévoile.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Les lancer toutes d’un coup : le camion de munitions n’en redonne qu’une par homme.</p></section></div><div class="liens"><p><b>Qui en redonne</b><a href="unites.html#camion-munitions">Camion de munitions</a></p><p><b>Elle dévoile</b><a href="unites.html#snipers">Binôme sniper</a></p></div>
+  </div>
+</article>
+<section class="groupe" id="maisons-et-murs"><div class="groupe-titre"><h3>Maisons et murs</h3><p>Trois ordres pour prendre une maison et la tenir.</p></div><div class="petites" style="--n:3"><article class="fiche" id="nettoyer-batiment">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-nettoyer-batiment.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>NETTOYER LE BÂTIMENT<small lang="en">Clear building</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes vident une maison de ses <span class="colle">ennemis. <span class="c nc">Non confirmé</span></span></p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Quand des ennemis tiennent la maison : à l’intérieur, ils ne se rendent jamais.</p></section></div>
+    <div class="paire suite"><section class="erreur"><h3>L’erreur à éviter</h3><p>Attendre que l’ennemi se rende : dans une maison, il ne se rend jamais.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="#attaquer-maison">Attaquer une maison</a><a href="#maison">MAISON</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="percer-mur">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-percer-mur.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>PERCER LE MUR<small lang="en">Blow wall</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes font sauter un <span class="colle">mur. <span class="c nc">Non confirmé</span></span></p>
+    
+    
+    
+  </div>
+</article>
+<article class="fiche" id="occuper">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-occuper.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>OCCUPER<small lang="en">Garrison</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes entrent dans une maison et la tiennent.</p>
+    
+    
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Trois maisons entourent un drapeau : mets une escouade dans chacune, pas trois dans la même.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Mettre plusieurs escouades dans la même maison : un seul obus peut tout <span class="colle">prendre. <span class="c nc">Non confirmé</span></span></p></section></div><div class="liens"><p><b>Voir aussi</b><a href="#voir-maison">Voir dans une maison</a></p></div>
+  </div>
+</article></div></section>
+<article class="fiche" id="securiser">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-securiser.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>SÉCURISER<small lang="en">Secure</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes tiennent un cercle que tu dessines.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Après avoir pris un drapeau, pour le garder.</p><p>Pour faire tenir des hommes dans une tranchée.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Clique sur SÉCURISER.</li><li>Dessine le cercle à tenir.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Ton drapeau est pris. Dessine un cercle autour : ton escouade reste pour le garder.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Prendre un drapeau et repartir tout de suite : l’ennemi peut le reprendre.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="#tenir-tranchee">Faire tenir les hommes dans une tranchée</a></p></div>
+  </div>
+</article>
+<section class="groupe" id="avancer-reculer"><div class="groupe-titre"><h3>Avancer, reculer, s’arrêter</h3><p>Six ordres pour bouger comme tu veux.</p></div><div class="petites" style="--n:3"><article class="fiche" id="deplacer">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-coursier.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>DÉPLACER<small lang="en">Move</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes avancent sans s’arrêter.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Ils ne s’arrêtent pas pour se battre. Pour combattre en route, prends DÉPL. ATTAQUE.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Loin de l’ennemi, pour arriver plus vite.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une nouvelle escouade sort de la caserne : envoie-la vers le front avec DÉPLACER.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Le donner sous les tirs : tes hommes ne s’arrêtent pas pour se battre.</p></section></div><div class="liens"><p><b>Du même genre</b><a href="#deplacement-attaque">DÉPL. ATTAQUE</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="deplacement-attaque">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-fusiliers.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>DÉPL. ATTAQUE<small lang="en">Attack move</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes avancent en <span class="colle">combattant. <span class="c ok">✔ confirmé</span></span></p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Quand tu risques de croiser l’ennemi en route.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tu vas vers un drapeau et tu ne sais pas qui le garde : prends DÉPL. ATTAQUE.</p></section></div><div class="liens"><p><b>Du même genre</b><a href="#deplacer">DÉPLACER</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="par-bonds">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-par-bonds.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>PAR BONDS<small lang="en">Bound</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Un groupe court pendant que l’autre <span class="colle">tire. <span class="c nc">Non confirmé</span></span></p>
+    
+    
+    
+  </div>
+</article>
+<article class="fiche" id="repli-tactique">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-repli-tactique.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>REPLI TACTIQUE<small lang="en">Tactical retreat</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes reculent en <span class="colle">ordre. <span class="c ok">✔ confirmé</span></span></p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Quand ton escouade perd le combat.</p></section></div>
+    
+  </div>
+</article>
+<article class="fiche" id="debarquer">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-debarquer.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>DÉBARQUER<small lang="en">Dismount</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes sortent du véhicule.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Avant de donner un autre ordre à des hommes assis dans un <span class="colle">véhicule. <span class="c nc">Non confirmé</span></span></p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Ton M1130 arrive près d’un drapeau. Fais descendre l’escouade : assise dedans, elle ne compte pas pour le prendre.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Laisser tes hommes dans le véhicule en croyant prendre le drapeau.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="stop">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-stop.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>STOP<small lang="en">Stop</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes s’arrêtent sur place.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Quand tes hommes partent au mauvais endroit.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Appuie sur H.</li><li>Dans une tranchée, H les fait tenir sur place.</li></ol></section></div>
+    
+  </div>
+</article></div></section>
+  </section>
+<section class="famille" id="f-speciaux"><div class="titre-bloc"><h2>Les ordres de certaines unités</h2></div><article class="fiche" id="roquette">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-roquette.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>ROQUETTE<small lang="en">Rocket</small></h2>
+    <dl class="chiffres"><div><dt>Contre un char, face</dt><dd><span class="colle">4 <span class="c ok">✔ confirmé</span></span></dd></div><div><dt>Côté</dt><dd>3</dd></div><div><dt>Arrière</dt><dd>2</dd></div><div><dt>Portée</dt><dd>58 m<small>90 m si le char est arrêté</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle détruit les véhicules, les canons et les maisons.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Une seule roquette arrête un drone terrestre.</li><li>Deux roquettes abattent un hélicoptère.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Sur un hélicoptère, elle rebondit souvent.</li><li>Il faut s’approcher : elle ne va pas loin.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Qui l’utilise ?</h3><p>Les fusiliers, l’équipe antichar et les forces spéciales.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Donne l’ordre ROQUETTE (touche G).</li><li>Clique sur la cible : la roquette part où tu cliques.</li><li>Vise le côté ou l’arrière d’un char.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un char roule : attends qu’il soit à moins de 58 m. S’il est arrêté, tu peux tirer à 90 m.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Tirer sur l’avant d’un char : il faut 4 roquettes, contre 2 par derrière.</p></section></div><div class="liens"><p><b>Qui l’a</b><a href="unites.html#antichar">Équipe antichar</a><a href="unites.html#fusiliers">Escouade fusiliers</a><a href="unites.html#speciales">Forces spéciales</a></p><p><b>Elle détruit</b><a href="unites.html#2a7v">2A7V</a><a href="unites.html#m2a3">M2A3</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="installer-missile">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-tireur-atgm.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>DEPLOY ATGM<small lang="en">Deploy ATGM</small></h2>
+    <dl class="chiffres"><div><dt>Installation</dt><dd class="long">20 secondes</dd></div><div><dt>Portée</dt><dd class="long">32 à 200 m</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">L’équipe ATGM installe son missile.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Avant l’arrivée du char, jamais au dernier <span class="colle">moment. <span class="c nc">Non confirmé</span></span></p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Choisis un endroit dégagé.</li><li>Donne l’ordre DEPLOY ATGM.</li><li>L’équipe ATGM tire d’elle-même sur les cibles qu’elle <span class="colle">voit. <span class="c ok">✔ confirmé</span></span></li><li>Si elle ne tire pas, regarde sa carte : PACKED (« rangé ») ou NO LINE.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un char arrive dans 10 secondes : c’est trop tard. Il en faut 20 pour installer le missile.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>L’installer derrière un obstacle trop haut : si elle ne peut pas viser par-dessus, sa carte affiche NO LINE et elle ne tire pas.</p></section></div><div class="liens"><p><b>Pour qui</b><a href="unites.html#atgm">Équipe ATGM</a></p></div>
+  </div>
+</article>
+<section class="groupe" id="ordres-snipers"><div class="groupe-titre"><h3>Les ordres des snipers</h3><p>Quatre ordres, pour le binôme sniper seulement.</p></div><div class="petites" style="--n:2"><article class="fiche" id="furtivite">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-furtivite.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>FURTIVITÉ<small lang="en">Stealth</small></h2>
+    <dl class="chiffres"><div><dt>Vus à</dt><dd>7 m<small>à couvert</small></dd></div><div><dt>Vus à</dt><dd>32 m<small>à découvert</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes snipers se cachent et ne tirent pas.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Une grenade les dévoile.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Dès leur arrivée : ils arrivent en tir libre.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>À couvert, l’ennemi ne voit ton sniper qu’à 7 m. À découvert, il le voit à 32 m.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Oublier cet ordre à leur arrivée : ils tirent librement et se montrent.</p></section></div><div class="liens"><p><b>Pour qui</b><a href="unites.html#snipers">Binôme sniper</a></p><p><b>Le contraire</b><a href="#ouvrez-le-feu">OUVREZ LE FEU</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="ouvrez-le-feu">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-sniper.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>OUVREZ LE FEU<small lang="en">Open fire</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes snipers se mettent à <span class="colle">tirer. <span class="c nc">Non confirmé</span></span></p>
+    
+    
+    <div class="liens"><p><b>Pour qui</b><a href="unites.html#snipers">Binôme sniper</a></p><p><b>Le contraire</b><a href="#furtivite">FURTIVITÉ</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="lunette">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-lunette.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>LUNETTE<small lang="en">Scope</small></h2>
+    <dl class="chiffres"><div><dt>W et S</dt><dd>Distance<small>par pas de 25 m</small></dd></div><div><dt>R</dt><dd class="long">Télémètre<small>mesure la distance</small></dd></div><div><dt>Maj</dt><dd>Souffle<small>le sniper retient sa respiration</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tu vises toi-même avec le fusil du <span class="colle">sniper. <span class="c nc">Non confirmé</span></span></p>
+    
+    
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>R te donne 200 m et ton réglage est à 150 m : appuie deux fois sur W ou S.</p></section></div><div class="liens"><p><b>Pour qui</b><a href="unites.html#snipers">Binôme sniper</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="drone-recall">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-drone-reco.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>DRONE et RECALL<small lang="en">Drone, Recall</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes snipers envoient un drone, puis le rappellent.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Avant une attaque, pour voir où est l’ennemi.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Clique sur DRONE pour l’envoyer.</li><li>Clique sur RECALL pour le faire revenir.</li></ol></section></div>
+    <div class="paire suite"><section class="erreur"><h3>L’erreur à éviter</h3><p>L’oublier en l’air : sa batterie dure 82 <span class="colle">secondes. <span class="c nc">Non confirmé</span></span></p></section></div><div class="liens"><p><b>Pour qui</b><a href="unites.html#snipers">Binôme sniper</a></p><p><b>Voir aussi</b><a href="appuis.html#drone-reco">Drone de reconnaissance</a></p></div>
+  </div>
+</article></div></section>
+<article class="fiche" id="embuscade">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-embuscade.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">REBELLES</span></div>
+    <h2>EMBUSCADE<small lang="en">Ambush</small></h2>
+    <dl class="chiffres"><div><dt>Cachés après</dt><dd class="long">4 secondes</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes se cachent et attendent pour tirer.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Ils ne tirent pas tant que l’embuscade n’est pas déclenchée.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand vont-ils tirer ?</h3><p>En FEU LIBRE, ils attendent en général que l’ennemi soit à 22 <span class="colle">m. <span class="c nc">Non confirmé</span></span></p><p>En HALTE AU FEU, ils attendent ton <span class="colle">ordre. <span class="c nc">Non confirmé</span></span></p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Place une escouade près de la route des camions ennemis. Elle se cache en 4 secondes.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Donner l’ordre quand l’ennemi est déjà là : il faut 4 secondes pour se cacher.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="#tendre-embuscade">Tendre une embuscade</a><a href="modes.html#rebelles">REBELLES</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="cesser-tir">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-mortiers.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>CEASE FIRE<small lang="en">Cease fire</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il arrête un tir d’artillerie ou de mortier.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>HALTE AU FEU ne fait pas ce travail.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Quand tes hommes entrent dans la zone visée.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Choisis l’artillerie ou les mortiers.</li><li>Sur la carte de l’unité, trouve la bande FIRE MISSION.</li><li>Clique sur CEASE FIRE, au bout de la bande.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tes mortiers tirent sur un village et tes fusiliers y arrivent : clique sur CEASE FIRE.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Donner HALTE AU FEU à la place : les obus continuent de tomber.</p></section></div><div class="liens"><p><b>Pour qui</b><a href="unites.html#m119">M119 Howitzer</a><a href="unites.html#mortiers">Section de mortiers</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="attaquer-vehicule">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-2a7v.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Attaquer avec un véhicule</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Un clic droit sur l’ennemi, et ton véhicule attaque.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il ne s’approche que si c’est nécessaire.</li><li>Si le tir est impossible, le jeu te dit pourquoi.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Quand tu veux choisir toi-même la cible.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Choisis le véhicule.</li><li>Fais un clic droit sur l’ennemi.</li><li>En cas de refus, lis le message : OUT OF RANGE (trop loin), TOO CLOSE (trop près), NO LINE (pas de ligne de tir), OUT OF AMMO (vide), CAN’T HURT ARMOR (ne perce pas le blindage).</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un BMP et un char ennemis arrivent. Fais un clic droit sur celui que tu veux détruire en premier.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Insister quand le jeu refuse le tir : lis le message, il te dit quoi changer.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="marche-arriere">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-marche-arriere.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>MARCHE ARR.<small lang="en">Reverse</small></h2>
+    <dl class="chiffres"><div><dt>R deux fois</dt><dd>40 m<small>au plus, sur ses propres traces</small></dd></div><div><dt>Le long d’un trait</dt><dd>260 m<small>au plus</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Ton véhicule recule.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Quand ton char est touché, après un fumigène.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Appuie sur R : il recule.</li><li>Appuie deux fois : il recule sur ses traces.</li><li>Garde R enfoncé et fais un clic droit : il recule jusqu’à ce point.</li><li>Garde R enfoncé et trace un trait avec le clic droit : il recule le long du trait.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Ton char est touché. Fumigène, puis R deux fois : il recule jusqu’à 40 m sur ses traces.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Faire demi-tour devant l’ennemi : tu lui montres l’arrière, ton côté le plus faible.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="#fumigene-vehicule">Fumigène de véhicule</a><a href="#char-contre-char">Char contre char</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="tir-direct">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-tir-direct.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Tir direct du char</h2>
+    <dl class="chiffres"><div><dt>Portée</dt><dd>264 <span class="colle">m <span class="c ok">✔ confirmé</span></span></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tu vises toi-même avec le canon du <span class="colle">char. <span class="c ok">✔ confirmé</span></span></p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment s’en servir</h3><ol><li>Choisis un char.</li><li>Appuie sur <span class="colle">F. <span class="c ok">✔ confirmé</span></span></li><li>Arrête le char avant de tirer : il touche bien plus souvent.</li></ol></section></div>
+    <div class="paire suite"><section class="erreur"><h3>L’erreur à éviter</h3><p>Tirer en roulant : à 264 m, un seul coup sur 9 touche.</p></section></div><div class="liens"><p><b>Pour qui</b><a href="unites.html#2a7v">2A7V</a><a href="unites.html#t90">T-90</a><a href="unites.html#t72">T-72</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="fumigene-vehicule">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-fumigene-vehicule.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Fumigène de véhicule<small lang="en">Pop smoke</small></h2>
+    <dl class="chiffres"><div><dt>Réserve</dt><dd>3 fois</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">La fumée cache ton véhicule des missiles et des <span class="colle">roquettes. <span class="c ok">✔ confirmé</span></span></p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Tous les véhicules n’en ont pas. Les chars, le M2A3, le BMP, le M1130, le BTR-80, le MRAP de l’EST et le véhicule utilitaire en ont.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Dès que ton véhicule est touché.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Lance FUMIGÈNE.</li><li>Recule tout de suite avec R.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un missile a manqué ton M2A3. Fumigène, puis marche arrière avant le tir suivant.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Tout utiliser au premier danger : tu n’as que 3 fumigènes.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="#marche-arriere">MARCHE ARR.</a><a href="appuis.html#fumigene">FUMIGÈNE</a></p></div>
+  </div>
+</article>
+<section class="groupe" id="munitions-vehicule"><div class="groupe-titre"><h3>Les munitions d’un véhicule</h3><p>Deux réglages pour ne pas tomber à court de munitions.</p></div><div class="petites" style="--n:2"><article class="fiche" id="rearmement-auto">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-camion-munitions.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>RÉARMEMENT AUTO<small lang="en">AUTO RE-ARM</small></h2>
+    <dl class="chiffres"><div><dt>Il rentre à</dt><dd>25 %<small>de munitions</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Le véhicule rentre seul se recharger.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Quand tu as beaucoup de véhicules à surveiller.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Il reste 25 % de munitions à ton char : il quitte le front tout seul.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Oublier qu’il est activé : ton véhicule peut partir en plein <span class="colle">combat. <span class="c nc">Non confirmé</span></span></p></section></div>
+  </div>
+</article>
+<article class="fiche" id="economiser-munitions">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-page-erreurs.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>ÉCONOMISER MUNITIONS<small lang="en">PRESERVE AMMO</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Cet ordre fait économiser les munitions du véhicule.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Nos sources n’expliquent pas comment il choisit ses tirs.</li></ul></section></div>
+    
+    
+  </div>
+</article></div></section>
+<section class="groupe" id="declencher"><div class="groupe-titre"><h3>Lancer la salve, faire exploser</h3><p>Deux boutons, pour deux engins particuliers.</p></div><div class="petites" style="--n:2"><article class="fiche" id="tirer-salve">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-tos-1a.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">EST</span></div>
+    <h2>FIRE<small lang="en">Fire</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il lance la salve du TOS-1A.</p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment s’en servir</h3><ol><li>Fais un clic droit, puis clique sur les cibles.</li><li>Clique sur FIRE.</li></ol></section></div>
+    <div class="paire suite"><section class="erreur"><h3>L’erreur à éviter</h3><p>Laisser le TOS-1A chargé près de tes hommes : détruit, il explose et rase tout autour.</p></section></div><div class="liens"><p><b>Pour qui</b><a href="unites.html#tos-1a">TOS-1A</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="detoner">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-drone-terrestre.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">REBELLES</span></div>
+    <h2>DÉTONER<small lang="en">DETONATE</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il fait exploser le drone terrestre.</p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment s’en servir</h3><ol><li>Approche le drone terrestre de sa cible.</li><li>Clique sur DÉTONER.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Ton drone terrestre est contre un véhicule ennemi : clique sur DÉTONER.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Attendre trop longtemps : une roquette ou 5 balles l’arrêtent.</p></section></div><div class="liens"><p><b>Pour qui</b><a href="appuis.html#drone-terrestre">DRONE TERRESTRE</a></p></div>
+  </div>
+</article></div></section>
+<article class="fiche" id="rappeler-helico">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-uh-60.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST et EST</span></div>
+    <h2>Rappeler un hélicoptère</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Un hélicoptère rappelé part tout de suite, même sous le <span class="colle">feu. <span class="c ok">✔ confirmé</span></span></p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Il continue encore sur 34 à 37 m environ avant de s’éloigner.</li><li>Après un missile MANPADS, il esquive beaucoup moins longtemps qu’avant les mises à jour du 25 décembre.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Dès qu’un missile antiaérien le vise.</p></section></div>
+    <div class="paire suite"><section class="erreur"><h3>L’erreur à éviter</h3><p>Attendre le dernier moment : il avance encore de 34 à 37 m avant de s’éloigner.</p></section></div><div class="liens"><p><b>Pour qui</b><a href="unites.html#apache">Apache</a><a href="unites.html#uh-60">UH-60</a></p></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-plans"><div class="titre-bloc"><h2>Les plans d’assaut</h2></div><article class="fiche" id="assaut-tranchee">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-assaut-tranchee.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>ASSAUT DE TRANCHÉE<small lang="en">Trench assault</small></h2>
+    <dl class="chiffres"><div><dt>Hommes</dt><dd>4<small>au moins</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">La moitié tire, l’autre moitié entre par un bout de la tranchée.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Quand l’ennemi est déjà cloué au sol.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Cloue l’ennemi avec une mitrailleuse, un mortier ou un char.</li><li>Amène une deuxième escouade à moins de 90 m.</li><li>Lance le plan avec une escouade pleine et des fumigènes.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Ta mitrailleuse tire sur la tranchée. Tes 9 fusiliers lancent le plan : une moitié tire, l’autre entre.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Y aller avec une seule escouade : prévois-en une deuxième à moins de 90 m.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="#attaquer-tranchee">Attaquer une tranchée</a><a href="argent.html#tranchee">Tranchée</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="maison">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-maison.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>MAISON<small lang="en">House</small></h2>
+    <dl class="chiffres"><div><dt>Hommes</dt><dd>4<small>au moins</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Une équipe monte dans la maison, l’autre tire aux fenêtres.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Contre une maison tenue par l’ennemi.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Tire d’abord sur les fenêtres : mitrailleuse, puis roquette.</li><li>Choisis le plan dans la rangée ASSAUT.</li><li>Fais un clic droit sur un ennemi dans la maison.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Des ennemis tirent d’une fenêtre : roquette sur la fenêtre, puis plan MAISON.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Entrer sans avoir tiré sur les fenêtres.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="#attaquer-maison">Attaquer une maison</a></p></div>
+  </div>
+</article>
+<section class="groupe" id="plans-assaut"><div class="groupe-titre"><h3>Les autres plans d’assaut</h3><p>Choisis un plan dans la rangée ASSAUT : ton prochain ordre devient une attaque.</p></div><div class="petites" style="--n:2"><article class="fiche" id="par-defaut">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-par-defaut.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>PAR DÉFAUT<small lang="en">Default</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Aucun plan : tes hommes suivent ton ordre normal.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand le choisir</h3><p>Quand tu veux seulement déplacer tes hommes.</p></section></div>
+    
+  </div>
+</article>
+<article class="fiche" id="plan-auto">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-plan-auto.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>AUTO<small lang="en">Auto</small></h2>
+    <dl class="chiffres"><div><dt>Hommes</dt><dd>3<small>au moins</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Le jeu choisit le plan selon l’ennemi.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand le choisir</h3><p>Quand tu ne sais pas quel plan prendre.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Choisis le plan dans la rangée ASSAUT.</li><li>Ton prochain ordre devient une attaque selon ce plan.</li></ol></section></div>
+    
+  </div>
+</article>
+<article class="fiche" id="contourner">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-contourner.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>ESCOUADE<small lang="en">Squad</small></h2>
+    <dl class="chiffres"><div><dt>Hommes</dt><dd>4<small>au moins</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes contournent l’ennemi par un côté.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand le choisir</h3><p>Quand l’ennemi regarde droit devant lui.</p></section></div>
+    <div class="paire suite"><section class="erreur"><h3>L’erreur à éviter</h3><p>Le lancer avec une escouade réduite à 3 hommes : il en faut 4.</p></section></div><div class="liens"><p><b>Du même genre</b><a href="#tenaille">TENAILLE</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="tenaille">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-tenaille.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>TENAILLE<small lang="en">Pincer</small></h2>
+    <dl class="chiffres"><div><dt>Hommes</dt><dd>6<small>au moins</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes attaquent par les deux côtés à la fois.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand le choisir</h3><p>Avec une escouade encore presque complète.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une escouade de fusiliers a 9 hommes : après 3 pertes, elle peut encore le faire.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Le choisir avec une équipe mitrailleuse : elle a 5 hommes, et il en faut 6.</p></section></div><div class="liens"><p><b>Du même genre</b><a href="#contourner">ESCOUADE</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="frontal">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-frontal.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>FRONTAL<small lang="en">Frontal</small></h2>
+    <dl class="chiffres"><div><dt>Hommes</dt><dd>3<small>au moins</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tous tes hommes attaquent de face, en deux moitiés qui avancent par bonds.</p>
+    
+    
+    <div class="paire suite"><section class="erreur"><h3>L’erreur à éviter</h3><p>Attaquer de face une mitrailleuse qui te cloue au sol. Lance d’abord un fumigène.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="plan-fumigene">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-plan-fumigene.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>FUMIGÈNE<small lang="en">Smoke</small></h2>
+    <dl class="chiffres"><div><dt>Hommes</dt><dd>3<small>au moins</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes attaquent cachés par la fumée.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Au moins un fumigène dans l’escouade.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Il faut traverser une rue devant l’ennemi : la fumée cache tes hommes.</p></section></div><div class="liens"><p><b>Il lui faut</b><a href="appuis.html#fumigene">FUMIGÈNE</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="plan-bunker">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-plan-bunker.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>BUNKER<small lang="en">Bunker</small></h2>
+    <dl class="chiffres"><div><dt>Hommes</dt><dd>4<small>au moins</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes attaquent un canon ennemi qu’ils voient.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand le choisir</h3><p>Quand un canon ennemi bloque ton passage.</p></section></div>
+    <div class="paire suite"><section class="erreur"><h3>L’erreur à éviter</h3><p>Le lancer sans voir le canon : tes hommes doivent le voir.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="infiltration">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-infiltration.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>INFILTRATION<small lang="en">Infiltrate</small></h2>
+    <dl class="chiffres"><div><dt>Hommes</dt><dd>4<small>au moins</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes avancent par paires, en rampant.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand le choisir</h3><p>Quand tu veux approcher sans courir vers l’ennemi.</p></section></div>
+    
+  </div>
+</article>
+<article class="fiche" id="assaut-traversant">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-assaut-traversant.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>ASSAUT TRAVERSANT<small lang="en">Assault through</small></h2>
+    <dl class="chiffres"><div><dt>Hommes</dt><dd>3<small>au moins</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes attaquent tout droit.</p>
+    
+    
+    
+  </div>
+</article>
+<article class="fiche" id="appui-feu">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-appui-feu.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>APPUI-FEU<small lang="en">Support by fire</small></h2>
+    <dl class="chiffres"><div><dt>Hommes</dt><dd>3<small>au moins</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">L’escouade ne bouge pas : elle couvre une autre escouade.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Avec une mitrailleuse, pendant que tes fusiliers avancent.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Donne-le à ta mitrailleuse. Puis envoie tes fusiliers par le côté.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Attendre qu’elle avance : dans ce plan, elle ne bouge pas.</p></section></div><div class="liens"><p><b>Pour qui</b><a href="unites.html#mitrailleuse-equipe">Équipe mitrailleuse</a></p></div>
+  </div>
+</article></div></section>
+  </section>
+<section class="famille" id="f-attaquer"><div class="titre-bloc"><h2>Attaquer</h2></div><article class="fiche" id="drapeau">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-drapeau.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Prendre et tenir un drapeau</h2>
+    <dl class="chiffres"><div><dt>Distance</dt><dd>9 m<small>14 m depuis une tranchée</small></dd></div><div><dt>Temps</dt><dd class="long">40 secondes<small>sans ennemi dans le cercle</small></dd></div><div><dt>Rapporte</dt><dd>3 hommes<small>par minute</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Les drapeaux te donnent des hommes et te font gagner.</p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>Si le cercle se vide, la prise recule.</li><li>Un seul ennemi dans le cercle bloque la prise.</li><li>Ne comptent pas : les hommes assis dans un véhicule, les blessés et les hommes dans un tunnel.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Envoie une escouade à moins de 9 m du drapeau.</li><li>Reste 40 secondes sans ennemi dans le cercle.</li><li>Garde-le ensuite : SÉCURISER, une tranchée, une mitrailleuse.</li><li>Mets deux escouades sur un drapeau <span class="colle">important. <span class="c nc">Non confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Ton escouade est dans le cercle depuis 30 secondes. Encore 10 secondes sans ennemi, et le drapeau est à toi.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Laisser l’escouade dans son véhicule : assis, tes hommes ne comptent pas.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="tenir-village">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-tenir-village.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Tenir un village</h2>
+    <dl class="chiffres"><div><dt>1er village</dt><dd>+30 %</dd></div><div><dt>2e village</dt><dd>+20 %</dd></div><div><dt>Les suivants</dt><dd>+10 %<small>chacun</small></dd></div><div><dt>Temps</dt><dd class="long">60 secondes<small>sans ennemi</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Un village tenu augmente tes livraisons d’argent.</p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Envoie des hommes sur la place du village.</li><li>Reste 60 secondes sans ennemi.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tu tiens deux villages : tes livraisons gagnent 50 % (30 + 20).</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Confondre avec un drapeau : ici, il faut 60 secondes, pas 40.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="argent.html#livraisons">Les camions et les livraisons</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="attaquer-maison">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-attaquer-maison.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Attaquer une maison</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">On tire d’abord, on entre ensuite.</p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>Dans un bâtiment, l’ennemi ne se rend jamais : il faut aller le chercher.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Clique sur la maison pour voir ses étages.</li><li>Tire d’abord : mitrailleuse, puis roquette sur les fenêtres.</li><li>Fais un clic droit sur un ennemi dedans, ou choisis le plan MAISON (4 hommes).</li><li>Dans un immeuble, monte un étage à la fois, toit compris.</li></ol></section></div>
+    <div class="paire suite"><section class="erreur"><h3>L’erreur à éviter</h3><p>Envoyer tes hommes à la porte tout de suite : tire d’abord sur les fenêtres.</p></section></div><div class="liens"><p><b>Le plan</b><a href="#maison">MAISON</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="attaquer-tranchee">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-attaquer-tranchee.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Attaquer une tranchée</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">On cloue l’ennemi au sol, puis on entre.</p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>Tu lis OUTGUNNED: HOLDING ? Tes tirs ne clouent pas assez l’ennemi.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Cloue l’ennemi : mitrailleuse, mortier ou char.</li><li>Amène une deuxième escouade à moins de 90 m.</li><li>Lance ASSAUT DE TRANCHÉE avec une escouade pleine et des fumigènes.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un mortier et une mitrailleuse tirent. Quand l’ennemi est cloué au sol, une escouade entre par le bout.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Courir vers la tranchée avant de clouer l’ennemi au sol.</p></section></div><div class="liens"><p><b>Le plan</b><a href="#assaut-tranchee">ASSAUT DE TRANCHÉE</a></p><p><b>Avec</b><a href="unites.html#mitrailleuse-equipe">Équipe mitrailleuse</a><a href="unites.html#mortiers">Section de mortiers</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="arreter-char">
+  <div class="gauche">
+    <div class="photo"><img src="images/menace-char.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Arrêter un char</h2>
+    <dl class="chiffres"><div><dt>ATGM</dt><dd class="long">1 missile</dd></div><div><dt>Canon de char</dt><dd class="long">3 / 2 / 1<small>face, côté, arrière</small></dd></div><div><dt>Roquette</dt><dd class="long">4 / 3 / 2<small>face, côté, arrière</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Quatre réponses, à préparer avant qu’il <span class="colle">arrive. <span class="c nc">Non confirmé</span></span></p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>C’est de face qu’il est le plus dur à détruire.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Une équipe ATGM, installée d’avance en terrain dégagé, à une distance de 100 à 200 <span class="colle">m. <span class="c nc">Non confirmé</span></span></li><li>Ou ton char, à l’arrêt, sur son <span class="colle">flanc. <span class="c nc">Non confirmé</span></span></li><li>Ou une équipe antichar cachée de côté, dans une maison ou une <span class="colle">tranchée. <span class="c nc">Non confirmé</span></span></li><li>Des pièges antichars et des mines sur sa <span class="colle">route. <span class="c nc">Non confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tu sais par quelle route le char arrive : des mines devant, et une équipe antichar cachée sur le côté.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Installer l’équipe ATGM quand le char est déjà là : il lui faut 20 secondes.</p></section></div><div class="liens"><p><b>Avec</b><a href="unites.html#atgm">Équipe ATGM</a><a href="unites.html#antichar">Équipe antichar</a><a href="argent.html#pieges-antichars">Pièges antichars</a><a href="argent.html#mines">Mines</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="char-contre-char">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-char-contre-char.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Char contre char</h2>
+    <dl class="chiffres"><div><dt>À l’arrêt</dt><dd class="long">3 coups sur 4<small>à 264 m</small></dd></div><div><dt>En roulant</dt><dd class="long">1 coup sur 9<small>à 264 m</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tire à l’arrêt, et vise le côté.</p>
+    <div class="paire"><section class="forces"><h3>Bon à savoir</h3><ul><li>De côté et par derrière, tes obus ne rebondissent jamais.</li></ul></section><section class="faiblesses"><h3>Attention</h3><ul><li>De face, le premier obus rebondit souvent.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Arrête-toi avant d’être à portée, puis tire.</li><li>Envoie un deuxième char sur le côté.</li><li>Touché ? Fumigène, marche arrière, recharge. Ton char ne fait rien de tout cela tout seul.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>De face, il faut 3 obus, parfois 4 ou 5. De côté, 2 suffisent.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Tirer en roulant : presque tous tes obus passent à côté.</p></section></div><div class="liens"><p><b>Avec</b><a href="unites.html#2a7v">2A7V</a><a href="unites.html#t90">T-90</a><a href="unites.html#t72">T-72</a></p><p><b>Voir aussi</b><a href="#fumigene-vehicule">Fumigène de véhicule</a><a href="#marche-arriere">MARCHE ARR.</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="proteger-infanterie">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-proteger-infanterie.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Abriter l’infanterie derrière un véhicule<small lang="en">Select cover</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes marchent derrière le véhicule, à <span class="colle">l’abri. <span class="c nc">Non confirmé</span></span></p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Choisis tes soldats.</li><li>Fais un clic droit sur un véhicule (« select cover <span class="colle">»). <span class="c nc">Non confirmé</span></span></li></ol></section></div>
+    
+  </div>
+</article>
+<article class="fiche" id="position-fortifiee">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-position-fortifiee.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Prendre une position fortifiée</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Repère, cache-toi, puis attaque. C’est le conseil d’un site de <span class="colle">fans. <span class="c nc">Non confirmé</span></span></p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Envoie un drone pour repérer les mitrailleuses et les <span class="colle">antichars. <span class="c nc">Non confirmé</span></span></li><li>Lance de la <span class="colle">fumée. <span class="c nc">Non confirmé</span></span></li><li>Donne l’assaut, ou fais tirer ton <span class="colle">artillerie. <span class="c nc">Non confirmé</span></span></li></ol></section></div>
+    
+  </div>
+</article>
+<article class="fiche" id="couper-argent">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-couper-argent.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Couper l’argent ennemi</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Sans camion, l’ennemi n’a plus d’argent. C’est une astuce de joueurs.</p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Tends une embuscade aux camions ennemis.</li><li>Une seule roquette suffit pour chaque camion.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Cache une équipe antichar près de la route : une roquette, un camion de moins.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Oublier de protéger tes camions : l’ennemi peut faire pareil.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="#tendre-embuscade">Tendre une embuscade</a><a href="unites.html#camion">Camion de ravitaillement</a></p></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-defendre"><div class="titre-bloc"><h2>Se défendre</h2></div><article class="fiche" id="tenir-tranchee">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-tenir-tranchee.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Faire tenir les hommes dans une tranchée</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Un clic droit sur la tranchée, et tes hommes y restent.</p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Fais un clic droit sur la tranchée elle-même.</li><li>Tes hommes y sont déjà ? H ou SÉCURISER marchent aussi.</li><li>Pour avancer dedans, clique sur un bout, attends tout le monde, puis clique sur l’autre bout.</li></ol></section></div>
+    <div class="paire suite"><section class="erreur"><h3>L’erreur à éviter</h3><p>Cliquer à côté de la tranchée : il faut cliquer dessus.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="argent.html#tranchee">Tranchée</a><a href="#securiser">SÉCURISER</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="organiser-defense">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-organiser-defense.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Organiser sa défense</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Une bonne défense se construit dans l’ordre, en cinq étapes.</p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Creuse des tranchées devant tes drapeaux et tes bases.</li><li>Place des mitrailleuses, puis des barbelés et des pièges du côté de l’ennemi.</li><li>Mets un avant-poste devant ta base avancée.</li><li>Ajoute un bunker contre les mortiers et les drones.</li><li>Laisse des hommes dans chaque base, et garde la route dégagée.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Pour un drapeau : une tranchée (gratuite), une mitrailleuse (34) et trois barbelés (6). Total : 40.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Mettre toute ta défense au front et laisser tes bases vides.</p></section></div><div class="liens"><p><b>Avec</b><a href="argent.html#tranchee">Tranchée</a><a href="argent.html#mitrailleuse-trepied">Mitrailleuse sur trépied</a><a href="argent.html#barbeles">Barbelés</a><a href="argent.html#avant-poste">Avant-poste</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="tendre-embuscade">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-tendre-embuscade.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Tendre une embuscade</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes attendent cachés, puis ils tirent par surprise.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>REBELLES : l’ordre EMBUSCADE.</p><p>OUEST et EST : un filet de camouflage (15), ou l’ordre HALTE AU FEU.</p></section><section class="comment"><h3>Comment faire</h3><ol><li>Place tes hommes à couvert.</li><li>Donne l’ordre de ton camp.</li><li>OUEST et EST : donne FEU LIBRE quand l’ennemi est tout près.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>À l’EST, cache des fusiliers sous un filet près d’une route. HALTE AU FEU, puis FEU LIBRE quand un camion passe.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Laisser les hommes en FEU LIBRE à l’OUEST ou à l’EST : ils tirent trop tôt.</p></section></div><div class="liens"><p><b>Avec</b><a href="argent.html#filet-camouflage">Filet de camouflage</a><a href="#embuscade">EMBUSCADE</a><a href="#halte-au-feu">HALTE AU FEU</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="sortir-suppression">
+  <div class="gauche">
+    <div class="photo"><img src="images/menace-mitrailleuse.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Sortir d’une suppression</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes sont cloués au sol : aide-les à bouger.</p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Lance un fumigène.</li><li>Ou tire sur le tireur ennemi.</li><li>Mets un mur entre lui et tes hommes : les murs arrêtent les balles.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Trois hommes sont cloués derrière une voiture : fumigène, puis fais-les passer derrière un mur.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Leur donner l’ordre d’avancer sous les tirs : ils restent au sol.</p></section></div><div class="liens"><p><b>Avec</b><a href="appuis.html#fumigene">FUMIGÈNE</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="arreter-blinde">
+  <div class="gauche">
+    <div class="photo"><img src="images/menace-blinde.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Arrêter un blindé</h2>
+    <dl class="chiffres"><div><dt>Roquette</dt><dd class="long">3 / 2 / 1<small>face, côté, arrière</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Un BMP ou un M2A3 est plus fragile qu’un char.</p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>Attention : son missile porte à 194 <span class="colle">m. <span class="c ok">✔ confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Tire avec un missile ATGM ou un canon de char. Un seul obus détruit un <span class="colle">BMP. <span class="c ok">✔ confirmé</span></span></li><li>Pose des pièges antichars et des mines : la première casse une chenille, la deuxième détruit.</li><li>Sinon, prends des drones ou des roquettes.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un BMP te montre son arrière : une seule roquette suffit. De face, il en faut 3.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Croire tes chars à l’abri parce qu’il est loin : son missile porte à 194 m.</p></section></div><div class="liens"><p><b>Avec</b><a href="unites.html#atgm">Équipe ATGM</a><a href="argent.html#pieges-antichars">Pièges antichars</a><a href="argent.html#mines">Mines</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="arreter-drones">
+  <div class="gauche">
+    <div class="photo"><img src="images/menace-drone.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Arrêter les drones</h2>
+    <dl class="chiffres"><div><dt>Camion d’argent</dt><dd>150 m</dd></div><div><dt>Base principale</dt><dd>170 m</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Un camion d’argent près de tes hommes brouille les drones.</p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>Contre un drone kamikaze, il faut un missile Kub ou MANPADS tiré de près, des mitrailleuses lourdes ou un Flakpanzer.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Gare un camion d’argent à moins de 150 m.</li><li>Ou replie-toi près de ta base principale (HQ).</li><li>OUEST : prends un Flakpanzer.</li><li>Pose un filet sur ta tranchée ou sur ta fosse à char.</li><li>Tire avec toute une escouade : une chance sur deux à 20 m.</li><li>Vise le pilote : s’il est touché, le drone tombe.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Gare un camion d’argent derrière tes fusiliers : à moins de 150 m, il les protège.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Compter sur ce brouillage contre un drone kamikaze : il ne l’arrête pas.</p></section></div><div class="liens"><p><b>Avec</b><a href="unites.html#camion">Camion de ravitaillement</a><a href="unites.html#flakpanzer">Flakpanzer</a><a href="argent.html#filet-camouflage">Filet de camouflage</a><a href="argent.html#defense-base">Défense de la base principale</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="arreter-helicopteres">
+  <div class="gauche">
+    <div class="photo"><img src="images/menace-helico.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Arrêter les hélicoptères</h2>
+    <dl class="chiffres"><div><dt>Kub</dt><dd class="long">1 missile</dd></div><div><dt>MANPADS</dt><dd class="long">2 missiles</dd></div><div><dt>Roquettes</dt><dd>2<small>elles rebondissent souvent</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il faut des missiles : les fusils ne leur font rien.</p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>Les chars, le M2A3 et le BMP ne leur tirent pas dessus.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>EST : prends un Kub. OUEST : prends un Flakpanzer.</li><li>Tous les camps : prends une équipe MANPADS.</li><li>Pas le temps ? Les mitrailleuses des MRAP, M1130, BTR-80 et Technical les touchent jusqu’à 112 m.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Deux hélicoptères arrivent : il te faut 2 missiles Kub, ou 4 missiles MANPADS.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Faire tirer tes fusiliers : leurs balles ne font rien.</p></section></div><div class="liens"><p><b>Avec</b><a href="unites.html#kub">Kub</a><a href="unites.html#manpads">Équipe MANPADS</a><a href="unites.html#flakpanzer">Flakpanzer</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="proteger-frappe">
+  <div class="gauche">
+    <div class="photo"><img src="images/menace-frappe.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Se protéger d’une frappe aérienne</h2>
+    <dl class="chiffres"><div><dt>Entre tes véhicules</dt><dd class="long">plus de 55 m</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Écarte tes véhicules et mets tes hommes à l’abri.</p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>La bombe guidée ne suit pas sa cible : déplace ton char.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Écarte tes véhicules de plus de 55 m.</li><li>Place ta défense aérienne devant tes chars, du côté d’où vient l’avion.</li><li>Mets tes hommes en tranchée ou en bunker.</li><li>Détruis la Recherche ou l’héliport de l’ennemi.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tu as 3 chars : laisse plus de 55 m entre chacun.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Garer tous tes véhicules côte à côte : une seule frappe peut tous les toucher.</p></section></div><div class="liens"><p><b>Avec</b><a href="argent.html#tranchee">Tranchée</a><a href="argent.html#bunker">Bunker</a><a href="unites.html#flakpanzer">Flakpanzer</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="proteger-artillerie">
+  <div class="gauche">
+    <div class="photo"><img src="images/menace-artillerie.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Se protéger de l’artillerie</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Mets tes hommes à l’abri, et fais-les bouger.</p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>Un véhicule qui roule n’est pas à l’abri.</li><li>Quand l’artillerie tire, elle n’apparaît pas sur la carte.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Abrite tes hommes : bunker, tranchée, ou tunnel chez les REBELLES.</li><li>Ne les entasse pas au même endroit.</li><li>Déplace-les.</li><li>Détruis les canons avec tes drones ou ta propre artillerie.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Des obus tombent sur ton village. Fais entrer tes hommes dans une tranchée couverte d’un bunker.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Rester groupé au même endroit sous les obus.</p></section></div><div class="liens"><p><b>Avec</b><a href="argent.html#bunker">Bunker</a><a href="argent.html#tranchee">Tranchée</a><a href="argent.html#tunnel">Tunnel</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="couverts">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-couverts.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Se mettre à couvert</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes utilisent ce qui les entoure : mur, voiture, épave, arbre, tranchée, cratère ou gravats.</p>
+    <div class="paire"><section class="forces"><h3>Bon à savoir</h3><ul><li>Les murs arrêtent les balles.</li><li>Les obus et les roquettes éclatent sur les toits.</li><li>Une mitrailleuse appuyée sur un muret tire plus groupé.</li></ul></section><section class="faiblesses"><h3>Attention</h3><ul><li>Derrière un muret, un homme COUCHÉ peut perdre sa cible de <span class="colle">vue. <span class="c nc">Non confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Fais un clic droit près d’un couvert : tes hommes s’abritent en arrivant.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une mitrailleuse te tire dessus : un mur de maison arrête ses balles.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Rester sur un toit de ville sous les obus : après quelques coups, ce bout de toit tombe avec les hommes dessus.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="argent.html#tranchee">Tranchée</a><a href="argent.html#mur-pare-eclats">Mur pare-éclats</a></p></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-terrain"><div class="titre-bloc"><h2>Construire et passer</h2></div><article class="fiche" id="poser-artillerie">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-m119.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Poser un canon ou une artillerie</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Chaque pièce a sa façon de tirer.</p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>M119 : clic droit pour le poser, puis clic droit pour dessiner la zone visée.</li><li>TOS-1A : clic droit, clique sur les cibles, puis FIRE.</li><li>Scud : sa mise en place est longue. Il rentre ensuite à la base se recharger.</li></ol></section></div>
+    <div class="paire suite"><section class="erreur"><h3>L’erreur à éviter</h3><p>Mélanger les gestes : avec le M119, tu dessines une zone ; avec le TOS-1A, tu cliques sur des cibles.</p></section></div><div class="liens"><p><b>Avec</b><a href="unites.html#m119">M119 Howitzer</a><a href="unites.html#tos-1a">TOS-1A</a><a href="unites.html#scud">Scud</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="poser-base-avancee">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-base-avancee.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Poser une base avancée<small lang="en">Forward base</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>210<small>puis 35 de plus par base</small></dd></div><div><dt>Temps</dt><dd class="long">22 secondes<small>environ, avec 8 soldats</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Une base près des drapeaux te rapporte plus d’argent.</p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>Pas à moins de 100 m d’une base ennemie, ni sur une route, ni sur un point à prendre.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Prends la carte FORWARD BASE.</li><li>Choisis un endroit près des drapeaux.</li><li>Choisis des hommes, puis fais un clic droit sur le chantier.</li><li>Vérifie que sa route est libre jusqu’au bord de la carte.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Deux endroits sont possibles : choisis le plus proche des drapeaux, si sa route est libre.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>La poser sur la route : le jeu refuse. Mets-la à côté.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="argent.html#base-avancee">Base avancée</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="retirer-batiment">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-retirer-batiment.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Retirer un bâtiment<small lang="en">Pull down</small></h2>
+    <dl class="chiffres"><div><dt>Rendu</dt><dd class="long">Moitié du prix<small>selon sa <span class="colle">vie <span class="c ok">✔ confirmé</span></span></small></dd></div><div><dt>Une tour</dt><dd class="long">Prix entier<small>selon sa <span class="colle">vie <span class="c ok">✔ confirmé</span></span></small></dd></div><div><dt>Pas fini</dt><dd class="long">Tout le prix<small>avec CANCEL</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tu démolis ton bâtiment et tu récupères une partie du <span class="colle">prix. <span class="c ok">✔ confirmé</span></span></p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>Impossible sur ta dernière base.</li><li>L’argent arrive seulement quand le bâtiment a disparu.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Clique sur le bâtiment, puis sur PULL <span class="colle">DOWN. <span class="c ok">✔ confirmé</span></span></li><li>Clique sur PRESS AGAIN dans les 4 secondes.</li><li>Choisis des soldats, 8 au plus.</li><li>Fais un clic droit sur le <span class="colle">bâtiment. <span class="c ok">✔ confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une caserne intacte (170) te rend 85.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Compter sur cet argent tout de suite : il arrive quand le bâtiment a disparu.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="argent.html#vendre">Vendre et se faire rembourser</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="reconstruire-base">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-hq.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Reconstruire une base principale<small lang="en">HQ</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>175<small>plus 35 par base qui te reste</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tu as perdu ta base principale ? Tu peux en construire une <span class="colle">autre. <span class="c ok">✔ confirmé</span></span></p>
+    <div class="paire"><section class="forces"><h3>Bon à savoir</h3><ul><li>Elle arrive avec une nouvelle défense contre les obus et les drones.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Prends la carte FORWARD BASE : elle affiche <span class="colle">HQ. <span class="c ok">✔ confirmé</span></span></li><li>Choisis l’endroit, puis envoie des hommes sur le chantier.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Il te reste 3 bases avancées : la nouvelle base principale coûte 280 (175 + 105).</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Chercher une carte HQ : c’est la carte FORWARD BASE qui l’affiche.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="argent.html#base-principale">Base principale</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="passer-riviere">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-char-pont.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Passer une rivière<small lang="en">Bridge tank</small></h2>
+    <dl class="chiffres"><div><dt>Char-pont</dt><dd>240</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Un char-pont pose un pont pour tes véhicules.</p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>Un pont cassé ne se répare pas : il faut un autre <span class="colle">char-pont. <span class="c nc">Non confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Achète un char-pont et envoie-le à la rivière.</li><li>Fais passer tes véhicules <span class="colle">dessus. <span class="c ok">✔ confirmé</span></span></li><li>Les camions passent seuls sur un pont <span class="colle">entier. <span class="c nc">Non confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un char-pont (240) posé, et tous tes chars passent, l’un après l’autre.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Vouloir réparer un pont cassé : il faut un autre <span class="colle">char-pont. <span class="c nc">Non confirmé</span></span></p></section></div><div class="liens"><p><b>Avec</b><a href="unites.html#char-pont">Char-pont</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="recuperer-epaves">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-recuperer-epaves.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Récupérer les épaves</h2>
+    <dl class="chiffres"><div><dt>Génie</dt><dd class="long">25 à 40 %<small>du prix de l’épave, la tienne ou celle de l’ennemi</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Une épave, c’est de l’argent à ramasser.</p>
+    
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Envoie le génie sur l’épave après le combat.</li><li>La pelleteuse le fait aussi. C’est une astuce de joueurs.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>L’épave d’un 2A7V (1220) rapporte entre 305 et 488.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Envoyer le génie pendant le combat : attends la fin.</p></section></div><div class="liens"><p><b>Avec</b><a href="unites.html#genie">Génie</a><a href="unites.html#pelleteuse">Pelleteuse</a></p></div>
+  </div>
+</article>
+  </section>
+<section class="aide"><section class="feuille pleine" id="aide-touches"><h2>Toutes les touches</h2>
+  <p>Touches par défaut, clavier QWERTY. Sur ton clavier, la page RACCOURCIS (HOTKEYS) du jeu a toujours raison. Ouvre la partie que tu cherches.</p>
+  <div class="replis">
+  <details id="en-combat"><summary>En combat</summary><dl class="paires touches"><dt id="h"><kbd>H</kbd></dt><dd>Stop</dd><dt id="r"><kbd>R</kbd></dt><dd>Marche arrière. Deux fois : recule sur ses traces, jusqu’à 40 m</dd><dt id="z"><kbd>Z</kbd></dt><dd>Posture (disposition classique : contrôle direct)</dd><dt id="x"><kbd>X</kbd></dt><dd>Fumigène</dd><dt id="c"><kbd>C</kbd></dt><dd>Grenade</dd><dt id="v"><kbd>V</kbd></dt><dd>Tirer ou ne pas tirer (disposition classique : suppression)</dd><dt id="g"><kbd>G</kbd></dt><dd>Roquette</dd><dt id="f"><kbd>F</kbd></dt><dd>Tir direct du char</dd><dt id="tab"><kbd>Tab</kbd></dt><dd>Roue des ordres</dd><dt id="entree"><kbd>Entrée</kbd></dt><dd>Plan de tir</dd><dt id="y"><kbd>Y</kbd></dt><dd>Signaler un point</dd><dt id="espace"><kbd>Espace</kbd></dt><dd>Pause</dd></dl></details>
+  <details id="escouades-et-groupes"><summary>Escouades et groupes</summary><dl class="paires touches"><dt id="maj-s"><kbd>Maj + S</kbd></dt><dd>Créer une escouade</dd><dt id="suppr"><kbd>Suppr</kbd></dt><dd>La défaire, ou sortir un véhicule de son groupe</dd><dt id="1-a-0"><kbd>1 à 0</kbd></dt><dd>Reprendre un groupe</dd><dt id="ctrl-chiffre"><kbd>Ctrl + chiffre</kbd></dt><dd>Former un groupe</dd><dt id="maj-chiffre"><kbd>Maj + chiffre</kbd></dt><dd>Ajouter au groupe</dd></dl></details>
+  <details id="construire"><summary>Construire</summary><dl class="paires touches"><dt id="b"><kbd>B</kbd></dt><dd>Roue de construction</dd><dt id="1-a-9"><kbd>1 à 9</kbd></dt><dd>Choisir une part de la roue ouverte</dd><dt id="retour-arriere"><kbd>Retour arrière</kbd></dt><dd>Annuler le dernier piquet</dd><dt id="et"><kbd>, et .</kbd></dt><dd>Type de tranchée</dd><dt id="et-2"><kbd>[ et ]</kbd></dt><dd>Motif</dd><dt id="bloc"><kbd>;</kbd></dt><dd>Retourner</dd><dt id="a-gauche-du-1"><kbd>à gauche du 1</kbd></dt><dd>Voir les tunnels</dd></dl></details>
+  <details id="camera-et-ecran"><summary>Caméra et écran</summary><dl class="paires touches"><dt id="w-a-s-d-fleches"><kbd>W A S D, flèches</kbd></dt><dd>Déplacer la caméra</dd><dt id="souris-au-bord"><kbd>souris au bord</kbd></dt><dd>Déplacer la caméra (plein écran)</dd><dt id="q-e"><kbd>Q, E</kbd></dt><dd>Tourner</dd><dt id="molette-et"><kbd>Molette, + et -</kbd></dt><dd>Zoom</dd><dt id="f8"><kbd>F8</kbd></dt><dd>Vue « maquette »</dd><dt id="page-prec-suiv"><kbd>Page préc./suiv.</kbd></dt><dd>Changer d’étage</dd><dt id="home"><kbd>Home</kbd></dt><dd>Montrer tout l’immeuble</dd><dt id="alt-1-a-9"><kbd>Alt + 1 à 9</kbd></dt><dd>Aller à cet étage</dd><dt id="alt-molette"><kbd>Alt + molette</kbd></dt><dd>Changer d’étage</dd><dt id="alt-r"><kbd>Alt + R</kbd></dt><dd>Toit</dd><dt id="f4"><kbd>F4</kbd></dt><dd>Cacher les symboles</dd><dt id="bloc-2"><kbd>\</kbd></dt><dd>Cacher le panneau de droite</dd><dt id="bloc-3"><kbd>/</kbd></dt><dd>Aide sur le ravitaillement</dd><dt id="f3"><kbd>F3</kbd></dt><dd>Images par seconde</dd><dt id="f11-alt-entree"><kbd>F11, Alt + Entrée</kbd></dt><dd>Plein écran ou fenêtre</dd><dt id="echap"><kbd>Échap</kbd></dt><dd>Menu</dd></dl></details>
+  <details id="reculer-avec-un-vehicule"><summary>Reculer avec un véhicule</summary><dl class="paires touches"><dt id="clic-droit-glisse-depuis-ton-char"><kbd>clic droit glissé depuis ton char</kbd></dt><dd>Il recule le long du trait. <span class="c ok">✔ confirmé</span> Les autres véhicules le font aussi.</dd><dt id="r-clic-droit"><kbd>R + clic droit</kbd></dt><dd>Reculer jusqu’à ce point</dd><dt id="r-clic-droit-glisse"><kbd>R + clic droit glissé</kbd></dt><dd>Reculer le long du trait, jusqu’à 260 m</dd><dt id="clic-droit-glisse-depuis-le-sol"><kbd>clic droit glissé depuis le sol</kbd></dt><dd>Le véhicule va s’y garer, tourné dans le sens du trait</dd></dl></details>
+  <details id="piloter-un-drone"><summary>Piloter un drone</summary><dl class="paires touches"><dt id="w-s-a-d"><kbd>W S A D</kbd></dt><dd>Se déplacer</dd><dt id="espace-2"><kbd>Espace</kbd></dt><dd>Monter</dd><dt id="c-ou-ctrl"><kbd>C ou Ctrl</kbd></dt><dd>Descendre</dd><dt id="maj"><kbd>Maj</kbd></dt><dd>À fond</dd><dt id="q-e-2"><kbd>Q, E, ← →</kbd></dt><dd>Tourner</dd><dt id="bloc-4"><kbd>↑ ↓</kbd></dt><dd>Regarder en haut ou en bas</dd></dl></details>
+  <details id="lunette-du-sniper"><summary>Lunette du sniper</summary><dl class="paires touches"><dt id="w-et-s"><kbd>W et S</kbd></dt><dd>Régler la distance</dd><dt id="r-2"><kbd>R</kbd></dt><dd>Télémètre</dd><dt id="maj-2"><kbd>Maj</kbd></dt><dd>Retenir son souffle</dd></dl></details>
+  <details id="bac-a-sable"><summary>Bac à sable</summary><dl class="paires touches"><dt id="tab-2"><kbd>Tab</kbd></dt><dd>Camp suivant</dd><dt id="ctrl-a"><kbd>Ctrl + A</kbd></dt><dd>Tout choisir</dd><dt id="suppr-2"><kbd>Suppr</kbd></dt><dd>Enlever</dd><dt id="entree-2"><kbd>Entrée</kbd></dt><dd>Commencer</dd><dt id="u"><kbd>U</kbd></dt><dd>Unités restantes</dd><dt id="p"><kbd>P</kbd></dt><dd>Couloir de frappe aérienne</dd><dt id="k"><kbd>K</kbd></dt><dd>Triches</dd></dl></details>
+  <details id="lignes-de-front"><summary>Lignes de front</summary><dl class="paires touches"><dt id="retour-arriere-2"><kbd>Retour arrière</kbd></dt><dd>Rendre les unités aux généraux</dd><dt id="x-2"><kbd>X</kbd></dt><dd>Séparer un véhicule</dd><dt id="r-3"><kbd>R</kbd></dt><dd>Point de ralliement</dd><dt id="suppr-3"><kbd>Suppr</kbd></dt><dd>Annuler un chantier</dd></dl></details>
+  <details id="en-ligne-rapports-replays"><summary>En ligne, rapports, replays</summary><dl class="paires touches"><dt id="entree-ou-t"><kbd>Entrée ou T</kbd></dt><dd>Discussion en ligne</dd><dt id="l-m-r"><kbd>L, M, R</kbd></dt><dd>Rapports : note, marque, clip vidéo</dd><dt id="espace-3"><kbd>Espace</kbd></dt><dd>Replay : pause</dd><dt id="et-3"><kbd>. et ,</kbd></dt><dd>Replay : plus vite, plus lent</dd><dt id="v-2"><kbd>V</kbd></dt><dd>Replay : caméra du joueur</dd></dl></details>
+  <details id="ennemis-reperes-et-clavier-belge"><summary>Ennemis repérés et clavier belge <span class="c nc">Non confirmé</span></summary>
+    <p><b>Ctrl maintenu</b> : ce que voient les ennemis repérés.</p>
+    <p><b>Clavier belge</b> : la place des signes , . [ ] ; \ / et de la touche à gauche du 1.</p></details>
+  </div>
+</section></section>
+</div></div>
+</main>
+<footer>
+  <span><span class="c ok">✔ confirmé</span> le studio l’a écrit, ou deux sources le disent</span>
+  <span><b>Sans étiquette</b> : lu à un seul endroit, souvent le wiki des joueurs</span>
+  <span><span class="c nc">Non confirmé</span> à prendre avec prudence</span>
+  <span class="sign">Nous n’avons rien essayé dans le jeu · Non officiel, sans lien avec RBGames · <a href="sources.html">Nos sources</a> · Hitmano</span>
+</footer>
+<script src="site.js?v=74787ba5"></script></body></html>

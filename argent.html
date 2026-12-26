@@ -1,0 +1,674 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Argent et construction · Defilade, guide de joueur</title><meta name="description" content="Gagner de l’argent, bâtir, se protéger."><link rel="canonical" href="https://guide.defilade.xperium.be/argent.html"><meta name="author" content="Hitmano"><meta name="theme-color" content="#141c16"><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Defilade, le guide à couvert"><meta property="og:title" content="Argent et construction · Defilade, guide de joueur"><meta property="og:description" content="Gagner de l’argent, bâtir, se protéger."><meta property="og:url" content="https://guide.defilade.xperium.be/argent.html"><meta property="og:image" content="https://guide.defilade.xperium.be/partage/apercu.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Un char au coucher du soleil, avec le titre Defilade, le guide à couvert"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/png" sizes="64x64" href="partage/icone-64.png"><link rel="stylesheet" href="style.css?v=137e41f4"><link rel="stylesheet" href="fiches.css?v=ebbfd92e"><link rel="stylesheet" href="compact.css?v=933d8841"><noscript><style>form.cherche{display:none}</style></noscript></head><body><a class="aller-contenu" href="#contenu">Aller au contenu</a>
+<img class="relief" src="relief.svg" alt="">
+<header>
+  <a class="marque" href="index.html"><b>DEFILADE</b><span>le guide à couvert</span></a>
+  <nav aria-label="Rubriques"><a href="commencer.html">Commencer</a><a href="riposter.html">Riposter</a><a href="commander.html">Commander</a><a href="unites.html">Unités</a><a href="appuis.html">Appuis aériens</a><a href="argent.html" class="ici" aria-current="page">Argent et construction</a><a href="modes.html">Modes et cartes</a><a href="mots.html">Mots du jeu</a><a href="ca-a-change.html">Ça a changé</a><a href="depannage.html">Dépannage</a></nav>
+  <form class="cherche" role="search" autocomplete="off"><input id="champ-recherche" type="search" placeholder="Chercher : char, drone, camion…" aria-label="Chercher dans le guide, en français ou en anglais" aria-controls="reponses" aria-expanded="false" autocomplete="off" spellcheck="false" data-index="index-recherche.js?v=07b90d9f"><div class="reponses-cadre" hidden><p role="status"></p><ul id="reponses"></ul></div></form>
+</header>
+<div class="version"><b>Jeu en 0.1.277</b> · page mise à jour d’après les notes officielles le 26/12/2026</div>
+<section class="tableau bandeau court" style="background-image:url('images/bandeau-argent.webp')"><div class="mots"><h1>Argent et construction</h1><p>Gagner de l’argent, bâtir, se protéger.</p></div></section>
+<main id="contenu" tabindex="-1">
+<div class="titre-bloc"><h2>Choisis une famille</h2></div>
+<div class="menaces familles" style="--n:3"><a class="menace" href="#f-gagner"><span class="combien">8</span><span class="vue"><img src="images/menace-camion.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Argent et hommes</b><span class="geste">D’où ils viennent, comment en avoir plus</span></a><a class="menace" href="#f-batiments"><span class="combien">11</span><span class="vue"><img src="images/fiche-base-avancee.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Bâtiments</b><span class="geste">Ce que chacun te donne</span></a><a class="menace" href="#f-abris"><span class="combien">8</span><span class="vue"><img src="images/fiche-tranchee.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Tranchées et abris</b><span class="geste">Mettre tes hommes à couvert</span></a><a class="menace" href="#f-obstacles"><span class="combien">11</span><span class="vue"><img src="images/fiche-pieges-antichars.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Obstacles et pièges</b><span class="geste">Arrêter l’ennemi avant ta base</span></a><a class="menace" href="#f-blesses"><span class="combien">5</span><span class="vue"><img src="images/fiche-soigner.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Munitions et blessés</b><span class="geste">Recharger et soigner tes hommes</span></a><a class="menace" href="#aide-camion"><span class="vue"><img src="images/fiche-ca-rame.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Mon camion ne vient pas</b><span class="geste">Et l’argent non plus</span></a></div>
+<p class="lire"><b>Sans étiquette :</b> lu à un seul endroit, souvent le wiki des joueurs.</p>
+
+<div class="catalogue"><nav class="rail" aria-label="Dans cette page"><b>Sur cette page</b><a href="#aide-camion">Mon camion ne vient pas</a><details data-f="f-gagner" open><summary>Argent et hommes<i>8</i></summary><ul><li><a href="#livraisons">Les camions et les livraisons</a></li><li><a href="#hommes">Les hommes</a></li><li><a href="#rendre-equipage">Renvoyer un équipage à pied</a></li><li><a href="#caisses-larguees">Les caisses larguées</a></li><li><a href="#vendre">Vendre et se faire rembourser</a></li><li><a href="#revenus-front">L’argent en Lignes de front</a></li><li><a href="#prix-qui-baissent">Les prix qui baissent</a></li><li><a href="#ce-que-recherche-debloque">Ce que Recherche débloque</a></li></ul></details><details data-f="f-batiments"><summary>Bâtiments<i>11</i></summary><ul><li><a href="#base-principale">Base principale</a></li><li><a href="#base-avancee">Base avancée<i>210</i></a></li><li><a href="#caserne">Caserne<i>170</i></a></li><li><a href="#usine">Usine<i>340</i></a></li><li><a href="#recherche">Recherche<i>260</i></a></li><li><a href="#heliport">Héliport<i>300</i></a></li><li><a href="#tente-medicale">Tente médicale<i>160</i></a></li><li><a href="#avant-poste">Avant-poste<i>100</i></a></li><li><a href="#caserne-tunnel">Caserne en tunnel<i>130</i></a></li><li><a href="#poste-secours-tunnel">Poste de secours souterrain<i>120</i></a></li><li><a href="#trappe-tunnel">Trappe de tunnel<i>26</i></a></li></ul></details><details data-f="f-abris"><summary>Tranchées et abris<i>8</i></summary><ul><li><a href="#tranchee">Tranchée</a></li><li><a href="#bunker">Bunker<i>72</i></a></li><li><a href="#bunker-beton">Bunker en béton<i>480</i></a></li><li><a href="#fosse-char">Fosse à char<i>26</i></a></li><li><a href="#filet-camouflage">Filet de camouflage<i>15</i></a></li><li><a href="#mur-pare-eclats">Mur pare-éclats<i>8</i></a></li><li><a href="#mur-beton">Mur de béton<i>11</i></a></li><li><a href="#tunnel">Tunnel<i>4</i></a></li></ul></details><details data-f="f-obstacles"><summary>Obstacles et pièges<i>11</i></summary><ul><li><a href="#barbeles">Barbelés<i>2</i></a></li><li><a href="#mines">Mines<i>4</i></a></li><li><a href="#pieges-antichars">Pièges antichars<i>7</i></a></li><li><a href="#mitrailleuse-trepied">Mitrailleuse sur trépied<i>34</i></a></li><li><a href="#charge-c4">Charge C4<i>16</i></a></li><li><a href="#ied">IED, bombe cachée<i>70</i></a></li><li><a href="#tour-de-guet">Tour de guet<i>58</i></a></li><li><a href="#depot">Dépôt<i>60</i></a></li><li><a href="#ligne-defense">Ligne de défense<i>3</i></a></li><li><a href="#sacs-de-sable">Sacs de sable<i>20</i></a></li><li><a href="#defense-base">Défense de la base principale</a></li></ul></details><details data-f="f-blesses"><summary>Munitions et blessés<i>5</i></summary><ul><li><a href="#recharger">Recharger les munitions</a></li><li><a href="#camion-qui-suit">Faire suivre le camion de munitions</a></li><li><a href="#soigner">Soigner un blessé à terre</a></li><li><a href="#evacuer">Brancardiers et ambulance</a></li><li><a href="#moral">Le moral et la reddition</a></li></ul></details></nav><div><section class="famille" id="f-gagner"><div class="titre-bloc"><h2>L’argent et les hommes</h2></div><article class="fiche" id="livraisons">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-camion.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Les camions et les livraisons</h2>
+    <dl class="chiffres"><div><dt>Près d’un drapeau</dt><dd class="long">jusqu’à ×1,85</dd></div><div><dt>Route de 650 m</dt><dd>×1,5</dd></div><div><dt>Route de 1450 m</dt><dd>×3,5</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Pas de camion, pas d’argent : chaque camion qui décharge à une base te rapporte.</p>
+    <div class="paire"><section class="forces"><h3>Bon à savoir</h3><ul><li>Plus ta base est près d’un drapeau, plus la livraison est grosse.</li><li>Plus la route du camion est longue, plus la livraison est grosse.</li></ul></section><section class="faiblesses"><h3>Attention</h3><ul><li>Un camion détruit ne rapporte plus rien tant que tu ne le remplaces pas.</li><li>Une route coupée arrête les livraisons.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Achète des camions dès le début.</li><li>Pose tes bases avancées près des drapeaux.</li><li>Garde la route libre jusqu’au bord de la carte.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une livraison de 100 devient 150 avec une route de 650 m, et 350 avec une route de 1450 m.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Poser ta base près du bord de la carte pour gagner du temps : une route courte rapporte moins.</p></section></div><div class="liens"><p><b>Avec</b><a href="unites.html#camion">Camion de ravitaillement</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="hommes">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-hommes.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Les hommes<small lang="en">Manpower</small></h2>
+    <dl class="chiffres"><div><dt>OUEST</dt><dd class="long">30,6 au départ<small>recharge jusqu’à 16</small></dd></div><div><dt>EST</dt><dd class="long">36 au départ<small>recharge jusqu’à 20</small></dd></div><div><dt>REBELLES</dt><dd class="long">45 au départ<small>recharge jusqu’à 26</small></dd></div><div><dt>Drapeau tenu</dt><dd class="long">+3 par minute</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est ton stock de soldats : les escouades et la plupart des véhicules y puisent.</p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>Les hommes reviennent moins vite à partir de la 5e minute.</li><li>À partir de la 10e minute, ils reviennent le plus lentement.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qui aide</h3><p>Tiens des drapeaux : chacun te donne 3 hommes par minute.</p><p>REBELLES : même sans drapeau, environ 4 hommes par minute pendant 5 minutes, puis <span class="colle">moins. <span class="c nc">Non confirmé</span></span></p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tu tiens 3 drapeaux : ils te donnent 9 hommes par minute.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Attendre d’être à court d’hommes. Dès la 5e minute, ils reviennent moins vite.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="#rendre-equipage">Renvoyer un équipage à pied</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="rendre-equipage">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-debarquer.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Renvoyer un équipage à pied</h2>
+    <dl class="chiffres"><div><dt>Rendu</dt><dd>1 homme<small>par homme renvoyé, au plus le coût du véhicule</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tu récupères les hommes d’un véhicule perdu.</p>
+    <div class="paire"><section class="forces"><h3>Bon à savoir</h3><ul><li>Il peut aussi entrer dans le prochain véhicule de son <span class="colle">type. <span class="c nc">Non confirmé</span></span></li><li>Il garde son grade et gagne 15 points <span class="colle">d’expérience. <span class="c nc">Non confirmé</span></span></li></ul></section><section class="faiblesses"><h3>Attention</h3><ul><li>Les chauffeurs de camion ne rendent rien.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Choisis l’équipage à pied.</li><li>Fais un clic droit sur l’usine (ou sur une base, pour un chauffeur).</li><li>Tu peux aussi l’envoyer sur un char marqué NO DRIVER ou NO <span class="colle">GUNNER. <span class="c nc">Non confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Ton 2A7V est détruit, mais ses 4 hommes sont vivants. Renvoie-les à l’usine : tu récupères 4 hommes.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Oublier l’équipage sur le terrain : ces hommes peuvent encore te servir.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="caisses-larguees">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-caisses-larguees.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Les caisses larguées</h2>
+    <dl class="chiffres"><div><dt>Contenu</dt><dd class="long">350 à 700</dd></div><div><dt>Premier largage</dt><dd class="long">4 à 6 minutes<small>après le début</small></dd></div><div><dt>À tenir</dt><dd class="long">30 à 60 secondes<small>à moins de 20 m</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Des caisses d’argent tombent sur la carte : va les tenir pour les gagner.</p>
+    <div class="paire"><section class="forces"><h3>Bon à savoir</h3><ul><li>Elles tombent 3 fois sur 4 du côté du camp en retard.</li></ul></section><section class="faiblesses"><h3>Attention</h3><ul><li>Aucun réglage ne les coupe : l’ennemi peut les prendre aussi.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Envoie des hommes à moins de 20 m de la caisse.</li><li>Reste sur place 30 à 60 secondes.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une caisse tombe à la 5e minute. Une escouade la tient jusqu’au bout : tu gagnes au moins 350.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Repartir trop tôt : il faut tenir 30 à 60 secondes.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="vendre">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-page-argent.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Vendre et se faire rembourser</h2>
+    <dl class="chiffres"><div><dt>En file d’attente</dt><dd class="long">Tout le prix</dd></div><div><dt>Bâtiment pas fini</dt><dd class="long">Tout le prix</dd></div><div><dt>Bâtiment fini</dt><dd class="long">La moitié<small>selon sa <span class="colle">vie <span class="c ok">✔ confirmé</span></span></small></dd></div><div><dt>Tranchée, mine, piège</dt><dd class="long">Plein prix</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tu peux récupérer l’argent d’un achat, mais pas toujours.</p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>Une unité posée sur la carte ne se vend pas.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Unité en file d’attente : fais un clic droit sur sa carte.</li><li>Bâtiment pas fini : clique dessus, puis sur CANCEL.</li><li>Bâtiment fini : utilise PULL DOWN. La fiche « Retirer un bâtiment » explique tout.</li><li>Tranchée, mine ou piège : prends la carte en main, puis garde le clic droit enfoncé et passe dessus.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tu démolis une usine intacte (340) : tu récupères 170.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Acheter une unité en pensant la revendre : une fois sur la carte, elle ne se vend pas.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="commander.html#retirer-batiment">Retirer un bâtiment</a></p></div>
+  </div>
+</article>
+<section class="groupe" id="prix-et-revenus"><div class="groupe-titre"><h3>Prix et revenus : deux cas à part</h3><p>Une caserne fait baisser les prix de l’infanterie, et les Lignes de front ont leurs propres revenus.</p></div><div class="petites" style="--n:2"><article class="fiche" id="revenus-front">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-lignes-de-front.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST et EST</span></div>
+    <h2>L’argent en Lignes de front</h2>
+    <dl class="chiffres"><div><dt>Base principale</dt><dd>450<small>et 5,4 hommes par minute</small></dd></div><div><dt>Base avancée</dt><dd class="long">110 à 610</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Dans ce mode, ce sont tes bases qui rapportent.</p>
+    <div class="paire"><section class="forces"><h3>Bon à savoir</h3><ul><li>Plus une base avancée est en avant, plus elle rapporte.</li></ul></section></div>
+    
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une base avancée bien placée rapporte jusqu’à 610. Ta base principale rapporte 450.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Garder tes bases avancées loin derrière : elles rapportent moins.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="prix-qui-baissent">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-fusiliers.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Les prix qui baissent</h2>
+    <dl class="chiffres"><div><dt>Baisse</dt><dd>–2 %</dd></div><div><dt>Exemple</dt><dd class="long">270 au lieu de 275<small>une escouade de fusiliers</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Une caserne déjà construite fait baisser le prix de l’infanterie.</p>
+    
+    
+    
+  </div>
+</article></div></section>
+<article class="fiche" id="ce-que-recherche-debloque">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-ce-que-recherche-debloque.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST et EST</span></div>
+    <h2>Ce que Recherche débloque<small lang="en">Research</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>260</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Sans ce bâtiment, une partie du matériel reste bloquée.</p>
+    <div class="paire"><section class="forces"><h3>Bon à savoir</h3><ul><li>Soldats : tireur de précision, binôme sniper.</li><li>Chars : 2A7V (OUEST), T-90 (EST).</li><li>Artillerie : M119 (OUEST), TOS-1A (EST).</li><li>Air : l’héliport et les frappes.</li><li>Rivière : le char-pont, en Escarmouche.</li></ul></section><section class="faiblesses"><h3>Attention</h3><ul><li>Si le bâtiment est détruit, tu perds tout cela.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Exceptions</h3><p>En Lignes de front, l’héliport et les frappes n’ont pas besoin de Recherche.</p><p>Les REBELLES n’ont pas de Recherche, et n’en ont pas besoin.</p></section></div>
+    <div class="paire suite"><section class="erreur"><h3>L’erreur à éviter</h3><p>La chercher avec les REBELLES : ils n’en ont pas, et n’en ont pas besoin.</p></section></div><div class="liens"><p><b>Le bâtiment</b><a href="#recherche">Recherche</a></p></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-batiments"><div class="titre-bloc"><h2>Les bâtiments</h2></div><article class="fiche" id="base-principale">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-base-principale.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Base principale<small lang="en">HQ</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>Gratuite</dd></div><div><dt>Munitions</dt><dd class="long">12 caisses<small>à moins de 45 m</small></dd></div><div><dt>Si tu la perds</dt><dd class="long">25 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est ta base de départ, avec 3 gardes.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Sa défense abat les obus, les roquettes et les bombes près <span class="colle">d’elle. <span class="c ok">✔ confirmé</span></span></li><li>Cette défense arrête aussi les drones, à 170 m.</li><li>Tes hommes immobiles se rechargent autour d’elle.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Une base vide se prend en 30 <span class="colle">secondes. <span class="c nc">Non confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Si tu la perds</h3><p>Tu peux en construire une autre, même si tes autres bases sont <span class="colle">debout. <span class="c ok">✔ confirmé</span></span></p><p>Elle coûte 175, plus 35 par base qui te reste.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Achète tes camions ici : 2 en plus du premier, au maximum.</li><li>Laisse toujours des hommes <span class="colle">dedans. <span class="c nc">Non confirmé</span></span></li><li>Pour en reconstruire une, prends la carte FORWARD BASE : elle affiche <span class="colle">HQ. <span class="c ok">✔ confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Il te reste 2 bases avancées et tu veux une nouvelle base principale : elle coûte 245 (175 + 35 + 35).</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Partir avec tous tes hommes : vide, une base se prend en 30 <span class="colle">secondes. <span class="c nc">Non confirmé</span></span></p></section></div><div class="liens"><p><b>Sa défense</b><a href="#defense-base">Défense de la base principale</a></p><p><b>Perdue ?</b><a href="commander.html#reconstruire-base">Reconstruire une base principale</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="base-avancee">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-base-avancee.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Base avancée<small lang="en">Forward base</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>210<small>puis 35 de plus pour chaque base suivante</small></dd></div><div><dt>Construction</dt><dd class="long">22 secondes<small>environ, avec 8 soldats</small></dd></div><div><dt>Munitions</dt><dd class="long">12 caisses<small>à moins de 45 m</small></dd></div><div><dt>Si tu la perds</dt><dd class="long">25 tickets<small>règle CONQUÊTE</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle t’apporte de l’argent et des camions plus près du front.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Près d’un drapeau, la livraison peut être multipliée par 1,85.</li><li>On y achète des camions et une pelleteuse.</li><li>Dans une maison, sa cave est à l’abri des obus.</li><li>Détruite, elle peut être reconstruite au même endroit.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Vide, elle se prend en 30 <span class="colle">secondes. <span class="c nc">Non confirmé</span></span></li><li>Si sa route est coupée, elle devient grise et affiche BASE CUT OFF : l’argent n’arrive plus.</li><li>Tu ne peux pas la poser à moins de 100 m d’une base ennemie, sur une route, sur un point à prendre ou sur une tranchée pas encore <span class="colle">creusée. <span class="c ok">✔ confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand la construire</h3><p>Au début, après tes premiers <span class="colle">fusiliers. <span class="c nc">Non confirmé</span></span></p><p>En Lignes de front, elle rapporte 110 à 610 : plus elle est en avant, plus elle rapporte.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Prends la carte FORWARD BASE et choisis un endroit près des drapeaux.</li><li>Choisis des hommes, puis fais un clic droit sur le chantier.</li><li>Vérifie que sa route est libre jusqu’au bord de la carte.</li><li>Laisse des hommes <span class="colle">dedans. <span class="c nc">Non confirmé</span></span></li><li>Elle est abîmée ? Choisis des soldats : un clic droit les fait entrer, un clic droit maintenu la fait <span class="colle">réparer. <span class="c ok">✔ confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Ta première base avancée coûte 210, la deuxième 245 et la troisième 280.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Oublier sa route. Si elle est coupée, la base affiche BASE CUT OFF et l’argent n’arrive plus.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="commander.html#poser-base-avancee">Poser une base avancée</a><a href="unites.html#camion">Camion de ravitaillement</a><a href="#avant-poste">Avant-poste</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="caserne">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-caserne.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Caserne<small lang="en">Barracks</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>170</dd></div><div><dt>Retiré</dt><dd class="long">Moitié du prix<small>selon sa <span class="colle">vie <span class="c ok">✔ confirmé</span></span></small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle forme ton infanterie.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Avec une caserne déjà construite, une escouade de fusiliers coûte 270 au lieu de 275.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand la construire</h3><p>Au tout début, juste après ton deuxième <span class="colle">camion. <span class="c nc">Non confirmé</span></span></p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Ouvre l’onglet BASE et pose-la sur le terrain vert, près de ta base principale (HQ).</li><li>Choisis la pelleteuse, puis fais un clic droit sur le chantier.</li><li>Ouvre l’onglet INFANTERIE pour former tes escouades.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Tu achètes un camion, puis la caserne. Sur tes 840 de départ, il te reste 535.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Attendre pour la construire : sans elle, tu ne formes pas d’escouade.</p></section></div><div class="liens"><p><b>On y forme</b><a href="unites.html#fusiliers">Escouade fusiliers</a><a href="unites.html#mitrailleuse-equipe">Équipe mitrailleuse</a><a href="unites.html#antichar">Équipe antichar</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="usine">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-usine.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Usine<small lang="en">Factory</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>340</dd></div><div><dt>Retiré</dt><dd class="long">Moitié du prix<small>selon sa <span class="colle">vie <span class="c ok">✔ confirmé</span></span></small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle fabrique tes véhicules.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Renvoie-lui un équipage à pied : elle te rend ses hommes.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand la construire</h3><p>Quand tu veux tes premiers véhicules de combat.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Choisis des hommes, puis fais un clic droit sur le chantier.</li><li>Pour rendre un équipage, choisis-le, puis fais un clic droit sur l’usine.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une usine et un M1130 coûtent 770 (340 + 430).</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Croire qu’elle suffit pour un char : à l’OUEST et à l’EST, il faut aussi Recherche (260).</p></section></div><div class="liens"><p><b>On y fabrique</b><a href="unites.html#2a7v">2A7V</a><a href="unites.html#m2a3">M2A3</a><a href="unites.html#m1130">M1130</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="recherche">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-recherche.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST et EST</span></div>
+    <h2>Recherche<small lang="en">Research</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>260</dd></div><div><dt>Retiré</dt><dd class="long">Moitié du prix<small>selon sa <span class="colle">vie <span class="c ok">✔ confirmé</span></span></small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle débloque le matériel avancé.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Elle débloque le tireur de précision et le binôme sniper.</li><li>Elle débloque le M119, le TOS-1A et les chars 2A7V et T-90.</li><li>Elle débloque l’héliport et les frappes.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Si elle est détruite, tu perds tout ce qu’elle débloque.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand la construire</h3><p>Avant d’acheter un char, un canon M119 ou un hélicoptère.</p><p>En Lignes de front, l’héliport et les frappes n’en ont pas besoin.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Choisis des hommes, puis fais un clic droit sur le chantier.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Pour ton premier 2A7V, compte l’usine (340), Recherche (260) et le char (1220) : 1820 en tout.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>La laisser sans défense : si l’ennemi la détruit, tu ne peux plus acheter ce matériel.</p></section></div><div class="liens"><p><b>Elle débloque</b><a href="unites.html#2a7v">2A7V</a><a href="unites.html#t90">T-90</a><a href="unites.html#m119">M119 Howitzer</a><a href="#heliport">Héliport</a></p><p><b>Voir aussi</b><a href="#ce-que-recherche-debloque">Ce que Recherche débloque</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="heliport">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-heliport.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">OUEST et EST</span></div>
+    <h2>Héliport<small lang="en">Helipad</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>300</dd></div><div><dt>Place</dt><dd class="long">1 appareil<small>par héliport</small></dd></div><div><dt>Retiré</dt><dd class="long">Moitié du prix<small>selon sa <span class="colle">vie <span class="c ok">✔ confirmé</span></span></small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il permet d’acheter les hélicoptères et les frappes aériennes.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Pour deux hélicoptères, il faut deux héliports.</li><li>En Escarmouche, aucun hélicoptère sur VILLE SOVIÉTIQUE (Soviet City) ni Industrial Town.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>En Escarmouche : le bâtiment Recherche (260).</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Choisis des hommes, puis fais un clic droit sur le chantier.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>En Escarmouche, ta première frappe A-10 ou SU-35 demande Recherche (260), l’héliport (300) et la frappe (900) : 1460 en tout.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>En construire un seul pour deux hélicoptères : c’est un héliport par appareil.</p></section></div><div class="liens"><p><b>On y achète</b><a href="unites.html#apache">Apache</a><a href="unites.html#uh-60">UH-60</a><a href="unites.html#hind">Hind</a><a href="unites.html#ka-52">KA-52</a></p><p><b>Il lui faut</b><a href="#recherche">Recherche</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="tente-medicale">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-tente-medicale.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Tente médicale<small lang="en">Medic tent</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>160</dd></div><div><dt>Rayon</dt><dd>170 m</dd></div><div><dt>Retiré</dt><dd class="long">Moitié du prix<small>selon sa <span class="colle">vie <span class="c ok">✔ confirmé</span></span></small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle soigne tes blessés.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Un blessé ramené y passe 30 secondes et ressort en pleine santé.</li><li>Elle forme des brancardiers : 42 et 1 homme chacun, 3 au plus.</li><li>Elle forme une ambulance : 210 et 2 hommes.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Elle ne soigne que si une base finie, avec sa route ouverte, la ravitaille.</li><li>Personne n’y guérit sous le feu.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand la construire</h3><p>Quand tu as des blessés.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Pose-la à moins de 46 m d’une base.</li><li>Clique dessus, puis sur FORMER BRANCARDIER (TRAIN MEDEVAC) ou FORMER AMBULANCE (TRAIN AMBULANCE).</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>À 40 m de ta base, tu peux la poser. À 60 m, c’est trop loin.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>La poser sous le feu de l’ennemi : personne n’y guérit.</p></section></div><div class="liens"><p><b>On y forme</b><a href="unites.html#brancardier">Brancardier</a><a href="unites.html#ambulance">Ambulance</a></p><p><b>Voir aussi</b><a href="#evacuer">Brancardiers et ambulance</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="avant-poste">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-avant-poste.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Avant-poste<small lang="en">Outpost</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>100</dd></div><div><dt>Distance</dt><dd class="long">40 à 120 m<small>de ta base avancée</small></dd></div><div><dt>Munitions</dt><dd class="long">10 caisses<small>à moins de 35 m</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il place 2 mitrailleuses devant ta base avancée.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>On y achète des hommes : TIREUR (68), OBSERVATEUR (68), PILOTE DE DRONE (204), ÉQUIPE DE MORTIER (250), BRANCARDIERS (84), COURSIER (gratuit).</li><li>On peut les acheter même si la tranchée n’est pas <span class="colle">creusée. <span class="c ok">✔ confirmé</span></span></li><li>Si sa base est perdue, il se relie à une autre base proche. S’il ne peut pas, il te le <span class="colle">dit. <span class="c ok">✔ confirmé</span></span></li><li>Quand il est démoli, il te rend ses <span class="colle">soldats. <span class="c ok">✔ confirmé</span></span></li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Il est pris si un ennemi reste 8 secondes dans sa fosse, sans aucun de tes hommes.</li><li>Sans tranchée creusée, aucune caisse n’arrive : il n’a que 2 caisses sur <span class="colle">10. <span class="c nc">Non confirmé</span></span></li><li>Deux avant-postes par base avancée, et jamais devant la base principale.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand le construire</h3><p>Quand tu veux protéger une base avancée.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Choisis un terrain plat, pas une hauteur.</li><li>Glisse la souris pour le tourner vers l’ennemi.</li><li>Il n’a plus de munitions ? Achètes-y un coursier.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un avant-poste (100) avec deux TIREURS (68 chacun) te coûte 236.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Vouloir le placer devant ta base principale : il se pose seulement devant une base avancée.</p></section></div><div class="liens"><p><b>On y achète</b><a href="unites.html#observateur">Observateur</a><a href="unites.html#brancardier">Brancardier</a><a href="unites.html#coursier">Coursier</a></p><p><b>Voir aussi</b><a href="#base-avancee">Base avancée</a></p></div>
+  </div>
+</article>
+<section class="groupe" id="sous-terre"><div class="groupe-titre"><h3>Les ouvrages souterrains des REBELLES</h3><p>Les REBELLES forment et soignent leurs soldats sous terre.</p></div><div class="petites" style="--n:3"><article class="fiche" id="caserne-tunnel">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-caserne-tunnel.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">REBELLES</span></div>
+    <h2>Caserne en tunnel<small lang="en">Tunnel barracks</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>130</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est une caserne cachée sous terre.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Elle est 4 fois plus lente qu’une caserne <span class="colle">normale. <span class="c ok">✔ confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand la construire</h3><p>Quand tu veux cacher ta caserne à l’ennemi.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Elle coûte 130, soit 40 de moins qu’une caserne normale.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>En faire ta seule caserne quand tu es pressé : elle est 4 fois plus <span class="colle">lente. <span class="c ok">✔ confirmé</span></span></p></section></div><div class="liens"><p><b>Du même genre</b><a href="#caserne">Caserne</a><a href="#tunnel">Tunnel</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="poste-secours-tunnel">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-poste-secours-tunnel.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">REBELLES</span></div>
+    <h2>Poste de secours souterrain<small lang="en">Tunnel aid post</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>120</dd></div><div><dt>Lits</dt><dd>3</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il soigne tes blessés sous terre.</p>
+    
+    
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Il coûte 120 et il a 3 lits. Une tente médicale coûte 160.</p></section></div><div class="liens"><p><b>Du même genre</b><a href="#tente-medicale">Tente médicale</a><a href="#tunnel">Tunnel</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="trappe-tunnel">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-trappe-tunnel.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">REBELLES</span></div>
+    <h2>Trappe de tunnel<small lang="en">Tunnel hatch</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>26</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est l’entrée d’un tunnel.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>À savoir</h3><p>Si tu annules une trappe, le tunnel prévu à partir d’elle disparaît aussi, et il t’est <span class="colle">remboursé. <span class="c ok">✔ confirmé</span></span></p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une trappe (26) et 10 tronçons de tunnel (40) coûtent 66.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>La laisser sans garde : si l’OUEST ou l’EST la trouve, ses hommes peuvent y <span class="colle">descendre. <span class="c nc">Non confirmé</span></span></p></section></div><div class="liens"><p><b>Avec elle</b><a href="#tunnel">Tunnel</a></p></div>
+  </div>
+</article></div></section>
+  </section>
+<section class="famille" id="f-abris"><div class="titre-bloc"><h2>Tranchées et abris</h2></div><article class="fiche" id="tranchee">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-tranchee.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Tranchée<small lang="en">Trench</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>Gratuite</dd></div><div><dt>Souffle</dt><dd>–90 %<small>de dégâts, au mieux</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est la défense la plus utile : tes hommes s’y abritent.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Elle protège tes hommes des obus et des mortiers.</li><li>Depuis une tranchée, tes hommes prennent un drapeau à 14 m, au lieu de 9 m.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Un gros obus ou une grosse bombe peut <span class="colle">l’écrouler. <span class="c ok">✔ confirmé</span></span></li><li>Elle ne traverse pas une route.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Où la creuser</h3><p>Devant tes drapeaux et devant tes bases.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Trace-la à la main sur la carte.</li><li>Fais un clic droit sur la tranchée elle-même : tes hommes y descendent et y restent.</li><li>Pour avancer dedans, clique sur un bout, attends tout le monde, puis clique sur l’autre bout.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Depuis une tranchée, tu prends un drapeau à 14 m. Sans tranchée, il faut être à 9 m.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Y entasser plusieurs escouades : un seul obus peut tout <span class="colle">prendre. <span class="c nc">Non confirmé</span></span></p></section></div><div class="liens"><p><b>Avec elle</b><a href="#bunker">Bunker</a><a href="#filet-camouflage">Filet de camouflage</a></p><p><b>Voir aussi</b><a href="commander.html#tenir-tranchee">Faire tenir les hommes dans une tranchée</a><a href="commander.html#attaquer-tranchee">Attaquer une tranchée</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="bunker">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-bunker.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Bunker<small lang="en">Bunker</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>72</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est un toit posé sur une tranchée.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Ni les mortiers ni les drones ne touchent tes hommes dessous.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Une tranchée : le bunker se pose dessus.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>L’ennemi a des mortiers. Pour 72, tu mets un toit sur ta tranchée, et leurs obus ne touchent plus tes hommes.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Le choisir sans avoir creusé : il lui faut une tranchée dessous.</p></section></div><div class="liens"><p><b>Il lui faut</b><a href="#tranchee">Tranchée</a></p><p><b>Plus solide</b><a href="#bunker-beton">Bunker en béton</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="bunker-beton">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-bunker-beton.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Bunker en béton<small lang="en">Concrete bunker</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>480</dd></div><div><dt>Meurtrières</dt><dd>16<small>les ouvertures pour tirer</small></dd></div><div><dt>Entrées</dt><dd>4</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est un gros abri d’où tes hommes tirent.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>C’est la défense la plus chère.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand le construire</h3><p>Quand tu veux tenir longtemps un endroit important.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Il a 16 meurtrières : c’est assez pour une escouade de fusiliers (9) et une équipe mitrailleuse (5).</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Le construire trop tôt. Pour 480, tu peux avoir une base avancée (210) et une escouade de fusiliers (270).</p></section></div><div class="liens"><p><b>Moins cher</b><a href="#bunker">Bunker</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="fosse-char">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-fosse-char.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Fosse à char<small lang="en">Tank trench</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>26</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est un abri creusé pour ton char.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Avec un filet, elle protège ton char des drones.</li><li>Un char envoyé de face y entre tout <span class="colle">droit. <span class="c ok">✔ confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment s’en servir</h3><ol><li>Fais entrer ton char de face dans la fosse.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une fosse (26) et un filet (15) protègent ton char des drones pour 41.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Compter sur la fosse seule contre les drones : il lui faut un filet.</p></section></div><div class="liens"><p><b>Elle abrite</b><a href="unites.html#2a7v">2A7V</a><a href="unites.html#t90">T-90</a></p><p><b>Avec elle</b><a href="#filet-camouflage">Filet de camouflage</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="filet-camouflage">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-filet-camouflage.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Filet de camouflage<small lang="en">Camo net</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>15</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il arrête une attaque de drone.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il sert aussi à cacher une embuscade, pour l’OUEST et l’EST.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Il n’arrête pas un drone kamikaze.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Où le poser</h3><p>Sur une tranchée, ou sur une fosse à char.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>À l’OUEST ou à l’EST, cache une équipe antichar dessous et attends un véhicule.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Se croire à l’abri d’un drone kamikaze : le filet ne l’arrête pas.</p></section></div><div class="liens"><p><b>Il arrête</b><a href="appuis.html#drone-reco">Drone de reconnaissance</a><a href="appuis.html#drone-fpv">Drone FPV</a></p><p><b>Voir aussi</b><a href="commander.html#tendre-embuscade">Tendre une embuscade</a></p></div>
+  </div>
+</article>
+<section class="groupe" id="murs"><div class="groupe-titre"><h3>Les murs</h3><p>Deux murs pas chers, pour s’abriter.</p></div><div class="petites" style="--n:2"><article class="fiche" id="mur-pare-eclats">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-mur-pare-eclats.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Mur pare-éclats<small lang="en">Blast wall</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>8</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est un mur bas : tes hommes tirent par-dessus.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand le poser</h3><p>Quand tes hommes doivent s’abriter et tirer en même temps.</p></section></div>
+    <div class="liens"><p><b>Du même genre</b><a href="#mur-beton">Mur de béton</a><a href="#sacs-de-sable">Sacs de sable</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="mur-beton">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-mur-beton.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Mur de béton<small lang="en">Concrete wall</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>11</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Il arrête les balles.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand le poser</h3><p>Quand des mitrailleuses tirent sur tes hommes.</p></section></div>
+    <div class="liens"><p><b>Du même genre</b><a href="#mur-pare-eclats">Mur pare-éclats</a></p></div>
+  </div>
+</article></div></section>
+<article class="fiche" id="tunnel">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-tunnel.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">REBELLES</span></div>
+    <h2>Tunnel<small lang="en">Tunnel</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>4<small>par tronçon</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes passent sous terre sans être vus.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Il est invisible d’en haut.</li><li>Il abrite tes hommes de l’artillerie.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Un homme dans un tunnel ne compte pas pour prendre un drapeau.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment s’en servir</h3><ol><li>Clic droit sur un tunnel en projet : tes soldats le <span class="colle">creusent. <span class="c ok">✔ confirmé</span></span></li><li>Appuie sur la touche à gauche du 1 pour voir les tunnels.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un tunnel de 20 tronçons coûte 80.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Se cacher dessous pour prendre un drapeau : ces hommes ne comptent pas.</p></section></div><div class="liens"><p><b>Son entrée</b><a href="#trappe-tunnel">Trappe de tunnel</a></p><p><b>Voir aussi</b><a href="#charge-c4">Charge C4</a></p></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-obstacles"><div class="titre-bloc"><h2>Obstacles et pièges</h2></div><article class="fiche" id="barbeles">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-barbeles.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Barbelés<small lang="en">Wire</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>2</dd></div><div><dt>Retiré</dt><dd class="long">Plein prix</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Ils ralentissent l’ennemi et le détournent.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Où les poser</h3><p>Devant tes mitrailleuses, du côté de l’ennemi.</p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Pour les retirer, prends leur carte en main, puis garde le clic droit enfoncé et passe dessus.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>L’ennemi fait le tour de tes barbelés : mets ta mitrailleuse du côté où il passe.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Les poser sans personne derrière : ils ralentissent l’ennemi, ils ne l’arrêtent pas.</p></section></div><div class="liens"><p><b>Avec eux</b><a href="#mitrailleuse-trepied">Mitrailleuse sur trépied</a><a href="#pieges-antichars">Pièges antichars</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="mines">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-mines.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Mines<small lang="en">Mines</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>4</dd></div><div><dt>Retiré</dt><dd class="long">Plein prix</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elles sont cachées et explosent sous l’ennemi.</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Contre un blindé, la première casse une chenille et la deuxième le détruit.</li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Personne ne peut les désamorcer, même pas le <span class="colle">génie. <span class="c nc">Non confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Où les poser</h3><p>Sur la route des chars <span class="colle">ennemis. <span class="c nc">Non confirmé</span></span></p></section><section class="comment"><h3>Comment s’en servir</h3><ol><li>Pour retirer les tiennes, prends la carte MINES en main, puis garde le clic droit enfoncé et passe <span class="colle">dessus. <span class="c nc">Non confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un blindé roule sur deux de tes mines : la première casse sa chenille, la deuxième le détruit.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Compter sur le génie pour enlever les mines ennemies : il ne peut <span class="colle">pas. <span class="c nc">Non confirmé</span></span></p></section></div><div class="liens"><p><b>Elles arrêtent</b><a href="unites.html#m2a3">M2A3</a><a href="unites.html#bmp">BMP</a></p><p><b>Avec elles</b><a href="#pieges-antichars">Pièges antichars</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="pieges-antichars">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-pieges-antichars.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Pièges antichars<small lang="en">Tank traps</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>7</dd></div><div><dt>Retiré</dt><dd class="long">Plein prix</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Aucun véhicule ne passe.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Ils bloquent aussi tes propres véhicules.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Où les poser</h3><p>Du côté de l’ennemi, sur la route de ses véhicules.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Dix pièges coûtent 70. C’est peu pour fermer un passage aux chars.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Fermer ta propre route : tes camions ne passent plus.</p></section></div><div class="liens"><p><b>Ils arrêtent</b><a href="unites.html#2a7v">2A7V</a><a href="unites.html#m2a3">M2A3</a></p><p><b>Avec eux</b><a href="#mines">Mines</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="mitrailleuse-trepied">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-mitrailleuse-trepied.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Mitrailleuse sur trépied<small lang="en">Machine gun</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>34</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est une mitrailleuse fixe, posée sur un trépied.</p>
+    <div class="paire"><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Seule, elle ne tire pas : il faut un homme dessus.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Où la poser</h3><p>Devant tes drapeaux et tes bases, avec des barbelés devant elle.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Elle coûte 34, et un seul homme suffit. Une équipe mitrailleuse coûte 190 et 5 hommes.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>La laisser vide : sans homme dessus, elle ne tire pas.</p></section></div><div class="liens"><p><b>Avec elle</b><a href="#barbeles">Barbelés</a><a href="#sacs-de-sable">Sacs de sable</a></p></div>
+  </div>
+</article>
+<section class="groupe" id="explosifs"><div class="groupe-titre"><h3>Les explosifs</h3><p>Deux charges à poser à la main.</p></div><div class="petites" style="--n:2"><article class="fiche" id="charge-c4">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-charge-c4.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">REBELLES</span></div>
+    <h2>Charge C4<small lang="en">C4</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>16</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tu la poses dans ton propre tunnel : elle en fait tomber un tronçon. C’est le seul moyen d’effondrer un tunnel.</p>
+    
+    
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>L’ennemi est entré dans ton tunnel : fais tomber un tronçon pour lui couper le passage.</p></section></div><div class="liens"><p><b>Voir aussi</b><a href="#tunnel">Tunnel</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="ied">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-ied.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">REBELLES</span></div>
+    <h2>IED, bombe cachée<small lang="en">IED</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd><span class="colle">70 <span class="c ok">✔ confirmé</span></span></dd></div><div><dt>Pose</dt><dd class="long">4 secondes<small><span class="colle"><span class="c ok">✔ confirmé</span></span></small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est une bombe cachée que tu déclenches toi-même.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Quand la poser</h3><p>Quand tu sais par où l’ennemi va passer.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Les camions ennemis prennent toujours la même route. Cache la bombe au bord, puis déclenche-la quand l’un d’eux passe.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>La poser et l’oublier : c’est toi qui la déclenches.</p></section></div><div class="liens"><p><b>Du même genre</b><a href="#mines">Mines</a></p></div>
+  </div>
+</article></div></section>
+<section class="groupe" id="ouvrages-mal-connus"><div class="groupe-titre"><h3>Quatre ouvrages mal connus</h3><p>Nous avons vu ces ouvrages sur une image officielle, peut-être ancienne, du menu de <span class="colle">construction. <span class="c nc">Non confirmé</span></span></p></div><div class="petites" style="--n:2"><article class="fiche" id="tour-de-guet">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-tour-de-guet.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Tour de guet<small lang="en">THE TOWER</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd><span class="colle">58 <span class="c nc">Non confirmé</span></span></dd></div><div><dt>Retirée</dt><dd class="long">Prix entier<small>selon sa <span class="colle">vie <span class="c ok">✔ confirmé</span></span></small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est une tour en pierre, tenue par les hommes que tu y <span class="colle">envoies. <span class="c nc">Non confirmé</span></span></p>
+    
+    <div class="paire usage"><section class="quand"><h3>À <span class="colle">savoir <span class="c nc">Non confirmé</span></span></h3><p>Nous l’avons vu sur une image officielle du menu de construction. Elle est peut-être ancienne : regarde ce que propose ton jeu.</p></section></div>
+    
+  </div>
+</article>
+<article class="fiche" id="depot">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-depot.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Dépôt<small lang="en">SUPPLY DUMP</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd><span class="colle">60 <span class="c nc">Non confirmé</span></span></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">C’est un petit stock près des <span class="colle">combats. <span class="c nc">Non confirmé</span></span></p>
+    
+    <div class="paire usage"><section class="quand"><h3>À <span class="colle">savoir <span class="c nc">Non confirmé</span></span></h3><p>Nous l’avons vu sur une image officielle du menu de construction. Elle est peut-être ancienne : regarde ce que propose ton jeu.</p></section></div>
+    
+  </div>
+</article>
+<article class="fiche" id="ligne-defense">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-ligne-defense.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Ligne de défense<small lang="en">DEFENCE LINE</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd><span class="colle">3 <span class="c nc">Non confirmé</span></span></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle pose tranchées, barbelés, pièges et mines d’un seul <span class="colle">tracé. <span class="c nc">Non confirmé</span></span></p>
+    
+    <div class="paire usage"><section class="quand"><h3>À <span class="colle">savoir <span class="c nc">Non confirmé</span></span></h3><p>Nous l’avons vu sur une image officielle du menu de construction. Elle est peut-être ancienne : regarde ce que propose ton jeu.</p></section></div>
+    <div class="liens"><p><b>Dedans</b><a href="#tranchee">Tranchée</a><a href="#barbeles">Barbelés</a><a href="#pieges-antichars">Pièges antichars</a><a href="#mines">Mines</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="sacs-de-sable">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-sacs-de-sable.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Sacs de sable<small lang="en">SANDBAGS</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd><span class="colle">20 <span class="c nc">Non confirmé</span></span></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Ce sont des sacs avec des meurtrières, posés le long de ton <span class="colle">tracé. <span class="c nc">Non confirmé</span></span></p>
+    
+    <div class="paire usage"><section class="quand"><h3>À <span class="colle">savoir <span class="c nc">Non confirmé</span></span></h3><p>Nous l’avons vu sur une image officielle du menu de construction. Elle est peut-être ancienne : regarde ce que propose ton jeu.</p></section></div>
+    <div class="liens"><p><b>Du même genre</b><a href="#mur-pare-eclats">Mur pare-éclats</a></p></div>
+  </div>
+</article></div></section>
+<article class="fiche" id="defense-base">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-hq.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Défense de la base principale<small lang="en">C-RAM</small></h2>
+    <dl class="chiffres"><div><dt>Prix</dt><dd>Gratuite<small>elle vient avec la base</small></dd></div><div><dt>Drones</dt><dd>170 m</dd></div><div><dt>Obus et bombes</dt><dd>85 m<small>environ</small></dd></div><div><dt>Roquettes</dt><dd>160 m</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Elle abat les obus, les roquettes, les bombes et les drones près de ta base principale (HQ).</p>
+    <div class="paire"><section class="forces"><h3>Forces</h3><ul><li>Elle abat les obus et les roquettes près de ta <span class="colle">base. <span class="c ok">✔ confirmé</span></span></li><li>Une bombe guidée tirée sur la base n’a rien fait, disent des <span class="colle">joueurs. <span class="c nc">Non confirmé</span></span></li></ul></section><section class="faiblesses"><h3>Faiblesses</h3><ul><li>Elle n’arrête pas un drone kamikaze.</li><li>Une salve complète peut en venir à bout, disent des <span class="colle">joueurs. <span class="c nc">Non confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Sous une attaque de drones, replie tes hommes vers elle.</p><p>Si tu reconstruis une base principale, tu en reçois une nouvelle.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un drone poursuit tes hommes. Ramène-les à moins de 170 m de ta base principale : sa défense peut l’abattre.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Compter sur elle contre un drone kamikaze : elle ne l’arrête pas.</p></section></div><div class="liens"><p><b>Elle abat</b><a href="appuis.html#drone-reco">Drone de reconnaissance</a><a href="appuis.html#obus-mortier">Obus de mortier</a></p><p><b>Vient avec</b><a href="#base-principale">Base principale</a></p></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-blesses"><div class="titre-bloc"><h2>Ravitaillement et blessés</h2></div><article class="fiche" id="recharger">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-camion-munitions.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Recharger les munitions</h2>
+    <dl class="chiffres"><div><dt>Base</dt><dd>45 m<small>12 caisses</small></dd></div><div><dt>Avant-poste</dt><dd>35 m<small>10 caisses</small></dd></div><div><dt>Véhicule utilitaire</dt><dd>35 m<small>8 caisses</small></dd></div><div><dt>Camion de munitions</dt><dd>35 m<small>6 caisses</small></dd></div><div><dt>MRAP et blindés</dt><dd>35 m<small>4 caisses</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Tes hommes se rechargent seuls, s’ils sont immobiles et assez près d’une réserve.</p>
+    <div class="paire"><section class="faiblesses"><h3>Attention</h3><ul><li>Le camion d’argent ne recharge jamais les hommes.</li><li>En marchant, ils ne se rechargent pas.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Quand l’utiliser</h3><p>Quand les chargeurs de tes hommes sont vides.</p></section><section class="comment"><h3>Comment faire</h3><ol><li>Gare le camion de munitions à moins de 35 m.</li><li>Laisse tes hommes immobiles.</li><li>Une base ou un avant-poste est vide ? Vérifie que le camion le ravitaille.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Ton escouade est à 40 m. Une base peut la recharger (45 m), un camion de munitions non (35 m).</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>La faire marcher à côté du camion : elle se recharge seulement à l’arrêt.</p></section></div><div class="liens"><p><b>Avec</b><a href="unites.html#camion-munitions">Camion de munitions</a><a href="#avant-poste">Avant-poste</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="camion-qui-suit">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-camion-qui-suit.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Faire suivre le camion de munitions</h2>
+    <dl class="chiffres"><div><dt>Seuil</dt><dd>30 %<small>un homme part en chercher tout seul</small></dd></div><div><dt>Distance</dt><dd>250 m<small>au plus</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Le camion de munitions peut suivre une escouade tout seul.</p>
+    <div class="paire"><section class="forces"><h3>Bon à savoir</h3><ul><li>Sous 30 % de munitions, un homme va en chercher sans ton ordre.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Choisis le camion de munitions.</li><li>Fais un clic droit sur une escouade : il la suit.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Ton escouade tombe sous 30 % de munitions : un de ses hommes part en chercher tout seul, jusqu’à 250 m.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Laisser le camion te suivre en première ligne : il explose s’il est <span class="colle">détruit. <span class="c nc">Non confirmé</span></span></p></section></div><div class="liens"><p><b>Avec</b><a href="unites.html#camion-munitions">Camion de munitions</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="soigner">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-soigner.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Soigner un blessé à terre</h2>
+    <dl class="chiffres"><div><dt>Sans infirmier</dt><dd class="long">11,5 secondes</dd></div><div><dt>Avec infirmier</dt><dd class="long">6 secondes</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Un blessé à terre n’est pas mort : ses camarades peuvent le relever.</p>
+    <div class="paire"><section class="forces"><h3>Bon à savoir</h3><ul><li>Ses camarades le traînent à couvert, puis ils le soignent.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Garde des hommes près de lui.</li><li>Mets un infirmier dans l’escouade : les fusiliers en ont un.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Un infirmier relève deux blessés, l’un après l’autre, en 12 secondes. Sans lui, il en faut 23.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Abandonner un blessé : il n’est pas mort, et il peut encore se battre après.</p></section></div><div class="liens"><p><b>Avec</b><a href="unites.html#infirmier">Infirmier</a><a href="#tente-medicale">Tente médicale</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="evacuer">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-brancardier.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Brancardiers et ambulance</h2>
+    <dl class="chiffres"><div><dt>Brancardier</dt><dd>42<small>et 1 homme ; 3 au plus</small></dd></div><div><dt>Ambulance</dt><dd>210<small>et 2 hommes ; une par tente</small></dd></div><div><dt>Dans la tente</dt><dd class="long">30 secondes<small>puis pleine santé</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Ils ramènent tes blessés à la tente médicale.</p>
+    <div class="paire"><section class="forces"><h3>Bon à savoir</h3><ul><li>Les brancardiers traînent un blessé jusqu’à 12 m pour l’emporter.</li><li>L’ambulance emmène 4 blessés et lance des fumigènes en arrivant.</li></ul></section><section class="faiblesses"><h3>Attention</h3><ul><li>Si aucune ambulance ne peut atteindre tes blessés, le jeu te le <span class="colle">dit. <span class="c ok">✔ confirmé</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Ce qu’il te faut</h3><p>Une tente médicale (160).</p><p>REBELLES : le poste de secours souterrain (120).</p></section><section class="comment"><h3>Comment faire</h3><ol><li>Clique sur la tente.</li><li>Choisis FORMER BRANCARDIER (TRAIN MEDEVAC) ou FORMER AMBULANCE (TRAIN AMBULANCE).</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Trois brancardiers coûtent 126 et 3 hommes. Une ambulance coûte 210 et 2 hommes, et elle prend 4 blessés.</p></section></div><div class="liens"><p><b>Avec</b><a href="#tente-medicale">Tente médicale</a><a href="unites.html#brancardier">Brancardier</a><a href="unites.html#ambulance">Ambulance</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="moral">
+  <div class="gauche">
+    <div class="photo"><img src="images/fiche-moral.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">Tous les camps</span></div>
+    <h2>Le moral et la reddition</h2>
+    <dl class="chiffres"><div><dt>Message</dt><dd class="long">CLOUÉ AU SOL<small>PINNED</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Sous les tirs, un homme vise mal, puis il reste cloué au sol.</p>
+    <div class="paire"><section class="forces"><h3>Bon à savoir</h3><ul><li>Des amis et un chef d’escouade tout près l’aident à tenir.</li><li>Dans un bâtiment, un homme ne se rend jamais.</li></ul></section><section class="faiblesses"><h3>Attention</h3><ul><li>Il se rend s’il n’a plus de munitions, s’il est gravement blessé ou s’il est encerclé.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>Comment faire</h3><ol><li>Pour libérer des hommes cloués au sol, lance un fumigène ou tire sur le tireur.</li><li>Garde-les groupés près de leur <span class="colle">chef. <span class="c nc">Non confirmé</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>Par exemple</h3><p>Une mitrailleuse cloue ton escouade au sol. Un fumigène la cache, et elle peut repartir.</p></section><section class="erreur"><h3>L’erreur à éviter</h3><p>Laisser des hommes encerclés et sans munitions : ils se rendent.</p></section></div>
+  </div>
+</article>
+  </section>
+<section class="aide"><section class="feuille alerte" id="aide-camion"><h2>Mon camion ne vient pas</h2><h3 id="il-est-detruit">Il est détruit ?</h3><p>La base ne rapporte plus rien tant qu’aucun camion n’y va. Rachètes-en un.</p><p>Tu récupères la moitié de son prix, sauf pour le camion gratuit du début.</p><h3 id="base-grise-base-cut-off">Base grise, « BASE CUT OFF » ?</h3><p>Sa route vers le bord de la carte est coupée. Dégage-la.</p><div class="douteux"><span class="c nc">Non confirmé</span><p>S’il y a un pont sur la route : les camions passent seuls sur un pont entier (deux voies côte à côte, sans trou). Un pont cassé ne se répare pas. Pose un char-pont (240).</p></div></section></section>
+</div></div>
+</main>
+<footer>
+  <span><span class="c ok">✔ confirmé</span> le studio l’a écrit, ou deux sources le disent</span>
+  <span><b>Sans étiquette</b> : lu à un seul endroit, souvent le wiki des joueurs</span>
+  <span><span class="c nc">Non confirmé</span> à prendre avec prudence</span>
+  <span class="sign">Nous n’avons rien essayé dans le jeu · Non officiel, sans lien avec RBGames · <a href="sources.html">Nos sources</a> · Hitmano</span>
+</footer>
+<script src="site.js?v=74787ba5"></script></body></html>
