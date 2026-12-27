@@ -1,4 +1,4 @@
-# Defilade, le guide à couvert : guide de joueur en français, non officiel
+# Defilade : guides, stratégies et idées en français, site de joueur, non officiel
 
 Site de fan, sans lien avec RBGames. Aucune image tirée du jeu.
 
