@@ -140,3 +140,24 @@
 })(typeof window !== 'undefined' ? window : globalThis);
 // « Signaler une erreur » : son programme arrive après la page, pour ne pas la ralentir
 if (typeof document !== 'undefined') (function (moi) { function va() { var s = document.createElement('script'); s.src = moi.replace(/v6\.js/, 'signaler-v6.js'); document.head.appendChild(s); } if (document.readyState === 'complete') va(); else addEventListener('load', va); })(document.currentScript.src);
+// ---------- compteur de visites GoatCounter : sans cookie, rien de gardé dans le navigateur.
+// CODE = le nom choisi à la création du compteur (« xxx » dans xxx.goatcounter.com). Vide : rien n'est chargé, rien ne part.
+// Il ne compte que sur le vrai site : jamais depuis le PC, une autre adresse, un navigateur automatique ou la page introuvable.
+if (typeof document !== 'undefined') (function () {
+  var CODE = 'defilade-xperium', SITE = 'guide.defilade.xperium.be', d = document;
+  if (!/^[a-z0-9-]+$/.test(CODE) || location.hostname !== SITE || navigator.webdriver || !d.querySelector('link[rel="canonical"]')) return;
+  function charger() {
+    window.goatcounter = { no_onload: true, no_events: true };
+    // version figée, avec son empreinte : si le fichier change, le navigateur le refuse
+    var s = d.createElement('script'); s.async = true; s.crossOrigin = 'anonymous'; s.integrity = 'sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ';
+    s.setAttribute('data-goatcounter', 'https://' + CODE + '.goatcounter.com/count'); s.onload = pret; s.src = 'https://gc.zgo.at/count.v5.js'; d.head.appendChild(s);
+  }
+  function pret() {
+    var g = window.goatcounter, tout = g && g.get_data; if (!tout || !g.count) return;
+    // ce qui suit un « ? » dans une adresse peut désigner quelqu'un : on ne l'envoie pas
+    g.get_data = function (v) { var x = tout(v); x.q = ''; x.r = String(x.r || '').split(/[?#]/)[0]; return x; };
+    var compter = function () { if (d.visibilityState !== 'visible') return; d.removeEventListener('visibilitychange', compter); try { g.count(); } catch (e) { } };
+    d.addEventListener('visibilitychange', compter); compter();
+  }
+  if (d.readyState === 'complete') charger(); else addEventListener('load', charger);
+})();
