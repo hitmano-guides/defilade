@@ -1,4 +1,4 @@
-/* Defilade, version 6 : même famille que l'image de l'accueil B. 1rem = 16 px sur un écran de 1536 px ; tout se réduit ensemble de 1536 à 1344 px ; au-delà de 1536 px, la page reste à 1536 px, centrée (règles de Hera, 27/12). */
+/* Defilade, version 6 : même famille que l'image de l'accueil B. 1rem = 16 px sur un écran de 1536 px ; tout se réduit ensemble de 1536 à 1344 px ; au-delà de 1536 px, la page reste à 1536 px, centrée. */
 :root{--t:Bahnschrift,'DIN Alternate','Segoe UI',sans-serif;--s:'Segoe UI',system-ui,sans-serif;--feu:#e8731a;--creme:#eadfc2;--or:#f3e6c4;--trait:#4d5548;--fond:#12150e;--papier:#ece3cc;--petit:max(13px,.8125rem)}
 *,*::before,*::after{box-sizing:border-box}
 html{font-size:clamp(14px,calc((100vw - 16px)/95),16px);-webkit-text-size-adjust:100%;scroll-padding-top:1rem}
