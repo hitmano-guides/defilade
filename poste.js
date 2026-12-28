@@ -1,5 +1,5 @@
 // « Chacun son poste » : les listes, en codes. AUCUN MOT ICI (les mots sont dans mots-fr.js).
-// D'après LISTES-VERIFIEES.txt (Tarkin, relu par Gregor, d88ac8d5) et les lieux de TEXTES-JYN.txt. « NC » = pas proposé.
+// D'après les listes vérifiées. « NC » = pas proposé.
 // RÈGLE, dès la première mise en ligne : un numéro ne change jamais de sens et n'est jamais réutilisé ; on ajoute à la fin. Les anciens liens en dépendent.
 (function (racine) {
   var O = 1, E = 2, R = 4, T = 7; // OUEST, EST, REBELLES, tous
@@ -65,7 +65,7 @@
   };
   D.actions = function (u, camp) { return Object.keys(D.ACTIONS).map(Number).filter(function (a) { return D.peut(a, u, camp); }); };
   D.speciale = function (o, e) { return D.SPECIALES.filter(function (x) { var c = x[1]; return x[0] === o.a && (!c.l || c.l === o.l) && (!c.u || c.u.indexOf(o.u) >= 0) && (!c.secours || e === D.SECOURS) && (!c.pas || (D.UNITES[o.u] && D.UNITES[o.u][1] !== c.pas)) && (!c.ailleurs || !o.l || ['hq', 'avancee', 'batiment'].indexOf(D.sorte(o.l)) < 0); })[0]; };
-  // la sorte d'un lieu, comme chez Jyn : hq, avancee, batiment, obstacle, drapeau, village, pont, route, rdv, tenir, objectif, danger, artillerie, case, joueur
+  // la sorte d'un lieu : hq, avancee, batiment, obstacle, drapeau, village, pont, route, rdv, tenir, objectif, danger, artillerie, case, joueur
   D.sorte = function (l) { var x = D.LIEUX[l]; return x[0] === 'base' ? D.BASES[x[1]][5] : x[0] === 'zone' ? { 1: 'objectif', 2: 'tenir', 3: 'artillerie', 4: 'danger', 5: 'rdv' }[x[1]] : x[0]; };
   // les lieux qu'accepte cet ordre (unité, action, étape), pour ce mode et ce camp
   D.lieux = function (o, e, mode, camp) {
@@ -162,7 +162,7 @@
   if (typeof module !== 'undefined') module.exports = P;
 })(typeof window !== 'undefined' ? window : globalThis);
 
-// « Le pont du village » : l'exemple de Tarkin (EXEMPLE-TARKIN.txt), en codes. Terrain et pseudos inventés.
+// « Le pont du village » : l'exemple, en codes. Terrain et pseudos inventés.
 (function (racine) {
   var P = racine.POSTE || (racine.POSTE = {}), D = P.D || require('./donnees.js'), C = function (s) { return s ? s.split(' ').map(D.numCase) : []; };
   var o = function (u, a, l, c, m, x) { x = x || {}; return { u: u, a: a, q: x.q || 0, l: l, c: c ? D.numCase(c) : -1, k: -1, m: m, s: x.s == null ? -1 : x.s, pl: x.par ? 7 : 0, pc: x.par ? D.numCase(x.par) : -1, dep: x.dep ? D.numCase(x.dep) : -1, via: C(x.via) }; };
@@ -183,7 +183,7 @@
   if (typeof module !== 'undefined') module.exports = P.EXEMPLE;
 })(typeof window !== 'undefined' ? window : globalThis);
 
-// TOUS LES MOTS de l'outil, en français. Phrases, lieux et moments : TEXTES-JYN.txt (27/12). Boutons et messages : sa partie 4 (28/12).
+// TOUS LES MOTS de l'outil, en français. Phrases, lieux et moments, puis boutons et messages.
 // Une autre langue = un autre fichier avec les mêmes clés. Phrases : modèles {le} {au} {vers} {quoi} {par}, dans l'ordre voulu par la langue.
 (function (racine) {
   var P = racine.POSTE || (racine.POSTE = {});
