@@ -222,3 +222,6 @@ dialog.sig::backdrop{background:rgba(4,6,4,.78)}
 html:not(.sig-js) .sig-ouvrir{display:none}
 @media (max-width:600px){.sig .sig-deux{grid-template-columns:minmax(0,1fr)}}
 @media print{.sig,.sig-cadre{display:none}}
+
+/* l'entrée vers « Chacun son poste » */
+.entree-poste{display:flex;align-items:center;justify-content:space-between;gap:.9rem 2rem;flex-wrap:wrap;margin:.6rem 0;padding:.9rem 1.4rem;background:#ece3cc;color:#1d1a12;border-left:.6rem solid #e8731a}.entree-poste p{flex:1 1 24rem;font-size:1.25rem;line-height:1.4;margin:0}.entree-poste b{font:700 1.4rem/1.2 var(--t)}.entree-poste a{flex:none;background:#e8731a;color:#1a0f02;text-decoration:none;font:700 1.35rem/1.1 var(--t);padding:.95rem 1.7rem;border-radius:4px;box-shadow:0 3px 0 #8d3f06}.entree-poste a:hover{background:#f58a33}.entree-poste a:focus-visible{outline:3px solid #0a4f8f;outline-offset:3px}

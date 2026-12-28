@@ -9,11 +9,14 @@
   function dire(t, sorte) { etat.textContent = t; etat.className = 'sig-etat' + (sorte ? ' ' + sorte : ''); }
   // la page et l'endroit : le chapitre ouvert, puis le dernier titre passé au-dessus du milieu de l'écran, si on est descendu
   function net(t) { return (t || '').replace(/\s+/g, ' ').trim(); }
+  // la fin de l'adresse ne part que si elle désigne un endroit de la page : dans « Chacun son poste », elle contient tout le plan et les pseudos
+  function repere() { var h = ''; try { h = decodeURIComponent(location.hash.slice(1)); } catch (e) { } return h && h.length <= 60 && d.getElementById(h) ? '#' + h : ''; }
+  // les titres de l'outil « Chacun son poste » portent des pseudos et le nom de la mission : jamais lus
   function reperer() {
     var ch = d.querySelector('.chapitre.vue'), h = d.querySelector('h1'), t = null, tout = d.querySelectorAll(ch ? '.chapitre.vue h3' : 'main h2,main h3'), l = titre.split(' · '), nom = (l.filter(function (x) { return /^Guide \d/.test(x); })[0] || l[0]).replace(/^(Guide \d+)\s*:\s*/, '$1, ');
-    if (scrollY > 200) for (var i = 0; i < tout.length; i++) { var r = tout[i].getBoundingClientRect(); if (r.width && r.top < innerHeight / 2 && !tout[i].closest('.rail,.sig-cadre')) t = tout[i]; }
+    if (scrollY > 200) for (var i = 0; i < tout.length; i++) { var r = tout[i].getBoundingClientRect(); if (r.width && r.top < innerHeight / 2 && !tout[i].closest('.rail,.sig-cadre,#poste')) t = tout[i]; }
     var chap = ch ? [ch.getAttribute('data-nom'), ch.getAttribute('data-titre')].filter(function (x, i, l) { return x && l.indexOf(x) === i; }).join(', ') : '';
-    lieu = { page: ch || !h ? net(nom) : h.closest('.scene') ? net((d.querySelector('.menu [aria-current]') || h).textContent) : net(h.textContent), endroit: [chap, t && net(t.textContent)].filter(Boolean).join(' · '), adresse: ((location.protocol === 'file:' ? location.pathname.replace(/^.*\//, '') : location.pathname) + location.hash).slice(0, 300) };
+    lieu = { page: ch || !h ? net(nom) : h.closest('.scene') ? net((d.querySelector('.menu [aria-current]') || h).textContent) : net(h.textContent), endroit: [chap, t && net(t.textContent)].filter(Boolean).join(' · '), adresse: ((location.protocol === 'file:' ? location.pathname.replace(/^.*\//, '') : location.pathname) + repere()).slice(0, 300) };
   }
   function champ(nom, titre, aide, e) { var l = el('label', 'sig-champ'), s = el('span', '', titre); s.appendChild(el('small', '', ' (' + aide + ')')); e.name = nom; l.appendChild(s); l.appendChild(e); return l; }
   function construire() {
