@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Defilade: lagging or not starting, what to do?</title>
+<meta name="description" content="Is Defilade lagging or refusing to start? The computer you need, the settings to change, known issues and damaged saves.">
+<link rel="canonical" href="https://guide.defilade.xperium.be/en/depannage.html"><link rel="alternate" hreflang="fr" href="https://guide.defilade.xperium.be/depannage.html"><link rel="alternate" hreflang="en" href="https://guide.defilade.xperium.be/en/depannage.html"><meta name="author" content="Hitmano"><meta name="theme-color" content="#141c16"><meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:site_name" content="Defilade: guides, strategies and ideas"><meta property="og:title" content="Defilade: lagging or not starting, what to do?"><meta property="og:description" content="Is Defilade lagging or refusing to start? The computer you need, the settings to change, known issues and damaged saves."><meta property="og:url" content="https://guide.defilade.xperium.be/en/depannage.html"><meta property="og:image" content="https://guide.defilade.xperium.be/partage/apercu-en.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Three soldiers behind sandbags, facing a tank at sunset, with the Defilade title"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Defilade: lagging or not starting, what to do?"><meta name="twitter:description" content="Is Defilade lagging or refusing to start? The computer you need, the settings to change, known issues and damaged saves."><meta name="twitter:image" content="https://guide.defilade.xperium.be/partage/apercu-en.jpg"><link rel="icon" type="image/png" sizes="64x64" href="../partage/icone-64.png">
+<link rel="stylesheet" href="../fiches-v6.css?v=34cb962f">
+<link rel="stylesheet" href="../langue.css?v=34cb962f">
+</head>
+<body data-nom="Troubleshooting · Defilade, a player’s guide" class="habille">
+<a class="aller-contenu" href="#contenu">Skip to content</a>
+<header class="haut"><a class="marque" href="index.html"><b><i>///</i> DEFILADE</b><span>Guides, strategies and ideas</span></a>
+<p class="langue" role="group" aria-label="Language"><a href="../depannage.html" hreflang="fr" lang="fr" title="Version française" aria-label="FR, version française">FR</a><b aria-current="true">EN</b></p><form class="cherche" role="search" autocomplete="off"><input id="champ-recherche" type="search" placeholder="Search for a unit, a guide…" aria-label="Search the guides and unit cards" aria-controls="reponses" aria-expanded="false" autocomplete="off" spellcheck="false" data-index="recherche-v6.js?v=34cb962f"><small>Game version: 0.1.277</small><div class="reponses-cadre" hidden><p role="status"></p><ul id="reponses"></ul></div></form></header>
+<nav class="menu" aria-label="Sections"><a href="index.html"><svg class="plein" width="32" height="30" viewBox="0 0 32 30" aria-hidden="true"><path d="M16 1 0 15h5v13h8v-9h6v9h8V15h5z"/></svg><span>Home</span></a><a href="guides.html"><img class="ic" src="../images/v6-i-guides.webp" width="42" height="38" alt=""><span>Guides</span></a><a href="strategies.html"><img class="ic" src="../images/v6-i-cible.webp" width="44" height="38" alt=""><span>Strategies</span></a><a href="guide-12.html"><img class="ic" src="../images/v6-i-camps.webp" width="54" height="38" alt=""><span>Sides</span></a><a href="unites.html"><img class="ic" src="../images/v6-i-unites.webp" width="60" height="34" alt=""><span>Units</span></a><a href="appuis.html"><img class="ic" src="../images/v6-i-appuis.webp" width="44" height="40" alt=""><span>Support</span></a><a href="argent.html"><img class="ic" src="../images/v6-i-construire.webp" width="45" height="38" alt=""><span>Build</span></a><a href="idees.html"><svg class="plein" width="28" height="32" viewBox="0 0 28 32" aria-hidden="true"><path d="M14 1a10 10 0 0 1 6 18c-1.4 1.200-2 2.500-2 4h-8c0-1.500-.6-2.800-2-4A10 10 0 0 1 14 1z"/><path d="M10 25h8v2.500h-8zM11 29h6v2.500h-6z"/></svg><span>Ideas</span></a><a href="ca-a-change.html"><svg class="plein" width="32" height="28" viewBox="0 0 32 28" aria-hidden="true"><path d="M1 3h24v22H4a3 3 0 0 1-3-3zm4 4v4h16V7zm0 7v2h7v-2zm9 0v7h7v-7zm-9 5v2h7v-2z" fill-rule="evenodd"/><path d="M27 8h4v14a3 3 0 0 1-4 3z"/></svg><span>Updates</span></a><a href="commander.html"><img class="ic" src="../images/v6-i-commander.webp" width="42" height="40" alt=""><span>Command</span></a><a href="depannage.html" class="ici" aria-current="page"><img class="ic" src="../images/v6-i-depannage.webp" width="38" height="36" alt=""><span>Help</span></a></nav>
+<section class="tableau bandeau court" style="background-image:url('../images/bandeau-depannage.webp')"><div class="mots"><h1>Troubleshooting</h1><p>The game lags, a game is lost, a setting to change.</p></div></section>
+<main id="contenu" tabindex="-1">
+<section class="sig-cadre" id="signaler" aria-label="Report a mistake"><div><p><b>A mistake on this site?</b> Seen a typo, a price that changed or a tip that doesn’t work? Tell us: we check, then we fix it.</p><p class="sig-jeu">For a game bug, write to the studio instead. In game: Esc, then REPORT A PROBLEM.</p><p class="sig-sansjs"><b>This form needs JavaScript, which is turned off in your browser. Turn it on, then reload the page.</b></p></div><a class="sig-ouvrir" href="#signaler" data-signaler>Report a mistake</a></section>
+<section class="bloc6">
+<div class="titre-bloc"><h2>Pick a family</h2></div>
+<div class="menaces familles" style="--n:3"><a class="menace" href="#f-ordinateur"><span class="combien">6</span><span class="vue"><img src="../images/fiche-page-depannage.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Computer</b><span class="geste">When it lags or won’t start</span></a><a class="menace" href="#f-sauvegarder"><span class="combien">4</span><span class="vue"><img src="../images/fiche-tutoriel.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Saves and replays</b><span class="geste">Keeping and replaying your games</span></a><a class="menace" href="#f-options"><span class="vue"><img src="../images/fiche-bac-a-sable.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Options settings</b><span class="geste">What each setting changes</span></a></div>
+<p class="lire"><b>No label:</b> read in only one place, often the players’ wiki.</p>
+</section>
+
+<div class="catalogue"><nav class="rail" aria-label="On this page"><b>On this page</b><details data-f="f-ordinateur" open><summary>Computer<i>5</i></summary><ul><li><a href="#configuration">The computer you need</a></li><li><a href="#ca-rame">The game lags</a></li><li><a href="#defauts">Known issues</a></li><li><a href="#temoignages">What players report</a></li><li><a href="#ne-demarre-pas">The game won’t start</a></li></ul></details><details data-f="f-sauvegarder"><summary>Saves and replays<i>4</i></summary><ul><li><a href="#sauvegarder">Saving and resuming</a></li><li><a href="#sauvegarde-abimee">Recovering a damaged save</a></li><li><a href="#analyser">Analyzing a battle</a></li><li><a href="#replays">Replays</a></li></ul></details><details data-f="f-options"><summary>Options settings<i></i></summary><ul><li><a href="#reglages">All the options settings</a></li></ul></details></nav><div><section class="famille" id="f-ordinateur"><div class="titre-bloc"><h2>Your computer</h2></div><article class="fiche" id="configuration">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-configuration.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>The computer you need</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Here is what the <span class="colle">studio requires. <span class="c ok">✔ confirmed</span></span></p><table class="liste-t"><tr class="tetes"><th scope="col"></th><th scope="col">Minimum</th><th scope="col">Recommended</th></tr><tr><td>System</td><td data-t="Minimum"><div class="v">Windows 10, 64-bit</div></td><td data-t="Recommended"><div class="v">Windows 11</div></td></tr><tr><td>Processor</td><td data-t="Minimum"><div class="v">i5-6500 or Ryzen 3 1300X</div></td><td data-t="Recommended"><div class="v">i7-10700 or Ryzen 7 5800X</div></td></tr><tr><td>Memory</td><td data-t="Minimum"><div class="v">8 GB</div></td><td data-t="Recommended"><div class="v">16 GB</div></td></tr><tr><td>Graphics card</td><td data-t="Minimum"><div class="v">GTX 1650 or RX 570 (4 GB)</div></td><td data-t="Recommended"><div class="v">RTX 3060 or RX 6700 XT (8 GB)</div></td></tr><tr><td>Disk</td><td data-t="Minimum"><div class="v">10 GB</div></td><td data-t="Recommended"><div class="v">10 GB</div></td></tr><tr><td>Mac</td><td data-t="Minimum"><div class="v">Apple chip, macOS 13, 8 GB</div></td><td data-t="Recommended"><div class="v">16 GB of memory</div></td></tr></table>
+    <div class="paire"><section class="faiblesses"><h3>Watch out</h3><ul><li>Linux and Proton are not <span class="colle">supported. <span class="c ok">✔ confirmed</span></span></li></ul></section></div>
+    
+    
+  </div>
+</article>
+<article class="fiche" id="ca-rame">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-ca-rame.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>The game lags</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">In big battles, it’s mostly the processor that struggles.</p>
+    <div class="paire"><section class="forces"><h3>Good to know</h3><ul><li>Since Christmas, big battles are much <span class="colle">smoother. <span class="c ok">✔ confirmed</span></span></li></ul></section><section class="faiblesses"><h3>Watch out</h3><ul><li>After the Christmas update, your first game takes longer to load, only <span class="colle">once. <span class="c ok">✔ confirmed</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>How to do it</h3><ol><li>Open SINGLE PLAYER, Performance, then Check my PC. In 2 to 4 minutes, it says what is <span class="colle">slowing you down. <span class="c nc">Not confirmed</span></span></li><li>Press F3 to see the frame rate.</li><li>Play with fewer soldiers: small map, 1v1, lower army cap.</li><li>Leave Record replays off: when on, it costs up to 20% of your frame rate.</li><li>Set Graphics to Medium or Low. Turn off Anti-aliasing and Water reflections. Set Bodies & wrecks to 1 <span class="colle">minute. <span class="c nc">Not confirmed</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>Press F3 to see the frame rate. Turn off Anti-aliasing, start a game again and <span class="colle">compare. <span class="c nc">Not confirmed</span></span></p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Changing everything at once: you won’t know what helped.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="defauts">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-defauts.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Known issues</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Some are fixed, others may still be there.</p>
+    <div class="paire"><section class="forces"><h3>Good to know</h3><ul><li>Fixed: effects, such as explosions and smoke, were missing after <span class="colle">loading. <span class="c ok">✔ confirmed</span></span></li><li>Fixed: two <span class="colle">crashes. <span class="c ok">✔ confirmed</span></span></li><li>Fixed: medics stuck at the tent and vehicles trapped in the <span class="colle">base. <span class="c ok">✔ confirmed</span></span></li><li>Fixed: NEW WAR does start a <span class="colle">war again. <span class="c ok">✔ confirmed</span></span></li><li>Fixed: the desert markets should no longer flicker white when you <span class="colle">zoom out. <span class="c ok">✔ confirmed</span></span></li><li>Fixed: the save that never finished and froze the <span class="colle">battle. <span class="c ok">✔ confirmed</span></span></li><li>Fixed, after loading: soldiers board vehicles again and no longer turn into silhouettes. The dug earth around trenches <span class="colle">comes back. <span class="c ok">✔ confirmed</span></span></li></ul></section><section class="faiblesses"><h3>Watch out</h3><ul><li>Soldiers go around high walls instead of <span class="colle">climbing them. <span class="c nc">Not confirmed</span></span></li><li>Inviting a friend from the lobby doesn’t work <span class="colle">yet. <span class="c nc">Not confirmed</span></span></li><li>AMD RX 5500, 5600 and 5700 cards: a fix was tried against a crash, with no proof that it <span class="colle">works. <span class="c nc">Not confirmed</span></span></li><li>NVIDIA cards: the cause of a crash has not been <span class="colle">found. <span class="c nc">Not confirmed</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Worth knowing</h3><p>The “not confirmed” issues were reported in version 0.1.261. We don’t know if they still exist.</p></section></div>
+    
+  </div>
+</article>
+<article class="fiche" id="temoignages">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-temoignages.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>What players report</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">These are players’ accounts: nothing is proven.</p>
+    <div class="paire"><section class="faiblesses"><h3>Watch out</h3><ul><li>Crashes, especially with an RX 5700 XT card. Other players have no trouble.</li><li>Some tanks don’t turn their front toward the enemy.</li><li>Version 0.1.261: soldiers get stuck against a <span class="colle">low wall. <span class="c nc">Not confirmed</span></span></li><li>Version 0.1.261: a wounded man doesn’t heal next to the <span class="colle">tent. <span class="c nc">Not confirmed</span></span></li><li>Version 0.1.261: some men don’t go to <span class="colle">resupply. <span class="c nc">Not confirmed</span></span></li><li>Version 0.1.261: a Bradley can’t be <span class="colle">repaired. <span class="c nc">Not confirmed</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Windows 11 blocks the launch?</h3><p>Don’t turn off Windows protection. Report the problem on the game’s Steam forum.</p></section></div>
+    
+  </div>
+</article>
+<article class="fiche" id="ne-demarre-pas">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-ne-demarre-pas.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>The game won’t start</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Black screen, crash at launch or flat-colored ground: try OpenGL mode.</p>
+    
+    <div class="paire usage"><section class="comment"><h3>How to do it</h3><ol><li>Open the game folder.</li><li>Run “Defilade (older PCs - OpenGL).bat”.</li><li>Not enough? Get help, without changing things at random.</li></ol></section></div>
+    <div class="paire suite"><section class="erreur"><h3>Mistake to avoid</h3><p>Changing something else in this folder: don’t touch anything else.</p></section></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-sauvegarder"><div class="titre-bloc"><h2>Saving and replaying</h2></div><section class="groupe" id="sauvegarde"><div class="groupe-titre"><h3>Keeping your game</h3><p>How to save, resume and recover a damaged save.</p></div><div class="petites" style="--n:2"><article class="fiche" id="sauvegarder">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-sauvegarder.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Saving and resuming<small lang="en">SAVE GAME</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Save before you quit: otherwise, your game is lost.</p>
+    <div class="paire"><section class="forces"><h3>Good to know</h3><ul><li>Possible in Skirmish, Sandbox, Frontlines and <span class="colle">Defend. <span class="c ok">✔ confirmed</span></span></li><li>The game tells you when it’s saved, or why it <span class="colle">failed. <span class="c ok">✔ confirmed</span></span></li><li>In Frontlines, the war stays: the game saves by itself every 5 minutes.</li></ul></section><section class="faiblesses"><h3>Watch out</h3><ul><li>Not possible online or in the tutorial.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>How to do it</h3><ol><li>Press Esc, then click SAVE GAME.</li><li>To resume, click LOAD GAME, or SINGLE PLAYER then SAVED GAMES.</li><li>The game opens paused.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>You have to leave in the middle of a Skirmish: Esc, SAVE GAME, then wait for the game’s message.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Quitting without waiting for that message: it tells you if the save failed.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="sauvegarde-abimee">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-sauvegarde-abimee.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Recovering a damaged save<small lang="en">RECOVER PREVIOUS SAVE</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Your last save won’t open anymore? Go back to the <span class="colle">previous one. <span class="c ok">✔ confirmed</span></span></p>
+    
+    <div class="paire usage"><section class="comment"><h3>How to do it</h3><ol><li>Click RECOVER PREVIOUS <span class="colle">SAVE. <span class="c ok">✔ confirmed</span></span></li></ol></section></div>
+    
+  </div>
+</article></div></section>
+<section class="groupe" id="revoir"><div class="groupe-titre"><h3>Replaying your game</h3><p>A report and videos to understand your battles.</p></div><div class="petites" style="--n:2"><article class="fiche" id="analyser">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-analyser.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Analyzing a battle<small lang="en">ANALYSE</small></h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">A report tells you the story of the battle and what the enemy general was <span class="colle">thinking. <span class="c ok">✔ confirmed</span></span></p>
+    
+    <div class="paire usage"><section class="quand"><h3>When?</h3><p>After the game.</p></section><section class="comment"><h3>How to do it</h3><ol><li>Click the <span class="colle">ANALYSE button. <span class="c ok">✔ confirmed</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>You lost without understanding why: the report shows you what the enemy wanted to do.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="replays">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-replays.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Replays</h2>
+    <dl class="chiffres"><div><dt>Kept</dt><dd>20<small>at most</small></dd></div><div><dt>Room</dt><dd>2 GB<small>at most</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">You can watch a game again like a film.</p>
+    <div class="paire"><section class="faiblesses"><h3>Watch out</h3><ul><li>They are off by default.</li><li>When on, they cost up to 20% of your frame rate.</li></ul></section></div>
+    <div class="paire usage"><section class="comment"><h3>How to do it</h3><ol><li>In the options, turn on Record replays.</li><li>During a replay, Space pauses.</li><li>The period speeds up, the comma slows down.</li><li>V shows the player’s camera.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>Watch the attack that failed again: slow down with the comma, then pause.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Leaving them on if the game lags.</p></section></div>
+  </div>
+</article></div></section>
+  </section>
+<section class="famille" id="f-options"><div class="titre-bloc"><h2>Options settings</h2></div><article class="fiche" id="reglages">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-reglages.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>All the options settings</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Here is each setting and its choices.</p><table class="liste-t"><tr class="tetes"><th scope="col">Setting</th><th scope="col">Choices</th></tr><tr><td>GRAPHICS</td><td data-t="Choices"><div class="v">Potato, Ultra low, Low, Medium, High, Ultra, Ultra max, Extreme</div></td></tr><tr><td>Full screen or window</td><td data-t="Choices"><div class="v">Your choice</div></td></tr><tr><td>Resolution</td><td data-t="Choices"><div class="v">Auto or Full</div></td></tr><tr><td>ANTI-ALIASING</td><td data-t="Choices"><div class="v">Auto (default), Off, FXAA, SMAA, MSAA 2x or 4x, TAA. It changes in the next game.</div></td></tr><tr><td>Max frame rate</td><td data-t="Choices"><div class="v">30 to 240, or unlimited</div></td></tr><tr><td>Vsync, Show FPS</td><td data-t="Choices"><div class="v">On or off</div></td></tr><tr><td>WATER REFLECTIONS</td><td data-t="Choices"><div class="v">On or off</div></td></tr><tr><td>Fill screen</td><td data-t="Choices"><div class="v">On (default) or off, for screens wider than 16:9</div></td></tr><tr><td>Sound</td><td data-t="Choices"><div class="v">Master, effects, music, radio</div></td></tr><tr><td>CAMERA SPEED</td><td data-t="Choices"><div class="v">50 to 300% (100% by default)</div></td></tr><tr><td>UI SIZE</td><td data-t="Choices"><div class="v">70 to 100% (100% by default)</div></td></tr><tr><td>Orders layout</td><td data-t="Choices"><div class="v">New (default) or Classic</div></td></tr><tr><td>UNIT MARKERS</td><td data-t="Choices"><div class="v">Off, Ours, All</div></td></tr><tr><td>Marker opacity, unit UI</td><td data-t="Choices"><div class="v">Your choice</div></td></tr><tr><td>SPEECH BUBBLES</td><td data-t="Choices"><div class="v">On or off</div></td></tr><tr><td>HOTKEYS</td><td data-t="Choices"><div class="v">Changing keys: 2 per order. The mouse doesn’t change.</div></td></tr><tr><td>BODIES & WRECKS</td><td data-t="Choices"><div class="v">Keep, 1, 3 (default) or 5 minutes</div></td></tr><tr><td>RECORD REPLAYS</td><td data-t="Choices"><div class="v">Off by default</div></td></tr><tr><td>Save every match</td><td data-t="Choices"><div class="v">A report of every game, on the desktop</div></td></tr></table>
+    <div class="paire"><section class="faiblesses"><h3>Watch out</h3><ul><li>With less than 5,500 MB of graphics memory, graphics stay locked at Medium.</li></ul></section></div>
+    
+    
+  </div>
+</article>
+  </section>
+
+</div></div>
+</main>
+<footer><p><span class="ok">✓ confirmed</span> the studio wrote it, or two sources say it. <span class="nc">Not confirmed</span> take with caution. <span class="idee">Idea to try</span> put together by us from the guides.</p><p>Page updated from the official notes on Dec 26, 2026 · Unofficial fan site, not affiliated with RBGames · Nothing tried in the game · <a href="depannage.html#signaler" data-signaler>Report a mistake</a> · <a href="sources.html">Our sources</a> · Also by Hitmano: <a href="https://guide.manorlords.xperium.be/en/">Manor Lords</a> · <a href="https://guide.starrupture.xperium.be/" hreflang="fr">StarRupture</a> <small class="en-fr">(in French)</small></p><p>We count visits, without cookies and without knowing who you are · <a href="sources.html#vie-privee">Privacy</a></p></footer>
+<script src="v6.js?v=34cb962f"></script>
+<script src="fiches-v6.js?v=34cb962f"></script>
+
+</body>
+</html>

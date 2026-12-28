@@ -161,3 +161,8 @@ if (typeof document !== 'undefined') (function () {
   }
   if (d.readyState === 'complete') charger(); else addEventListener('load', charger);
 })();
+// ---------- bouton FR / EN : on garde l'endroit de la page (et, dans « Chacun son poste », tout le plan : il est dans le lien)
+if (typeof document !== 'undefined') Array.prototype.forEach.call(document.querySelectorAll('.langue a'), function (a) {
+  var h = a.getAttribute('href').split('#')[0], pose = function () { a.setAttribute('href', h + (a.hasAttribute('data-page') ? '' : location.hash)); };
+  ['pointerdown', 'focus', 'click'].forEach(function (n) { a.addEventListener(n, pose); });
+});

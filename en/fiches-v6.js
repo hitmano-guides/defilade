@@ -1,0 +1,100 @@
+/* Site Defilade : recherche et parties repliables. Rien d'extérieur, aucun cookie ; marche aussi en ouvrant les fichiers sur le PC. */
+(function (racine) {
+  'use strict';
+  // ---------- le moteur (sans page : il est essayé aussi par node verifier.js)
+  var VIDES = " a an the of to in on at is are am be been it its this that these those my your our their his her he she we you i they them me us s t re ve ll d m and or do does did how what why who where which can could should would will with for from by as there here if so not no some any get got when don doesn didn isn aren won ";
+  // mots de question : ils ne comptent que si la question n'a rien d'autre (« comment utiliser le mortier »)
+  var FAIBLES = " use using used work works working need needs want have has possible good better best really mean means game make much many enough know tell ";
+  // ce que les joueurs tapent -> les mots du site
+  var AUTRES = {"truck":["lorry"],"trucks":["lorry"],"lorry":["truck"],"lorries":["lorry","truck"],"kamikaze":["one way drone"],"suicide":["one way drone"],"ugv":["land drone"],"antitank":["anti tank"],"antiair":["anti air"],"arty":["artillery"],"howitzer":["artillery"],"barbed":["wire"],"foxhole":["trench"],"nade":["grenade"],"nades":["grenade"],"ammunition":["ammo"],"respawn":["manpower","reinforce"],"hq":["main base"],"headquarters":["hq","main base"],"armor":["armored","tank"],"armour":["armored","tank"],"heli":["helicopter"],"helis":["helicopter"],"helo":["helicopter"],"chopper":["helicopter"],"choppers":["helicopter"],"demolish":["pull down"],"destroy":["demolish"],"multiplayer":["play together","online"],"multi":["play together","online"],"coop":["play together","online"],"co":["play together"],"friends":["play together","online","friend"],"friend":["play together","online"],"online":["play together"],"price":["money","cost"],"cost":["price","money"],"prices":["money","cost"],"cash":["money"],"funds":["money"],"supply":["supplies","money"],"supplies":["supply","money"],"lag":["slow","fps"],"laggy":["slow","fps"],"slow":["fps"],"stutter":["slow","fps"],"fps":["slow","frames per second"],"crash":["start","known issues"],"crashes":["crash","start"],"bug":["known issues","crash"],"bugs":["known issues","crash"],"glitch":["known issues"],"launch":["start"],"launching":["start"],"open":["start"],"save":["saves","saved"],"saving":["save"],"shortcut":["keys","hotkey"],"shortcuts":["keys","hotkey"],"hotkey":["keys","shortcut"],"hotkeys":["keys","shortcut"],"keybinds":["keys"],"keyboard":["keys"],"controls":["keys","orders"],"plane":["air strike","aircraft"],"planes":["air strike","aircraft"],"jet":["air strike","aircraft"],"jets":["air strike","aircraft"],"airstrike":["air strike"],"airstrikes":["air strike"],"bombing":["artillery","air strike"],"bombard":["artillery","air strike"],"shelling":["artillery"],"shelled":["artillery"],"cannon":["artillery"],"capture":["flag"],"cap":["flag"],"conquer":["flag"],"point":["flag"],"points":["flag","tickets"],"select":["choose"],"retreat":["fall back"],"withdraw":["fall back"],"flee":["fall back"],"guys":["soldier"],"men":["soldier"],"troops":["soldier","squad"],"infantry":["soldier"],"heal":["wounded","medic"],"healing":["wounded","medic"],"injured":["wounded"],"medic":["medical"],"hospital":["medical tent"],"comparison":["compare units"],"table":["compare units"],"leopard":["2a7v"],"fob":["forward base"],"aa":["anti air"],"sam":["anti air","manpads"],"mg":["machine gun"],"at":["anti tank"],"ied":["hidden bomb"],"specs":["pc"],"requirements":["pc"],"computer":["pc"],"beginner":["start","first"],"newbie":["start","first"],"noob":["start","first"],"easy":["difficulty"],"hard":["difficulty"],"ai":["computer"],"bot":["ai"],"bots":["ai"],"update":["updates"],"patch":["updates"]};
+  // le guide ne donne pas de date de sortie : mieux vaut « Rien trouvé » qu'une réponse à côté
+  var SANS = new RegExp("\\b(release|launch) date\\b|\\bwhen (is|does|will|did) (it|the game|defilade) (out|release|released|launch|come out|coming out|be released)\\b");
+  function plat(t) { return String(t).toLowerCase().replace(/œ/g, 'oe').replace(/æ/g, 'ae').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/([a-z])[-\u2010\u2011](?=\d)/g, '$1').replace(/[^a-z0-9]+/g, ' ').trim(); }
+  function mots(t) { t = plat(t); return t ? t.split(' ') : []; }
+  function base(m) { return m.length > 4 && /(ch|sh|ss|x)es$/.test(m) ? m.slice(0, -2) : m.length > 3 ? m.replace(/([^s])s$/, '$1') : m; }
+  function proche(a, b) { // une seule faute de frappe : lettre en trop, en moins, changée ou deux lettres inversées
+    if (Math.abs(a.length - b.length) > 1) return false; var i = 0, x = a.length, y = b.length;
+    while (i < x && a[i] === b[i]) i++; while (x > i && y > i && a[x - 1] === b[y - 1]) { x--; y--; }
+    return (x - i <= 1 && y - i <= 1) || (x - i === 2 && y - i === 2 && a[i] === b[i + 1] && a[i + 1] === b[i]);
+  }
+  function utiles(l) { l = l.filter(function (m) { return VIDES.indexOf(' ' + m + ' ') < 0; }); var f = l.filter(function (m) { return FAIBLES.indexOf(' ' + m + ' ') < 0; }); return f.length ? f : l; }
+  // une question toute faite (« on m’attaque ») : la même phrase, ou les mêmes mots dans n'importe quel ordre, à une faute près
+  function pareil(m, y) { return base(m) === base(y) || (m.length > 3 && proche(m, y)); }
+  function dite(d, suite, q) { return d.dits.some(function (s) { return s[0] === suite || (q.length === 1 && s[1].length && s[0].indexOf(' ') < 0 && base(s[0]) === base(q[0])) || (q.length > 1 && q.length === s[1].length && q.every(function (m) { return s[1].some(function (y) { return pareil(m, y); }); }) && s[1].every(function (y) { return q.some(function (m) { return pareil(m, y); }); })); }); }
+  function preparer(index) {
+    return index.map(function (e) { var tt = mots(e[2]); return { e: e, t: tt.map(base), tp: ' ' + tt.join(' ') + ' ', utile: tt.filter(function (m) { return VIDES.indexOf(' ' + m + ' ') < 0; }).length || 1,
+      c: mots(e[3]).map(base), x: e[5].map(function (m) { return mots(m[1]).map(base); }), xp: e[5].map(function (m) { return ' ' + plat(m[1]) + ' '; }), telles: (e[6] || '').split('|').filter(function (s) { return s[0] === '='; }).map(function (s) { return s.slice(1); }), dits: (e[6] || '').split('|').filter(Boolean).map(function (s) { return s[0] === '=' ? [s.slice(1), []] : [s, utiles(mots(s))]; }) }; });
+  }
+  function note(liste, m, exact, debut) { var n = 0; for (var i = 0; i < liste.length; i++) { if (liste[i] === m) return exact; if (m.length > 1 && liste[i].indexOf(m) === 0) n = debut; } return n; }
+  function noteMot(d, m, flou) {
+    var b = base(m), t = note(d.t, b, 12, 8), r = t, k = -1;
+    r = Math.max(r, note(d.c, b, 3, 2));
+    for (var i = 0; i < d.x.length; i++) { var n = note(d.x[i], b, 4, 2.5); if (n > 0 && k < 0) k = i; r = Math.max(r, n); }
+    if (!r && flou && b.length > 2) { if (d.t.some(function (y) { return y.length > 3 && proche(b, y); })) { r = t = d.t.some(function (y) { return y.length > 3 && y[0] === b[0] && proche(b, y); }) ? 5 : 3; } else for (i = 0; i < d.x.length; i++) if (d.x[i].some(function (y) { return y.length > 3 && proche(b, y); })) { r = 1.5; k = i; break; } }
+    return { r: r, t: t > 0, k: k };
+  }
+  function phrase(d, s) { s = ' ' + s; if (d.tp.indexOf(s) >= 0) return { r: 9, t: true, k: -1 }; for (var i = 0; i < d.xp.length; i++) if (d.xp[i].indexOf(s) >= 0) return { r: 3, t: false, k: i }; return { r: 0, t: false, k: -1 }; }
+  function chercher(pret, question) {
+    var tout = mots(question); if (!tout.length || SANS.test(tout.join(' '))) return [];
+    for (var j = tout.length - 1; j > 0; j--) if (/^\d/.test(tout[j]) && /^[a-z]{1,4}$/.test(tout[j - 1]) && pret.some(function (d) { return d.t.indexOf(tout[j - 1] + tout[j]) >= 0; })) tout.splice(j - 1, 2, tout[j - 1] + tout[j]); // « T 90 » = « T-90 »
+    var q = utiles(tout); if (!q.length) q = tout; var suite = tout.join(' ');
+    function passe(flou) {
+      var l = []; pret.forEach(function (d) {
+        var total = 0, vus = 0, titre = 0, ou = -1;
+        q.forEach(function (m) {
+          var n = noteMot(d, m, flou);
+          (AUTRES[m] || []).forEach(function (s) { var a = s.indexOf(' ') > 0 ? phrase(d, s) : noteMot(d, s, false); a.r *= .85; if (a.r > n.r) n = a; });
+          if (n.r) { vus++; total += n.r; if (n.t) titre++; if (n.k >= 0 && ou < 0 && !n.t) ou = n.k; } // le mot est dans le titre : la réponse montre la première phrase
+        });
+        var toute = dite(d, suite, q); if (toute) { vus = q.length; total += d.telles.indexOf(suite) >= 0 ? 120 : 60; ou = 0; }
+        if (!vus) return;
+        if (titre) total += 10 * titre / d.utile;
+        if (d.tp.indexOf(' ' + suite + ' ') >= 0) total += tout.length > 1 ? 14 : d.tp === ' ' + suite + ' ' ? 8 : 5; // la question entière est dans le titre
+        else if (tout.length > 1) for (var i = 0; i < d.xp.length; i++) if (d.xp[i].indexOf(' ' + suite + ' ') >= 0) { total += 6; if (titre < q.length) ou = i; break; }
+
+        if (!d.e[1] && plat(d.e[3]) === suite) total += 25; // le nom d'une rubrique
+        l.push({ e: d.e, n: total + d.e[4], vus: vus, ou: ou });
+      });
+      return l;
+    }
+    var l = passe(false), max = l.reduce(function (m, r) { return Math.max(m, r.vus); }, 0);
+    if (max < q.length) { l = passe(true); max = l.reduce(function (m, r) { return Math.max(m, r.vus); }, 0); }
+    return l.filter(function (r) { return r.vus === max; }).sort(function (a, b) { return b.n - a.n; });
+  }
+  if (typeof module !== 'undefined' && module.exports) { module.exports = { plat: plat, preparer: preparer, chercher: chercher }; return; }
+
+  var d = document;
+  // pages de fiches : le sommaire suit la lecture (sans ce programme, tous ses liens marchent)
+  var rail = d.querySelector('.rail');
+  if (rail) (function () {
+    var tab = function (q) { return Array.prototype.slice.call(d.querySelectorAll(q)); }, L = tab('.rail li a'), B = tab('.famille'), F = tab('.catalogue .fiche,.cartes>.feuille,.famille tr[id]'), famille = '', attente = 0, avant = null;
+    // la fiche demandée, même courte, à côté d'une autre ou tout en bas de la page
+    function demandee(e, y) { var r = e.getBoundingClientRect(), fin = innerHeight + scrollY >= d.documentElement.scrollHeight - 2; return r.top >= -5 && (r.top <= y || (fin && r.top < innerHeight)); }
+    function suivre() {
+      attente = 0; var y = innerHeight * 0.35, f = B.filter(function (b) { return !b.hidden && b.getBoundingClientRect().top <= y; }).pop() || B[0];
+      var vue = function (e) { var r = e.getBoundingClientRect(); return r.top <= y && r.bottom > y; }, vise = d.getElementById(location.hash.slice(1)), u = vise && F.indexOf(vise) >= 0 && (vue(vise) || demandee(vise, y)) ? vise : F.filter(vue)[0], ici = null;
+      f = (u && u.closest('.famille')) || f;
+      if (f.id !== famille) { famille = f.id; tab('.rail details').forEach(function (x) { x.open = x.getAttribute('data-f') === famille; }); }
+      if (u === avant) return; avant = u;
+      L.forEach(function (a) { var o = !!u && a.hash === '#' + u.id; a.classList.toggle('ici', o); if (o) { a.setAttribute('aria-current', 'true'); ici = a; } else a.removeAttribute('aria-current'); });
+      if (ici && rail.scrollHeight > rail.clientHeight) { var h = ici.offsetTop; if (h < rail.scrollTop + 40 || h > rail.scrollTop + rail.clientHeight - 60) rail.scrollTop = h - rail.clientHeight / 2; }
+    }
+    addEventListener('scroll', function () { attente = attente || requestAnimationFrame(suivre); }, { passive: true }); addEventListener('hashchange', suivre); suivre();
+  })();
+
+  // Mots du jeu : la case garde les lignes qui contiennent ce qu'on tape ; si aucune, elle pardonne une faute par mot
+  var filtre = d.getElementById('filtre'), rien = d.getElementById('rien');
+  if (filtre && rien) (function () {
+    var lignes = Array.prototype.map.call(d.querySelectorAll('#mots p'), function (p) { var t = Array.prototype.map.call(p.children, function (x) { return x.textContent; }).join(' '); return { p: p, t: plat(t), m: mots(t).map(base) }; });
+    // la base principale n'est pas dans la liste : elle a sa propre réponse, quel que soit le nom qu'on tape
+    var BASE = ['hq', 'headquarters', 'main base'], aucun = rien.textContent;
+    filtre.addEventListener('input', function () {
+      var q = plat(filtre.value), qg = BASE.some(function (b) { return b === q || (q.length > 2 && b.indexOf(q) === 0); });
+      var l = lignes.filter(function (x) { return x.t.indexOf(q) >= 0; });
+      if (!l.length && !qg) { var tape = mots(q).map(base); l = lignes.filter(function (x) { return tape.every(function (b) { return x.m.some(function (y) { return y.indexOf(b) === 0 || (b.length > 2 && y.length > 3 && (proche(b, y) || (b.length > 4 && proche(b, y.slice(0, b.length))))); }); }); }); }
+      lignes.forEach(function (x) { x.p.hidden = l.indexOf(x) < 0; });
+      rien.textContent = qg ? 'Main base (HQ): your starting base.' : aucun; rien.hidden = !qg && l.length > 0;
+    });
+  })();
+
+})(typeof window !== 'undefined' ? window : globalThis);

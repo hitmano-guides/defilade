@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Defilade: game modes and maps</title>
+<meta name="description" content="Tutorial, Skirmish, Frontlines, Defend, sandbox: which Defilade mode to pick, for whom, on which map and with which settings.">
+<link rel="canonical" href="https://guide.defilade.xperium.be/en/modes.html"><link rel="alternate" hreflang="fr" href="https://guide.defilade.xperium.be/modes.html"><link rel="alternate" hreflang="en" href="https://guide.defilade.xperium.be/en/modes.html"><meta name="author" content="Hitmano"><meta name="theme-color" content="#141c16"><meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:site_name" content="Defilade: guides, strategies and ideas"><meta property="og:title" content="Defilade: game modes and maps"><meta property="og:description" content="Tutorial, Skirmish, Frontlines, Defend, sandbox: which Defilade mode to pick, for whom, on which map and with which settings."><meta property="og:url" content="https://guide.defilade.xperium.be/en/modes.html"><meta property="og:image" content="https://guide.defilade.xperium.be/partage/apercu-en.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Three soldiers behind sandbags, facing a tank at sunset, with the Defilade title"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Defilade: game modes and maps"><meta name="twitter:description" content="Tutorial, Skirmish, Frontlines, Defend, sandbox: which Defilade mode to pick, for whom, on which map and with which settings."><meta name="twitter:image" content="https://guide.defilade.xperium.be/partage/apercu-en.jpg"><link rel="icon" type="image/png" sizes="64x64" href="../partage/icone-64.png">
+<link rel="stylesheet" href="../fiches-v6.css?v=34cb962f">
+<link rel="stylesheet" href="../langue.css?v=34cb962f">
+</head>
+<body data-nom="Modes and maps · Defilade, a player’s guide" class="habille">
+<a class="aller-contenu" href="#contenu">Skip to content</a>
+<header class="haut"><a class="marque" href="index.html"><b><i>///</i> DEFILADE</b><span>Guides, strategies and ideas</span></a>
+<p class="langue" role="group" aria-label="Language"><a href="../modes.html" hreflang="fr" lang="fr" title="Version française" aria-label="FR, version française">FR</a><b aria-current="true">EN</b></p><form class="cherche" role="search" autocomplete="off"><input id="champ-recherche" type="search" placeholder="Search for a unit, a guide…" aria-label="Search the guides and unit cards" aria-controls="reponses" aria-expanded="false" autocomplete="off" spellcheck="false" data-index="recherche-v6.js?v=34cb962f"><small>Game version: 0.1.277</small><div class="reponses-cadre" hidden><p role="status"></p><ul id="reponses"></ul></div></form></header>
+<nav class="menu" aria-label="Sections"><a href="index.html"><svg class="plein" width="32" height="30" viewBox="0 0 32 30" aria-hidden="true"><path d="M16 1 0 15h5v13h8v-9h6v9h8V15h5z"/></svg><span>Home</span></a><a href="guides.html"><img class="ic" src="../images/v6-i-guides.webp" width="42" height="38" alt=""><span>Guides</span></a><a href="strategies.html"><img class="ic" src="../images/v6-i-cible.webp" width="44" height="38" alt=""><span>Strategies</span></a><a href="guide-12.html" class="ici" aria-current="page"><img class="ic" src="../images/v6-i-camps.webp" width="54" height="38" alt=""><span>Sides</span></a><a href="unites.html"><img class="ic" src="../images/v6-i-unites.webp" width="60" height="34" alt=""><span>Units</span></a><a href="appuis.html"><img class="ic" src="../images/v6-i-appuis.webp" width="44" height="40" alt=""><span>Support</span></a><a href="argent.html"><img class="ic" src="../images/v6-i-construire.webp" width="45" height="38" alt=""><span>Build</span></a><a href="idees.html"><svg class="plein" width="28" height="32" viewBox="0 0 28 32" aria-hidden="true"><path d="M14 1a10 10 0 0 1 6 18c-1.4 1.200-2 2.500-2 4h-8c0-1.500-.6-2.800-2-4A10 10 0 0 1 14 1z"/><path d="M10 25h8v2.500h-8zM11 29h6v2.500h-6z"/></svg><span>Ideas</span></a><a href="ca-a-change.html"><svg class="plein" width="32" height="28" viewBox="0 0 32 28" aria-hidden="true"><path d="M1 3h24v22H4a3 3 0 0 1-3-3zm4 4v4h16V7zm0 7v2h7v-2zm9 0v7h7v-7zm-9 5v2h7v-2z" fill-rule="evenodd"/><path d="M27 8h4v14a3 3 0 0 1-4 3z"/></svg><span>Updates</span></a><a href="commander.html"><img class="ic" src="../images/v6-i-commander.webp" width="42" height="40" alt=""><span>Command</span></a><a href="depannage.html"><img class="ic" src="../images/v6-i-depannage.webp" width="38" height="36" alt=""><span>Help</span></a></nav>
+<section class="tableau bandeau court" style="background-image:url('../images/bandeau-modes.webp')"><div class="mots"><h1>Modes and maps</h1><p>What to play, where, with whom and against whom.</p></div></section>
+<main id="contenu" tabindex="-1">
+<section class="bloc6">
+<div class="titre-bloc"><h2>Pick a family</h2></div>
+<div class="menaces familles" style="--n:3"><a class="menace" href="#f-modes"><span class="combien">9</span><span class="vue"><img src="../images/fiche-escarmouche.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Game modes</b><span class="geste">From the tutorial to online play</span></a><a class="menace" href="#f-victoire"><span class="combien">5</span><span class="vue"><img src="../images/fiche-drapeau-v2.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Winning and losing</b><span class="geste">The victory rules</span></a><a class="menace" href="#f-camps"><span class="combien">3</span><span class="vue"><img src="../images/fiche-ouest.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Sides</b><span class="geste">WEST, EAST and REBELS</span></a><a class="menace" href="#f-cartes"><span class="combien">9</span><span class="vue"><img src="../images/fiche-carte-desert.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Maps</b><span class="geste">Desert, autumn, town, village</span></a><a class="menace" href="#f-adversaires"><span class="combien">9</span><span class="vue"><img src="../images/fiche-proteger-infanterie.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Enemy generals</b><span class="geste">How each one plays</span></a><a class="menace" href="#f-reglages"><span class="combien">6</span><span class="vue"><img src="../images/fiche-page-modes.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></span><b>Game settings</b><span class="geste">Fog, army, tickets</span></a></div>
+<p class="lire"><b>No label:</b> read in only one place, often the players’ wiki.</p>
+</section>
+<section class="aide"><section class="feuille pleine" id="aide-choisir"><h2>Which mode to pick?</h2><div class="defile"><table class="liste-t "><tr class="tetes"><th scope="col">You want</th><th scope="col">Mode</th><th scope="col">In short</th></tr><tr id="ta-premiere-partie"><td>Your first game</td><td data-t="Mode"><div class="v">TUTORIAL</div></td><td data-t="In short"><div class="v">Learn the moves. <span class="c ok">✔ confirmed</span></div></td></tr><tr id="une-partie-classique"><td>A classic game</td><td data-t="Mode"><div class="v">SKIRMISH RTS</div></td><td data-t="In short"><div class="v">Bases, money and flags. <span class="c ok">✔ confirmed</span></div></td></tr><tr id="une-longue-guerre"><td>A long war</td><td data-t="Mode"><div class="v">FRONTLINES</div></td><td data-t="In short"><div class="v">Break the enemy’s morale, town by town. <span class="c ok">✔ confirmed</span></div></td></tr><tr id="tenir-un-siege"><td>Holding a siege</td><td data-t="Mode"><div class="v">DEFEND</div></td><td data-t="In short"><div class="v">Keep your base against waves of enemies. <span class="c ok">✔ confirmed</span></div></td></tr><tr id="faire-des-essais"><td>Testing things</td><td data-t="Mode"><div class="v">SANDBOX</div></td><td data-t="In short"><div class="v">Place both armies yourself. <span class="c ok">✔ confirmed</span></div></td></tr></table></div><div class="douteux"><span class="c nc">Not confirmed</span><p>Three modes the wiki announces as “coming soon” (the Steam page already lists the last two): INFANTRY, a big town with no artillery or planes; SQUADS, twenty squads of five, the last one wins; SEARCH AND DESTROY, buy an army and hunt down the other.</p><p>See what your game offers.</p></div></section></section>
+<div class="catalogue"><nav class="rail" aria-label="On this page"><b>On this page</b><a href="#aide-choisir">Which mode to pick?</a><details data-f="f-modes" open><summary>Game modes<i>9</i></summary><ul><li><a href="#tutoriel">TUTORIAL</a></li><li><a href="#escarmouche">SKIRMISH RTS</a></li><li><a href="#lignes-de-front">FRONTLINES</a></li><li><a href="#defendre">DEFEND</a></li><li><a href="#bac-a-sable">SANDBOX</a></li><li><a href="#mode-infanterie">INFANTRY</a></li><li><a href="#mode-escouades">SQUADS</a></li><li><a href="#chercher-detruire">SEARCH AND DESTROY</a></li><li><a href="#en-ligne">Playing online</a></li></ul></details><details data-f="f-victoire"><summary>Winning and losing<i>5</i></summary><ul><li><a href="#conquete">CONQUEST rule</a></li><li><a href="#ancien">LEGACY rule</a></li><li><a href="#perdre-defendre">Losing in Defend and in the tutorial</a></li><li><a href="#abandonner">Forfeiting</a></li><li><a href="#moral-front">Morale in Frontlines</a></li></ul></details><details data-f="f-camps"><summary>Sides<i>3</i></summary><ul><li><a href="#ouest">WEST</a></li><li><a href="#est">EAST</a></li><li><a href="#rebelles">REBELS</a></li></ul></details><details data-f="f-cartes"><summary>Maps<i>9</i></summary><ul><li><a href="#carte-desert">DESERT</a></li><li><a href="#carte-desert-river">Desert River</a></li><li><a href="#carte-automne-v2">Realistic Autumn V2</a></li><li><a href="#carte-classic">CLASSIC</a></li><li><a href="#carte-ville-sovietique">SOVIET CITY</a></li><li><a href="#carte-village-est">Eastern Front Village</a></li><li><a href="#carte-automne">Realistic Autumn</a></li><li><a href="#carte-industrial-town">Industrial Town</a></li><li><a href="#carte-city-and-works">City and Works</a></li></ul></details><details data-f="f-adversaires"><summary>Enemy generals<i>9</i></summary><ul><li><a href="#gambit">GAMBIT</a></li><li><a href="#echelon">ECHELON</a></li><li><a href="#spearhead">SPEARHEAD</a></li><li><a href="#dem">DEM</a></li><li><a href="#player-1">PLAYER 1</a></li><li><a href="#experimental">EXPERIMENTAL</a></li><li><a href="#general-classic">CLASSIC</a></li><li><a href="#allie-ordinateur">The computer on your team</a></li><li><a href="#etat-major">STAFF</a></li></ul></details><details data-f="f-reglages"><summary>Game settings<i>6</i></summary><ul><li><a href="#brouillard">FOG OF WAR</a></li><li><a href="#jour-crepuscule">Day or dusk</a></li><li><a href="#plafond-armee">ARMY CAP</a></li><li><a href="#ravitaillement-ia">AI SUPPLY</a></li><li><a href="#tickets-reglage">Tickets and victory rule</a></li><li><a href="#reglages-defendre">Defend settings</a></li></ul></details></nav><div><section class="famille" id="f-modes"><div class="titre-bloc"><h2>Game modes</h2></div><article class="fiche" id="tutoriel">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-tutoriel.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">WEST</span></div>
+    <h2>TUTORIAL</h2>
+    <dl class="chiffres"><div><dt>Starting money</dt><dd>1600<small>instead of 840 in Skirmish</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">It teaches you the game’s <span class="colle">moves. <span class="c ok">✔ confirmed</span></span></p>
+    <div class="paire"><section class="faiblesses"><h3>Watch out</h3><ul><li>It can’t be saved.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>For whom?</h3><p>For your very first <span class="colle">game. <span class="c ok">✔ confirmed</span></span></p></section><section class="comment"><h3>How to do it</h3><ol><li>Move the camera and select a squad.</li><li>Find your main base (HQ) and buy another truck.</li><li>Build the barracks and train riflemen.</li><li>Take a point, then place a forward base.</li><li>Buy an ammo truck.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>You start with 1,600. After a truck (135) and a barracks (170), you have 1,295 left.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Leaving your last base undefended: if you lose it, you have lost.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="escarmouche">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-escarmouche.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">All sides</span></div>
+    <h2>SKIRMISH RTS</h2>
+    <dl class="chiffres"><div><dt>Players</dt><dd>6<small>at most</small></dd></div><div><dt>Bases</dt><dd>4 to 6<small>depending on the map</small></dd></div><div><dt>Starting money</dt><dd>840</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">It is the classic game: bases, money and <span class="colle">flags. <span class="c ok">✔ confirmed</span></span></p>
+    <div class="paire"><section class="forces"><h3>Good to know</h3><ul><li>You choose the format: 1v1, 2v2, 3v3, 1v1v1, 2v2v2 or six sides.</li><li>A beaten enemy rebuilds if they can, otherwise they <span class="colle">give up. <span class="c ok">✔ confirmed</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>For whom?</h3><p>After the tutorial: start with a 1v1, on a small <span class="colle">map. <span class="c nc">Not confirmed</span></span></p></section><section class="comment"><h3>How to do it</h3><ol><li>Choose your side and your map.</li><li>Set the computer’s money: AI SUPPLY.</li><li>Choose the enemy general in the <span class="colle">Seats menu. <span class="c ok">✔ confirmed</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>With the WEST, you start with 840. After a truck (135), a barracks (170) and riflemen (270), you have 265 left.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Starting with a six-side game. Take a small map first, <span class="colle">1v1. <span class="c nc">Not confirmed</span></span></p></section></div>
+  </div>
+</article>
+<article class="fiche" id="lignes-de-front">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-lignes-de-front.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">WEST and EAST</span></div>
+    <h2>FRONTLINES</h2>
+    <dl class="chiffres"><div><dt>Length</dt><dd>1 hour<small><span class="colle">about <span class="c ok">✔ confirmed</span></span></small></dd></div><div><dt>Saving</dt><dd class="long">5 minutes<small>automatically</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">It is a long war, town by town: you have to break the enemy’s <span class="colle">morale. <span class="c ok">✔ confirmed</span></span></p>
+    <div class="paire"><section class="forces"><h3>Good to know</h3><ul><li>If you leave a war, you resume it with CARRY <span class="colle">ON. <span class="c ok">✔ confirmed</span></span></li><li>CARRY ON now keeps your concrete walls, helipads, medic tents, bunkers and <span class="colle">outposts. <span class="c ok">✔ confirmed</span></span></li><li>Generals can help you: STAFF tab.</li><li>Alone, you no longer have a limit of 75 men.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>For whom?</h3><p>For those who want a long <span class="colle">war. <span class="c ok">✔ confirmed</span></span></p></section><section class="comment"><h3>How to do it</h3><ol><li>On The Opening screen, first place your supporting bases with the FOB tool.</li><li>Start the war.</li><li>Buy at the main base with TRAIN.</li><li>Send your units to the front with SEND OUT.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>You leave the game after 40 minutes of war. Later, click CARRY ON: your war <span class="colle">resumes. <span class="c ok">✔ confirmed</span></span></p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Buying units and forgetting them at the main base. They only go to the front if you click SEND OUT.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="defendre">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-defendre.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">WEST and EAST</span></div>
+    <h2>DEFEND</h2>
+    <dl class="chiffres"><div><dt>Preparation</dt><dd class="long">5 minutes</dd></div><div><dt>Next wave</dt><dd class="long">2 minutes<small>20 seconds more each wave; or as soon as 70% of the wave is out of action</small></dd></div><div><dt>Armored vehicles</dt><dd>Wave 3</dd></div><div><dt>Planes and helicopters</dt><dd>Wave 7</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">You keep your main base against enemy <span class="colle">waves. <span class="c ok">✔ confirmed</span></span></p>
+    <div class="paire"><section class="faiblesses"><h3>Watch out</h3><ul><li>The waves get stronger and stronger.</li><li>With friends, the waves are stronger: ×2 per friend, on the default setting.</li><li>You can’t build on the <span class="colle">attackers’ ground. <span class="c ok">✔ confirmed</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>For whom?</h3><p>To hold a siege, alone or with friends.</p></section><section class="comment"><h3>How to do it</h3><ol><li>Use the 5 minutes of preparation to <span class="colle">build. <span class="c nc">Not confirmed</span></span></li><li>Lay trenches, mines and traps on the side the <span class="colle">alert comes from. <span class="c nc">Not confirmed</span></span></li><li>Prepare an air defense before wave 7.</li><li>Destroy the bridge tanks before they lay their <span class="colle">bridge. <span class="c ok">✔ confirmed</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>A wave has 20 soldiers. As soon as 14 are out of action (70%), the next wave arrives.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Preparing only against soldiers. Armored vehicles arrive at wave 3, planes and helicopters at wave 7.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="bac-a-sable">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-bac-a-sable.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">All sides</span></div>
+    <h2>SANDBOX</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">You place both armies, then you play or <span class="colle">watch. <span class="c ok">✔ confirmed</span></span></p>
+    <div class="paire"><section class="forces"><h3>Good to know</h3><ul><li>You try out a unit without risk.</li><li>The VIEW tab shows ranges, routes and the computer’s plans.</li><li>It is the only place where the nuke exists.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>To test things, or to watch two armies fight.</p></section><section class="comment"><h3>How to do it</h3><ol><li>Place the units. Tab: go to the next side.</li><li>Press Enter to start.</li><li>Press K for cheats: invincible units, repair all, unlimited ammo, computer off.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>Want to know if your ATGM team stops a tank? Place both, then press Enter.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Forgetting a cheat left on: your test no longer proves anything. Check with the K key.</p></section></div>
+  </div>
+</article>
+<section class="groupe" id="modes-bientot"><div class="groupe-titre"><h3>Three modes to come</h3><p>The wiki announces them as “coming <span class="colle">soon”. <span class="c nc">Not confirmed</span></span></p></div><div class="petites" style="--n:3"><article class="fiche" id="mode-infanterie">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-nettoyer-batiment.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>INFANTRY</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">A big town, with no artillery or <span class="colle">planes. <span class="c nc">Not confirmed</span></span></p>
+    
+    <div class="paire usage"><section class="quand"><h3>Worth <span class="colle">knowing <span class="c nc">Not confirmed</span></span></h3><p>Announced as “coming soon” by the wiki.</p></section></div>
+    
+  </div>
+</article>
+<article class="fiche" id="mode-escouades">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-fusiliers.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>SQUADS</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Twenty squads of five men: the last one <span class="colle">wins. <span class="c nc">Not confirmed</span></span></p>
+    
+    <div class="paire usage"><section class="quand"><h3>Worth <span class="colle">knowing <span class="c nc">Not confirmed</span></span></h3><p>The wiki says “soon”, but the Steam page already lists it. See what your game offers.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>Twenty squads of five men makes 100 soldiers in <span class="colle">all. <span class="c nc">Not confirmed</span></span></p></section></div>
+  </div>
+</article>
+<article class="fiche" id="chercher-detruire">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-drone-reco.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>SEARCH AND DESTROY</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">You buy an army, then hunt down the <span class="colle">other. <span class="c nc">Not confirmed</span></span></p>
+    
+    <div class="paire usage"><section class="quand"><h3>Worth <span class="colle">knowing <span class="c nc">Not confirmed</span></span></h3><p>The wiki says “soon”, but the Steam page already lists it. See what your game offers.</p></section></div>
+    
+  </div>
+</article></div></section>
+<article class="fiche" id="en-ligne">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-en-ligne.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Playing online</h2>
+    <dl class="chiffres"><div><dt>Lobby</dt><dd class="long">4 players<small>6 in the <span class="colle">sandbox <span class="c ok">✔ confirmed</span></span></small></dd></div><div><dt>Quick Match</dt><dd class="long">15 seconds<small>to accept</small></dd></div><div><dt>Pauses</dt><dd>3<small>per <span class="colle">player <span class="c nc">Not confirmed</span></span></small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">You play with friends, or against other players.</p>
+    <div class="paire"><section class="forces"><h3>Good to know</h3><ul><li>All on the same side: you play co-op.</li><li>Were you cut off from a QUICK MATCH? Click <span class="colle">REJOIN. <span class="c ok">✔ confirmed</span></span></li><li>The lobby can have a <span class="colle">password. <span class="c ok">✔ confirmed</span></span></li></ul></section><section class="faiblesses"><h3>Watch out</h3><ul><li>You can’t save.</li><li>If the one who created the lobby leaves, the game ends.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Who should host?</h3><p>The one with the most powerful computer: the game runs on <span class="colle">their machine. <span class="c ok">✔ confirmed</span></span></p></section><section class="comment"><h3>How to do it</h3><ol><li>Click HOST A GAME, or join a lobby.</li><li>For a quick game, choose QUICK MATCH: 1v1 or 2v2.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>You are two friends, both on the WEST, and the computer plays the EAST: that’s a co-op game.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Letting the one who has to leave early host. When they leave, the game ends.</p></section></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-victoire"><div class="titre-bloc"><h2>Winning and losing</h2></div><article class="fiche" id="conquete">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-drapeau-v2.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>CONQUEST rule</h2>
+    <dl class="chiffres"><div><dt>Tickets</dt><dd>150<small>depends on the map; adjustable: 200, 400, 600, 800</small></dd></div><div><dt>One soldier</dt><dd>1</dd></div><div><dt>One base</dt><dd>25</dd></div><div><dt>Tank or helicopter</dt><dd>4</dd></div><div><dt>BMP, BTR-80, M1130, M2A3</dt><dd>3</dd></div><div><dt>4x4, Grad, Katyusha, M119, MRAP, Scud, Technical, TOS-1A</dt><dd>2</dd></div><div><dt>Other vehicles</dt><dd>1</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Each side has tickets: at zero, you are eliminated.</p>
+    <div class="paire"><section class="forces"><h3>Good to know</h3><ul><li>Buying costs no tickets.</li></ul></section><section class="faiblesses"><h3>Watch out</h3><ul><li>Only the side holding fewer flags loses tickets over time.</li><li>You are also eliminated if you have no base and no men left.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>It is the default rule.</p><p>Games are shorter than with the LEGACY rule.</p></section><section class="comment"><h3>How to do it</h3><ol><li>Hold at least as many flags as the enemy.</li><li>Keep your bases: losing one costs 25 tickets.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>There are 5 flags: you hold 1, the enemy 4. You lose 3 tickets per minute, which is 30 in ten minutes, not counting your dead.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Sending your squads to die for nothing. Ten soldiers lost is 10 fewer tickets.</p></section></div>
+  </div>
+</article>
+<section class="groupe" id="autres-regles"><div class="groupe-titre"><h3>Other ways to end</h3><p>An old rule, defeat in two modes, and forfeiting.</p></div><div class="petites" style="--n:3"><article class="fiche" id="ancien">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-attaquer-tranchee.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>LEGACY rule</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">There are no tickets: you have to take or destroy all the enemy bases.</p>
+    <div class="paire"><section class="faiblesses"><h3>Watch out</h3><ul><li>Games are longer.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>For a longer game, without tickets.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>The enemy has only one base left. As long as it stands, you haven’t won.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Counting on flags to win. Here, you have to take or destroy the bases.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="perdre-defendre">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-position-fortifiee.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Losing in Defend and in the tutorial</h2>
+    <dl class="chiffres"><div><dt>HQ falls after</dt><dd>1:00<small>adjustable from 0:30 to 3:00</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">In Defend, keep your main base. In the tutorial, keep your last base.</p>
+    <div class="paire"><section class="faiblesses"><h3>Watch out</h3><ul><li>We haven’t found what exactly this delay measures.</li></ul></section></div>
+    
+    <div class="paire suite"><section class="erreur"><h3>Mistake to avoid</h3><p>Sending all your men far from the base you have to keep.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="abandonner">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-repli-tactique.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>FORFEIT</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">You can stop a lost game.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>When to forfeit?</h3><p>When you can no longer win and want to move on to another game.</p></section><section class="comment"><h3>How to do it</h3><ol><li>Open the pause menu with Esc.</li><li>Click FORFEIT.</li><li>Click CONFIRM FORFEIT.</li></ol></section></div>
+    
+  </div>
+</article></div></section>
+<article class="fiche" id="moral-front">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-moral.webp" alt="" width="507" height="378" loading="lazy" decoding="async"><span class="camp">WEST and EAST</span></div>
+    <h2>Morale in Frontlines</h2>
+    <dl class="chiffres"><div><dt>Town taken</dt><dd>+2</dd></div><div><dt>Town lost</dt><dd>–4</dd></div><div><dt>Enemy base destroyed</dt><dd>+5<small>a forward base</small></dd></div><div><dt>Base lost</dt><dd>–10<small>a forward base</small></dd></div><div><dt>Fewer towns</dt><dd class="long">up to –8<small>per minute</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">Each side has 100 morale: bring the enemy’s down.</p>
+    <div class="paire"><section class="forces"><h3>Good to know</h3><ul><li>Nothing moves during the first 15 minutes.</li><li>The computer can ask for peace.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>The CONQUEST option</h3><p>Off: you also win with 3 men less than 70 m from the enemy main base, for 3 minutes, with no enemy soldier.</p><p>On: tickets (250, 400 or 500) replace morale. All towns for 10 minutes: you win. An army that falls below 20% of its biggest size has lost.</p></section><section class="comment"><h3>How to do it</h3><ol><li>Build a forward base in each town: the town is yours as long as a finished base is there.</li><li>Protect your forward bases: losing one costs 10 morale points at once.</li></ol></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>You lose a forward base: your morale drops 10 points, and 4 more if you also lose the town. Destroying an enemy forward base only earns you 5.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Taking a town without finishing a forward base there: the town isn’t yours.</p></section></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-camps"><div class="titre-bloc"><h2>The three sides</h2></div><article class="fiche" id="ouest">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-ouest.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>WEST</h2>
+    <dl class="chiffres"><div><dt>Starting men</dt><dd>30,6<small>wiki figure</small></dd></div><div><dt>Refill</dt><dd class="long">up to 16</dd></div><div><dt>Infantry</dt><dd class="long">Full price</dd></div><div><dt>Squads</dt><dd>11</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">It is the tutorial side, with the cheapest tank.</p>
+    <div class="paire"><section class="forces"><h3>Strengths</h3><ul><li>It has the cheapest tank: the 2A7V.</li><li>Its Flakpanzer shoots down helicopters and drones.</li><li>It plays in all modes.</li></ul></section><section class="faiblesses"><h3>Weaknesses</h3><ul><li>It is the side with the fewest men.</li><li>It has no tunnels.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>For <span class="colle">getting started. <span class="c nc">Not confirmed</span></span></p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>With 540, you train 2 rifle squads. REBELS train 4 for the same price.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Wasting your soldiers: it is the side with the fewest. Remember to treat your wounded.</p></section></div><div class="liens"><p><b>Its tanks</b><a href="unites.html#2a7v">2A7V</a><a href="unites.html#m2a3">M2A3</a></p><p><b>Its sky</b><a href="unites.html#apache">Apache</a><a href="unites.html#uh-60">UH-60</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="est">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-est.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>EAST</h2>
+    <dl class="chiffres"><div><dt>Starting men</dt><dd>36<small>wiki figure</small></dd></div><div><dt>Refill</dt><dd class="long">up to 20</dd></div><div><dt>Infantry</dt><dd class="long">Full price</dd></div><div><dt>Squads</dt><dd>11</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">It is the side of artillery and air defense.</p>
+    <div class="paire"><section class="forces"><h3>Strengths</h3><ul><li>It has the best air defense.</li><li>It has two attack helicopters: the Hind and the KA-52.</li><li>It has the Grad and the TOS-1A.</li></ul></section><section class="faiblesses"><h3>Weaknesses</h3><ul><li>It has no tunnels.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>When you want artillery and helicopters.</p><p>It plays in Skirmish, Frontlines, Defend and Sandbox.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>You start with 36 men. The WEST has 30.6, and REBELS 45.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Counting on cheap soldiers: your infantry is at full price, like the WEST’s.</p></section></div><div class="liens"><p><b>Its tanks</b><a href="unites.html#t90">T-90</a><a href="unites.html#bmp">BMP</a></p><p><b>Its sky</b><a href="unites.html#hind">Hind</a><a href="unites.html#ka-52">KA-52</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="rebelles">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-rebelles.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>REBELS</h2>
+    <dl class="chiffres"><div><dt>Starting men</dt><dd>45<small>wiki figure</small></dd></div><div><dt>Refill</dt><dd class="long">up to 26</dd></div><div><dt>Infantry</dt><dd class="long">Half price<small>except the ATGM team</small></dd></div><div><dt>Squads</dt><dd>10</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">It is the side of numbers: lots of men, at half price.</p>
+    <div class="paire"><section class="forces"><h3>Strengths</h3><ul><li>It has the most men.</li><li>It has tunnels and hidden bombs.</li><li>It doesn’t need Research.</li></ul></section><section class="faiblesses"><h3>Weaknesses</h3><ul><li>Its men are less accurate.</li><li>Its weapons jam more often.</li><li>It has no helicopter.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>When you want lots of men, tunnels and hidden bombs.</p><p>It only plays in Skirmish and Sandbox.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>A first army of 4 squads costs you 434. It costs 868 for the WEST or EAST.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Fighting with equal numbers: your men are less accurate and their weapons jam more often. Come in greater numbers.</p></section></div><div class="liens"><p><b>Its vehicles</b><a href="unites.html#t72">T-72</a><a href="unites.html#technical">Technical</a><a href="unites.html#4x4">4x4</a></p><p><b>Its tunnels</b><a href="argent.html#tunnel">Tunnel</a><a href="argent.html#caserne-tunnel">Tunnel barracks</a></p></div>
+  </div>
+</article>
+  </section>
+<section class="famille" id="f-cartes"><div class="titre-bloc"><h2>Maps</h2></div><section class="groupe" id="cartes-escarmouche"><div class="groupe-titre"><h3>Skirmish maps</h3><p>Seven maps and generators to choose from, and two announced for later.</p></div><div class="petites" style="--n:3"><article class="fiche" id="carte-desert">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-carte-desert.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>DESERT</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">One town, four villages, cliffs and passes.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>When you want varied places: a town, villages and cliffs.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>Hold a village for 60 seconds with no enemy: your deliveries gain 30%. A second village adds 20%.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Thinking only about the town and leaving the four villages to the enemy.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="carte-desert-river">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-carte-desert-river.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Desert River</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">A town on the river, with bridges to hold.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>When you want to fight for bridges.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>Is the bridge broken? Lay down a bridge tank (240), then drive your vehicles <span class="colle">over it. <span class="c nc">Not confirmed</span></span></p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Leaving the bridges undefended: they are what you need to hold.</p></section></div><div class="liens"><p><b>See also</b><a href="commander.html#passer-riviere">Crossing a river</a></p></div>
+  </div>
+</article>
+<article class="fiche" id="carte-automne-v2">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-carte-automne-v2.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Realistic Autumn V2</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">The game builds a new autumn map every <span class="colle">time. <span class="c ok">✔ confirmed</span></span></p>
+    <div class="paire"><section class="forces"><h3>Strengths</h3><ul><li>It is the generator offered <span class="colle">first. <span class="c ok">✔ confirmed</span></span></li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>When you want a new map every <span class="colle">game. <span class="c ok">✔ confirmed</span></span></p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>You start two games in a row: you play on two <span class="colle">different maps. <span class="c ok">✔ confirmed</span></span></p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Learning the map by heart: the next one will be <span class="colle">different. <span class="c ok">✔ confirmed</span></span></p></section></div>
+  </div>
+</article>
+<article class="fiche" id="carte-classic">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-carte-classic.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>CLASSIC</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">It is the old map <span class="colle">generator. <span class="c ok">✔ confirmed</span></span></p>
+    
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>When you prefer the old generator’s maps.</p></section><section class="comment"><h3>How to use it</h3><ol><li>Click an arrow next to the generator to <span class="colle">choose it. <span class="c ok">✔ confirmed</span></span></li></ol></section></div>
+    <div class="paire suite"><section class="erreur"><h3>Mistake to avoid</h3><p>Confusing it with CLASSIC, a computer general. They have the same name.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="carte-ville-sovietique">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-carte-ville-sovietique.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>SOVIET CITY</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">A big town in winter, with 3 capture points.</p>
+    <div class="paire"><section class="faiblesses"><h3>Weaknesses</h3><ul><li>In Skirmish, you have no planes and no air strikes.</li><li>The computer generals are not limited.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>When you want to fight in a big town, with no planes on your side in Skirmish.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>A computer general can send an air strike at you here. Space your vehicles more than 55 m apart.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Counting on helicopters or strikes to win: in Skirmish, you have none here.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="carte-village-est">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-carte-village-est.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Eastern Front Village</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">A real village in winter, with trenches.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>When you want to fight in winter, around trenches.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>The enemy holds a trench? Pin them down, then launch TRENCH ASSAULT.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Putting several squads in the same trench: a single shell can take <span class="colle">them all. <span class="c nc">Not confirmed</span></span></p></section></div>
+  </div>
+</article>
+<article class="fiche" id="carte-automne">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-carte-automne.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Realistic Autumn</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">A town and villages in autumn.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>When you want a town and villages in autumn.</p></section></div>
+    <div class="paire suite"><section class="erreur"><h3>Mistake to avoid</h3><p>Confusing it with Realistic Autumn V2, which builds a new map each time.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="carte-industrial-town">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-carte-industrial-town.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Industrial Town</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">This map is announced for later.</p>
+    <div class="paire"><section class="faiblesses"><h3>Weaknesses</h3><ul><li>It is a town map: in Skirmish, you will have no planes and no air strikes there.</li></ul></section></div>
+    
+    
+  </div>
+</article>
+<article class="fiche" id="carte-city-and-works">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-carte-city-and-works.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>City and Works</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">This map is announced for later.</p>
+    
+    
+    
+  </div>
+</article></div></section>
+  </section>
+<section class="famille" id="f-adversaires"><section class="groupe" id="generaux-adverses"><div class="groupe-titre"><h3>Enemy generals</h3><p>You choose who leads the enemy. To get started, take GAMBIT or ECHELON.</p></div><div class="petites" style="--n:3"><article class="fiche" id="gambit">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-contourner.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>GAMBIT</h2>
+    <dl class="chiffres"><div><dt>Sees everything?</dt><dd>No</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">It gathers its army, attacks from the side and raids <span class="colle">bases. <span class="c ok">✔ confirmed</span></span></p>
+    <div class="paire"><section class="forces"><h3>Strengths</h3><ul><li>It is offered first in <span class="colle">Skirmish. <span class="c ok">✔ confirmed</span></span></li><li>The wiki recommends it for getting started.</li></ul></section><section class="faiblesses"><h3>Weaknesses</h3><ul><li>It only plays in Skirmish.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>For your first Skirmish games, with AI SUPPLY at 50%. That’s the wiki’s advice.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>You wait for it head-on, in front of your flag. It comes from the side and gets into your forward base.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Leaving a base empty: it raids <span class="colle">bases. <span class="c ok">✔ confirmed</span></span></p></section></div>
+  </div>
+</article>
+<article class="fiche" id="echelon">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-proteger-infanterie.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>ECHELON</h2>
+    <dl class="chiffres"><div><dt>Sees everything?</dt><dd>No</dd></div><div><dt>Attacks at</dt><dd class="long">1.2 to 1<small><span class="colle"><span class="c nc">Not confirmed</span></span></small></dd></div><div><dt>Falls back at</dt><dd class="long">50% losses<small><span class="colle"><span class="c nc">Not confirmed</span></span></small></dd></div><div><dt>1st vehicle</dt><dd class="long">at 22 men<small><span class="colle"><span class="c nc">Not confirmed</span></span></small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">It attacks with squads and vehicles together, without <span class="colle">letting up. <span class="c ok">✔ confirmed</span></span></p>
+    <div class="paire"><section class="forces"><h3>Strengths</h3><ul><li>The wiki recommends it for getting started.</li><li>It also plays in Frontlines.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>For your first games, with AI SUPPLY at 50%. That’s the wiki’s advice.</p><p>In Frontlines too.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>If your forces are worth 10, it attacks as soon as its own are worth <span class="colle">12. <span class="c nc">Not confirmed</span></span></p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Waiting for a quiet moment to get ready: it attacks without <span class="colle">letting up. <span class="c ok">✔ confirmed</span></span></p></section></div>
+  </div>
+</article>
+<article class="fiche" id="spearhead">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-katyusha.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>SPEARHEAD</h2>
+    <dl class="chiffres"><div><dt>Sees everything?</dt><dd>Yes</dd></div><div><dt>Attacks at</dt><dd class="long">1.8 to 1<small><span class="colle"><span class="c nc">Not confirmed</span></span></small></dd></div><div><dt>Falls back at</dt><dd class="long">30% losses<small><span class="colle"><span class="c nc">Not confirmed</span></span></small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">It fires rockets, then attacks with a wide flanking move.</p>
+    <div class="paire"><section class="faiblesses"><h3>Weaknesses</h3><ul><li>Don’t hope to hide: it sees everything.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>For a harder game than GAMBIT or ECHELON, once you know them well.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>If your forces are worth 10, it waits until its own are worth 18 to <span class="colle">attack. <span class="c nc">Not confirmed</span></span></p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Putting everyone in front: it goes wide around you. Watch your sides.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="dem">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-mines.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>DEM</h2>
+    <dl class="chiffres"><div><dt>Sees everything?</dt><dd>Yes</dd></div><div><dt>Falls back at</dt><dd class="long">30% losses<small><span class="colle"><span class="c nc">Not confirmed</span></span></small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">It plays like SPEARHEAD, adapts to you and lays lots of <span class="colle">mines. <span class="c ok">✔ confirmed</span></span></p>
+    <div class="paire"><section class="faiblesses"><h3>Weaknesses</h3><ul><li>Don’t hope to hide: it sees everything.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>For a harder game, against an enemy that adapts to <span class="colle">you. <span class="c ok">✔ confirmed</span></span></p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>It attacks with 40 men and loses 12: it <span class="colle">falls back. <span class="c nc">Not confirmed</span></span></p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Charging in with your vehicles: it lays lots of <span class="colle">mines. <span class="c ok">✔ confirmed</span></span></p></section></div>
+  </div>
+</article>
+<article class="fiche" id="player-1">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-en-ligne.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>PLAYER 1</h2>
+    <dl class="chiffres"><div><dt>Sees everything?</dt><dd>Yes</dd></div><div><dt>Falls back at</dt><dd class="long">30% losses<small><span class="colle"><span class="c nc">Not confirmed</span></span></small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">It replays the opening of a real player.</p>
+    <div class="paire"><section class="faiblesses"><h3>Weaknesses</h3><ul><li>Don’t hope to hide: it sees everything.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>For a harder game, with an opening played like a real player’s.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>It attacks with 30 men and loses 9: it <span class="colle">falls back. <span class="c nc">Not confirmed</span></span></p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Thinking a real player runs the whole game: only the opening is copied.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="experimental">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-tenir-village.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>EXPERIMENTAL</h2>
+    <dl class="chiffres"><div><dt>Sees everything?</dt><dd>Yes</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">It has more men and sends one squad per flag.</p>
+    <div class="paire"><section class="faiblesses"><h3>Weaknesses</h3><ul><li>Don’t hope to hide: it sees everything.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>For a harder game, against more men.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>The map has 5 flags: it sends 5 squads, one to each.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Keeping a single flag: meanwhile, it goes to all the others.</p></section></div>
+  </div>
+</article></div></section>
+<section class="groupe" id="autres-generaux"><div class="groupe-titre"><h3>The computer’s other helpers</h3><p>An old general, an ally and a staff.</p></div><div class="petites" style="--n:3"><article class="fiche" id="general-classic">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-hq.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>CLASSIC</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">It is an old AI from the game, for Frontlines.</p>
+    <div class="paire"><section class="faiblesses"><h3>Weaknesses</h3><ul><li>Our sources say very little about it.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>When to choose it?</h3><p>In Frontlines, instead of ECHELON.</p></section></div>
+    
+  </div>
+</article>
+<article class="fiche" id="allie-ordinateur">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-pieges-antichars.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>The computer on your team</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">It lays mines on its own in front of your flags and your <span class="colle">bases. <span class="c nc">Not confirmed</span></span></p>
+    <div class="paire"><section class="faiblesses"><h3>Weaknesses</h3><ul><li>No button stops it during the <span class="colle">game. <span class="c nc">Not confirmed</span></span></li></ul></section></div>
+    
+    
+  </div>
+</article>
+<article class="fiche" id="etat-major">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-page-modes.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>STAFF</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">In Frontlines, generals can help you.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>When to use it?</h3><p>When you have too many units to run alone.</p></section><section class="comment"><h3>How to use it</h3><ol><li>Open the STAFF tab.</li><li>To give units back to the generals, press Backspace.</li></ol></section></div>
+    <div class="paire suite"><section class="erreur"><h3>Mistake to avoid</h3><p>Looking for it in Skirmish: it’s a Frontlines helper.</p></section></div>
+  </div>
+</article></div></section>
+  </section>
+<section class="famille" id="f-reglages"><div class="titre-bloc"><h2>Game settings</h2></div><section class="groupe" id="voir-plus-ou-moins"><div class="groupe-titre"><h3>Seeing more or less far</h3><p>Two settings change what you see.</p></div><div class="petites" style="--n:2"><article class="fiche" id="brouillard">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-brouillard.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>FOG OF WAR</h2>
+    <dl class="chiffres"><div><dt>Choices</dt><dd class="long">Off, On, Black</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">It hides what your units don’t see.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>What’s the <span class="colle">difference? <span class="c nc">Not confirmed</span></span></h3><p>On, the default: areas already seen stay visible.</p><p>Black: you only see what your units see.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>Your men leave a village. With On, you still see it; with Black, it is <span class="colle">hidden again. <span class="c nc">Not confirmed</span></span></p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Thinking the computer is hampered like you: SPEARHEAD, DEM, PLAYER 1 and EXPERIMENTAL see everything.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="jour-crepuscule">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-jour-crepuscule.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Day or dusk</h2>
+    
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">You choose the light of the battle.</p>
+    <div class="paire"><section class="faiblesses"><h3>Watch out</h3><ul><li>At dusk, you don’t see as far.</li></ul></section></div>
+    
+    <div class="paire suite"><section class="erreur"><h3>Mistake to avoid</h3><p>Counting on the same distances as in broad daylight: at dusk, your men see the enemy later.</p></section></div>
+  </div>
+</article></div></section>
+<article class="fiche" id="plafond-armee">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-plafond-armee.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>ARMY CAP</h2>
+    <dl class="chiffres"><div><dt>At the start</dt><dd class="long"><span class="colle">Off <span class="c ok">✔ confirmed</span></span></dd></div><div><dt>Choices</dt><dd class="long">35, 50, or 75 to 200<small>for each</small></dd></div><div><dt>One soldier</dt><dd>1</dd></div><div><dt>A vehicle</dt><dd>2</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">It limits the size of each army.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>When to turn it on</h3><p>When your computer lags: fewer soldiers means less work for it.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>Your cap is at 50. With 40 soldiers and 5 vehicles, your army is full.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Forgetting that a vehicle counts double.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="ravitaillement-ia">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-ravitaillement-ia.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>AI SUPPLY</h2>
+    <dl class="chiffres"><div><dt>Choices</dt><dd class="long">50, 75, 100, 150 or 200%</dd></div><div><dt>To get started</dt><dd>50 %<small>wiki’s advice</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">It sets the computer’s money: it is your difficulty setting.</p>
+    <div class="paire"><section class="faiblesses"><h3>Watch out</h3><ul><li>It changes neither the computer’s accuracy, nor its damage, nor its prices.</li></ul></section></div>
+    <div class="paire usage"><section class="quand"><h3>Worth knowing</h3><p>There is no “easy” or “hard” button. You set the money, then choose the general.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>At 50%, the computer gets 100 instead of 200. At 200%, it gets 400.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Choosing 200% from the first game. Start at 50%, then go up.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="tickets-reglage">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-tickets-reglage.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Tickets and victory rule</h2>
+    <dl class="chiffres"><div><dt>At the start</dt><dd class="long">150 tickets<small>depending on the map</small></dd></div><div><dt>Choices</dt><dd class="long">200, 400, 600 or 800</dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">You choose how long each side can hold out.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Which rule?</h3><p>CONQUEST: it is the default rule, with tickets.</p><p>LEGACY: no tickets, you have to take all the bases.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>You hold 1 flag and the enemy 4: you lose 3 tickets per minute, not counting your dead. With 150 tickets, you last 50 minutes; with 600, you last 200 minutes.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Choosing 800 tickets for a small game: the more there are, the longer the game can last.</p></section></div>
+  </div>
+</article>
+<article class="fiche" id="reglages-defendre">
+  <div class="gauche">
+    <div class="photo"><img src="../images/fiche-reglages-defendre.webp" alt="" width="507" height="378" loading="lazy" decoding="async"></div>
+    <h2>Defend settings</h2>
+    <dl class="chiffres"><div><dt>Preparation</dt><dd class="long">5 minutes<small>by default</small></dd></div><div><dt>Supply, men</dt><dd class="long">50 to 300%</dd></div><div><dt>Delay between two waves</dt><dd class="long">2 minutes<small>20 seconds more each wave, on the default setting</small></dd></div><div><dt>Wave out of action</dt><dd class="long">60 to 95%<small>to launch the next one; 70% by default</small></dd></div><div><dt>With friends</dt><dd class="long">×1.5, ×2 or ×3<small>wave strength</small></dd></div></dl>
+    
+    
+  </div>
+  <div class="droite">
+    <p class="sert">You set the length, the wave strength and the money.</p>
+    
+    <div class="paire usage"><section class="quand"><h3>Size of your army</h3><p>Alone: no more limit.</p><p>Two players: 110 each. Three: 75 each.</p></section></div>
+    <div class="paire suite"><section class="exemple"><h3>For example</h3><p>You set the threshold to 95%. Out of 20 enemies, 19 must be out of action to launch the next wave before the delay ends.</p></section><section class="erreur"><h3>Mistake to avoid</h3><p>Inviting friends without checking the setting: by default, the waves are boosted (×2 per friend).</p></section></div>
+  </div>
+</article>
+  </section>
+
+</div></div>
+</main>
+<footer><p><span class="ok">✓ confirmed</span> the studio wrote it, or two sources say it. <span class="nc">Not confirmed</span> take with caution. <span class="idee">Idea to try</span> put together by us from the guides.</p><p>Page updated from the official notes on Dec 26, 2026 · Unofficial fan site, not affiliated with RBGames · Nothing tried in the game · <a href="depannage.html#signaler" data-signaler>Report a mistake</a> · <a href="sources.html">Our sources</a> · Also by Hitmano: <a href="https://guide.manorlords.xperium.be/en/">Manor Lords</a> · <a href="https://guide.starrupture.xperium.be/" hreflang="fr">StarRupture</a> <small class="en-fr">(in French)</small></p><p>We count visits, without cookies and without knowing who you are · <a href="sources.html#vie-privee">Privacy</a></p></footer>
+<script src="v6.js?v=34cb962f"></script>
+<script src="fiches-v6.js?v=34cb962f"></script>
+
+</body>
+</html>
