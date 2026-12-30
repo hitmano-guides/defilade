@@ -81,7 +81,7 @@
       tab('[data-de]').forEach(function (x) { x.hidden = x.getAttribute('data-de') !== ch.id; });
       if (fil) fil.textContent = ch.getAttribute('data-nom');
       d.title = ch.getAttribute('data-titre') + ' · ' + titre;
-      if (c === ch) { if (!premier || location.hash) (d.querySelector('.lecture') || ch).scrollIntoView(); } else if (c) c.scrollIntoView();
+      if (c === ch) { if (!premier || location.hash) { var som = d.querySelector('.lecture .cote'), dessous = som && ch.getBoundingClientRect().top >= som.getBoundingClientRect().bottom - 1; (!dessous && d.querySelector('.lecture') || ch).scrollIntoView(); } } else if (c) c.scrollIntoView();
     } else if (c) c.scrollIntoView();
   }
   addEventListener('hashchange', function () { montrer(false); }); montrer(true);

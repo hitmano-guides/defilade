@@ -25,3 +25,13 @@ main>.chapeau .c.nc{color:#ff9b80;border-color:#ff9b80}
 html[lang="en"] .photo.vide::before{content:"Illustration coming soon"}
 @media (max-width:640px){html[lang="en"] body.habille .comparatif td:nth-child(4)::before,html[lang="en"] body.habille .comparatif td:nth-child(5)::before{content:"It destroys"}}
 @media (max-width:640px){html[lang="en"] body.habille .comparatif td:nth-child(5)::before{content:"It fears"}}
+/* la version du jeu relue, dans le bas du bandeau */
+.haut .relu{position:absolute;right:19.4%;bottom:6%;max-width:60%;margin:0;padding:.1rem .55rem;border-radius:4px;background:rgba(9,12,9,.85);color:#f1e7cd;font:500 max(13px,.8125rem)/1.4 Bahnschrift,"DIN Alternate","Segoe UI",sans-serif;text-align:right}
+@media (min-width:1344px){.haut .cherche{display:flex;flex-direction:column;justify-content:center}}
+@media (max-width:1343px){.haut{flex-wrap:wrap}.haut .relu{position:static;order:9;flex:0 0 100%;max-width:none;text-align:left}}
+@media (max-width:820px){.haut{flex-wrap:nowrap}.haut .relu{flex:none}}
+/* menu des unités : prix non confirmés */
+.rail .etoile{margin:0;padding:.6rem 1rem .8rem;border-top:1px solid #47523c;color:#ff9b80;font-size:16px}
+/* sous 1041 px, le texte d'un guide touchait le bord de la feuille : le sommaire passe au-dessus et la feuille garde ses marges */
+@media (max-width:1040px){.papier{padding-left:20px;padding-right:20px}.lecture{grid-template-columns:minmax(0,1fr)}.cote{position:static;max-height:none}.cote .apres{display:none}.cote.droit:has(>div:not([hidden]) .retenir){grid-column:1}.lecture:has(.cote.droit>div:not([hidden]) .retenir)>.cote:not(.droit){grid-row:auto}}
+@media (max-width:820px){.papier{padding-left:16px;padding-right:16px}}
