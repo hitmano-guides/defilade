@@ -69,6 +69,8 @@
    Les papiers sont toujours derrière le texte (::before) : le texte et le contour du clavier ne sont jamais coupés. */
 body.page-poste{overflow-x:clip}
 #poste{padding-bottom:1.2rem} /* pas d’isolation ici : les listes doivent passer au-dessus de l’en-tête du site */
+/* le décor mesure 100vw, barre de défilement comprise : avec cette ligne, la coupe du corps de page agit au bord de la fenêtre */
+html{overflow-x:clip}
 #poste::before,#poste::after{content:'';position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);width:100vw;pointer-events:none}
 #poste::before{background:#120e0a url(images/poste-d-bureau.webp) 0 0/cover no-repeat}
 .p-papier{isolation:isolate}.poste .p-papier{background:none;box-shadow:none;border-radius:0}
