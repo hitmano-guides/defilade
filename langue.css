@@ -42,3 +42,67 @@ html[lang="en"] .photo.vide::before{content:"Illustration coming soon"}
 /* encadré « WikiTactics » : l'accord du wiki, sous le tableau principal de la page */
 p.merci-wiki{clear:both;margin:1.2rem 0;padding:.8rem 1.2rem;border:2px solid #e8731a;border-left-width:8px;border-radius:6px;background:#fffdf7;color:#20231a;font:400 max(17px,1.19rem)/1.5 "Segoe UI",sans-serif;text-align:left;max-width:none;text-wrap:pretty}
 p.merci-wiki a,p.merci-wiki a:visited{color:#8f2410;font-weight:700;font-size:1.15em;text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:2px}p.merci-wiki a:hover{background:#ffe3bd}p.merci-wiki a:focus-visible{outline:3px solid #a64b08;outline-offset:3px;border-radius:2px}
+/* les touches d'une fiche, sous l'image */
+.touches-ici{padding:12px 20px 18px;border-top:1px solid #47523c}
+.touches-ici h3{margin:0 0 8px;font-size:16px;color:#fff}
+.touches-ici p{margin:0 0 7px;font-size:16px;line-height:1.5}
+.touches-ici kbd{display:inline-block;max-width:100%;box-sizing:border-box;color:var(--encre);white-space:normal}
+.catalogue .droite kbd,.groupe-titre kbd{white-space:nowrap}
+.catalogue .famille>.chapeau-clavier{margin:0 0 18px;font-size:17px;line-height:1.5;color:#f1e7cd;max-width:80ch}
+td .colle{font-size:inherit;color:inherit}
+/* une image qui montre autre chose que le sujet exact */
+.gauche .image-illus{margin:0;padding:6px 20px 0;font-size:15px;line-height:1.4;text-align:center;color:#c9cdbf}
+/* conseils par situation, à la place d'un tableau */
+.situations{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.9rem;margin:.4rem 0 1rem}
+.situ{border-left:6px solid #e8731a;border-radius:3px;background:#f1efe3;color:#20231a;padding:.7rem 1rem .5rem}
+.situ h4{margin:0 0 .35rem;font-size:1.12em;color:#8f2410}
+.situ p{margin:0 0 .5rem}
+/* « Chiffres : WikiTactics », juste sous un tableau ou un groupe */
+p.source-wiki{clear:both;margin:.35rem 0 1rem;font:400 16px/1.45 "Segoe UI",sans-serif;color:inherit;max-width:none}
+p.source-wiki a,p.source-wiki a:visited{color:#8f2410;font-weight:700;text-decoration:underline;text-underline-offset:.15em}
+.famille>p.source-wiki{display:inline-block;margin:0 0 26px;padding:.4rem .9rem;border-radius:3px;background:#f1efe3;color:#20231a}
+/* dépannage : les autres réglages */
+.autres-reglages{border-top:1px solid var(--trait);padding-top:16px}
+.autres-reglages ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:0 28px}
+/* gazette n° 2 */
+.journal .points{margin:.4rem 0 1rem;padding-left:1.3rem;columns:2 22rem;column-gap:2rem}
+.journal .points li{margin:0 0 .5rem;break-inside:avoid}
+.gazette .journal+.journal{margin-top:.6rem}
+/* fenêtres étroites : rien ne pousse la page de côté */
+@media (max-width:600px){
+.menu{grid-template-columns:repeat(2,minmax(0,1fr))}
+.menu a{min-width:0}
+.menu a span{min-width:0;overflow-wrap:anywhere}
+}
+#clic-droit-glisse-depuis-ton-char,#clic-droit-glisse-depuis-le-sol{display:inline-block;max-width:100%;box-sizing:border-box;white-space:normal}
+@media (max-width:480px){
+.colle,.touches-ici kbd,.catalogue .droite kbd{white-space:normal}
+}
+@media (max-width:640px){
+.catalogue .petites{grid-template-columns:minmax(0,1fr)}
+.p-riposter .fiches .feuille:not(.vide),body.habille.p-riposter .fiches .feuille:not(.vide){padding:0 16px 14px;min-height:0}
+.p-riposter .fiches .feuille:not(.vide)>.tete{position:relative;width:auto;margin:0 -16px 14px;aspect-ratio:507/300;overflow:hidden}
+.p-riposter .fiches .feuille>.tete .vue{height:100%}
+.p-riposter .fiches .feuille:not(.vide)>:not(.tete){margin-left:12px;margin-right:12px}
+.p-riposter .tete h2,.p-riposter .fiches:not(.deuxcol) .tete h2{top:auto;bottom:10px}
+.colonnes-mots p{flex-wrap:wrap}
+.titre-plan{flex-wrap:wrap}.titre-plan h2{flex:0 1 auto;font-size:1.9rem}
+}
+@media (max-width:480px){
+.tete .autres{flex-direction:column;width:100%}
+.tete .autres .saute,.suite .saute{min-width:0;max-width:100%;overflow-wrap:anywhere}
+body.habille .tableau.bandeau h1{font-size:min(3rem,8.4vw);overflow-wrap:anywhere}
+.catalogue .usage,.catalogue .paire{grid-template-columns:minmax(0,1fr)}
+}
+/* trois cartes : toujours côte à côte */
+.situations:has(>:nth-child(3):last-child){grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr))}
+/* fenêtre moyenne : l'image reste à gauche du texte */
+@media (min-width:641px) and (max-width:1000px){
+.catalogue .fiche{grid-template-columns:264px minmax(0,1fr)}
+}
+@media (min-width:641px) and (max-width:760px){
+.catalogue .petites{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:641px) and (max-width:930px){
+.catalogue .usage,.catalogue .paire{grid-template-columns:minmax(0,1fr)}
+}
